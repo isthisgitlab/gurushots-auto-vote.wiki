@@ -8,6 +8,8 @@ Ceļvedis attiecas uz **1.15.8-beta.0**. Stabilajā **1.15.7** versijā darbība
 
 ## Iesniedz foto pats
 
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/photo-chooser.png)
+
 Ja izaicinājumā ir brīvas iesniegumu vietas, kartītē ir pogas **+1**, **+N** un **Izvēlēties foto…**.
 
 - **+1** izvēlas un iesniedz vienu foto.
@@ -43,6 +45,8 @@ Ielādē vēl foto, ja vajadzīgo nav pirmajā kopā. Izaicinājumam nederīgie 
 Nesen nolasītu sarakstu lietotne var izmantot piecas minūtes. Tādēļ atbilstības atzīmes var atpalikt no citur veiktas iesniegšanas vai apmaiņas. Atsvaidzini sarakstu pēc augšupielādes, iesniegšanas citā izaicinājumā vai uzvaras. Uzvarējis foto, kas jau ir saglabātajā izvēlē, paliek tajā, līdz tu to noņem.
 
 ## Izvēlētie foto
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/chosen-photos.png)
 
 **Izvēlētie foto** ir saraksts ar ne vairāk kā 20 atšķirīgiem foto. Automātiskā pievienošanās, iesniegšana un apmaiņa vispirms apsver izmantojamos foto no šī saraksta. GuruShots atbilstības prasības joprojām ir spēkā.
 
@@ -113,6 +117,8 @@ Ja attēla pārbaude nesniedz atbildi, tas neapstiprina foto atbilstību tēmai.
 Šis uzstādījums attiecas uz foto saturu. Tas neatrisina neskaidru tīkla pieprasījuma iznākumu un neaizliedz visas darbības ar šādu foto.
 
 ## Automātiskā un ārkārtas iesniegšana
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/auto-submit.png)
 
 Atver **Uzstādījumi → Foto → Automātiskā iesniegšana**. Ieslēdz **Automātiski iesniegt trūkstošos foto**, pielāgo **Automātiskās iesniegšanas grafiku** vai **Automātiskās iesniegšanas pulksteņa laikus** un nospied **Saglabāt**. Vienam izaicinājumam izmanto tā kartītes zobratu. Atsevišķi pārbaudi **Ārkārtas iesniegšanu**, jo tā var darboties arī ar izslēgtu parasto iesniegšanu.
 

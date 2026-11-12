@@ -28,6 +28,8 @@ See [Voting and timing](EN-Voting-and-Timing) for the complete decision order an
 
 ## Normal exposure and general controls
 
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/core-general.png)
+
 | Setting | Default; bounds | Purpose and example |
 |---|---|---|
 | **Exposure** | 100%; 1–100%. | Starts normal voting below this trigger. Example: 80 waits at 85% but starts at 79%. |
@@ -52,6 +54,8 @@ At 79%, normal voting aims for 95%. At 85%, it waits. Flash, scheduled voting, p
 
 ## Final-window exposure
 
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/final-window.png)
+
 These six settings are per challenge, with global defaults.
 
 | Setting | Default; bounds | Purpose and example |
@@ -73,6 +77,8 @@ This setup does not lower existing exposure. At 90%, switching to a 60% target s
 
 ## Last-minute voting
 
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/last-minute.png)
+
 The label "Last Minute" refers to your configured final period, not necessarily one literal minute.
 
 | Setting | Default; bounds; scope | Purpose and example |
@@ -86,6 +92,8 @@ For a 20:00 close with a 10-minute threshold, the final push begins at 19:50. A 
 Choose a frequency short enough for the windows you rely on. A 30-minute check interval cannot provide repeated checks inside a 10-minute final period.
 
 ## Scheduled voting
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/scheduled-voting.png)
 
 Open **Settings → Timing Overrides → Scheduled Voting**, or use the challenge's own settings. This feature votes; it neither submits photos nor spends fill currency. Click **Save** after changing it.
 
@@ -108,6 +116,8 @@ The scheduled rule aims for 100% during 09:00–09:30 and 18:00–18:30. Outside
 A window missed entirely while automatic voting is stopped is not replayed. If you want normal voting between scheduled windows, leave Scheduled Voting Only off.
 
 ## Voting pauses
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/voting-pause.png)
 
 Open **Settings → Timing Overrides → Voting Pause**, or the challenge's own settings. Set the switch, start times and duration, then click **Save**.
 

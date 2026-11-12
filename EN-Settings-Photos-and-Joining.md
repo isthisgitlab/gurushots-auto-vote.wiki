@@ -24,6 +24,8 @@ Open **Settings → Core → General** to choose how many hours ahead Discover s
 
 ## Submission switches and timing
 
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/auto-submit.png)
+
 | Setting | Default and allowed values | Purpose and example |
 |---|---|---|
 | Auto-Submit Missing Entries | Off; switch | Enables ordinary scheduled submission into empty slots. Turn it on for a challenge where you want later entries added automatically. |
@@ -65,6 +67,8 @@ Rule-provided must/should tags can be merged into the effective lists. These set
 
 ## Chosen photos and subject protection
 
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/chosen-photos.png)
+
 | Setting | Default and allowed values | Purpose and example |
 |---|---|---|
 | Chosen Photos | No photos selected; up to 20 different photos. | Click **Choose photos**, select the intended library photos and confirm the selection, then save the settings. For example, prepare landscape photos for a landscape challenge. Availability still matters. |
@@ -83,6 +87,10 @@ This protection concerns whether the photo appears to show the challenge subject
 For Boost, this protection does not block a photo pinned for Boost, a photo selected when Turbo stops reserving it, a Boost with its own active expiry countdown or an action inside the challenge's Emergency Submit window. For Turbo, it does not block a photo pinned for Turbo or an action inside that emergency window. These exceptions do not guarantee an action.
 
 ## Automatic joining and scope filters
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/auto-join.png)
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/discover.png)
 
 | Setting | Default and allowed values | Purpose and example |
 |---|---|---|

@@ -26,6 +26,8 @@ Tālrunī nav vēlreiz jāpiesakās GuruShots kontā. Pieteikšanās un atteikš
 
 ## Vadība tālrunī
 
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/application.png)
+
 Tālrunī var apskatīt izaicinājumus un valūtas atlikumus, mainīt atļautos uzstādījumus un pieprasīt atbalstītās darbības. Automātiskā balsošana turpina darboties datorā.
 
 Tēma, valoda, Kompaktas kartītes un Darbības kompaktajās kartītēs ir tālruņa vietējās skata izvēles. Mainiet tās tālruņa lapas sadaļā Uzstādījumi. Tās maina šā tālruņa skatu, nevis datora skatu.

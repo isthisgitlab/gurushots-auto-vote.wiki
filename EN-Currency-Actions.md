@@ -65,6 +65,8 @@ Mission fills intentionally follow a different rule. They can spend below 100% t
 
 ## Understand timing and reserves
 
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/currency.png)
+
 For each automatic currency action, all nonzero timing conditions must hold:
 
 - enough time has passed since the start;

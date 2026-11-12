@@ -8,6 +8,12 @@ Viena jau pievienota izaicinājuma piemēriem atveriet tā kartītes zobratu. Au
 
 ## Pirmā sesija ar manuālu vadību
 
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/login.png)
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/overview.png)
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/challenge-settings.png)
+
 Mērķis: apskatīt vienu izaicinājumu un pašam veikt pirmo darbību.
 
 1. Atveriet izaicinājuma kartītes zobratu → Pamata → Vispārīgi.
@@ -21,6 +27,8 @@ Ierobežojums: poga Palaist šajā režīmā ir paslēpta. Automātiskās darbī
 
 ## Balsošana tikai tuvu beigām
 
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/last-minute.png)
+
 Mērķis: neveikt parasto balsošanu līdz pēdējām desmit minūtēm.
 
 1. Atveriet izaicinājuma kartītes zobratu → Laika noteikumi → Pēdējā minūte.
@@ -32,6 +40,8 @@ Gaidāmā darbība: parasts izaicinājums, kas beidzas 18:00, gaida pēdējo des
 Izņēmumi: Flash pārbaude ir pirms šā ierobežojuma. Manuālā poga Balsot paliek pieejama. Šī iespēja ierobežo automātisko balsošanu, nevis visas Boost, Turbo un iesniegšanas darbības.
 
 ## Nakts pauze
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/voting-pause.png)
 
 Mērķis: apturēt parasto balsošanu no 01:30 līdz 06:00.
 
@@ -48,6 +58,8 @@ Ierobežojums: parastās balsošanas pauzē ekspozīcija var samazināties.
 
 ## Balsošana ap spēļu kārtām
 
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/scheduled-voting.png)
+
 Mērķis: papildināt ekspozīciju divos dienas logos.
 
 1. Atveriet izaicinājuma kartītes zobratu → Laika noteikumi → Plānotā balsošana.
@@ -60,6 +72,8 @@ Gaidāmā darbība: abos logos automātiskā balsošana mērķē uz 100 %. Ārpu
 Izņēmumi: Flash, pēdējo minūšu un pirms Boost balsošanas noteikumi var stāties spēkā agrāk. Pauze, kas pārklājas ar grafika logu, bloķē šo logu. Plānotā balsošana nodod balsis un netērē uzpildes valūtu.
 
 ## Atsevišķs slieksnis un mērķis
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/core-general.png)
 
 Mērķis: ļaut ekspozīcijai samazināties pirms lielākas papildināšanas.
 
@@ -81,6 +95,8 @@ Jauns foto ļauj pārvarēt atstarpi starp slieksni un mērķi. Tas neļauj pār
 Redzamības mērķis ar vērtību 0 nozīmē izmantot lauka Redzamība slieksni, nevis izslēgt balsošanu. Šajā piemērā atstājiet mērķi 95 % un pirms Saglabāt pārbaudiet abus laukus.
 
 ## Zemāka ekspozīcija pirms pēdējā kāpinājuma
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/final-window.png)
 
 Mērķis: parasti uzturēt 95 %, pēdējā stundā atļaut zemāku līmeni un beigās sasniegt 100 %.
 
@@ -163,6 +179,12 @@ Gaidāmā darbība: automātiskās darbības, kas ievēro rezerves, saglabā šo
 Ierobežojums: paredzētu automātisko darbību var izlaist, lai gan atlikums nav nulle. Manuālās valūtas darbības var rezerves neievērot. Pārskatiet apstiprinājumu un neuzskatiet, ka rezerve aizsargā katru pogas nospiešanu.
 
 ## Divu posmu plāns vairāku dienu izaicinājumam
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/scenario-builder.png)
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/scenario-builder-finish.png)
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/scenario-simulation.png)
 
 Mērķis: sākumā izmantot zemāku parasto slieksni un pēdējā dienā to paaugstināt, ar scenārija darbībām netērējot atslēgas, maiņas vai papildinājumus.
 

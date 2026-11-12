@@ -8,6 +8,12 @@ Open a challenge card's cog for examples that affect one joined challenge. The t
 
 ## First session with explicit control
 
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/login.png)
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/overview.png)
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/challenge-settings.png)
+
 Goal: inspect one challenge and make the first action yourself.
 
 1. Open the challenge card's cog → Core → General.
@@ -21,6 +27,8 @@ Trade-off: Run is hidden while Manual Only is enabled. You must deliberately re-
 
 ## Vote only near the end
 
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/last-minute.png)
+
 Goal: avoid routine voting until the final ten minutes.
 
 1. Open the challenge card's cog → Timing Overrides → Last Minute.
@@ -32,6 +40,8 @@ Expected: an ordinary challenge closing at 18:00 waits until its final ten-minut
 Exceptions: Flash is evaluated before the last-minute-only block. Manual Vote remains explicit. This option blocks automatic voting, not every Boost, Turbo or submission action.
 
 ## Pause overnight
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/voting-pause.png)
 
 Goal: pause routine voting from 01:30 to 06:00.
 
@@ -48,6 +58,8 @@ Trade-off: exposure can decay while routine voting is paused.
 
 ## Vote around match rounds
 
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/scheduled-voting.png)
+
 Goal: top up during two daily windows.
 
 1. Open the challenge card's cog → Timing Overrides → Scheduled Voting.
@@ -60,6 +72,8 @@ Expected: inside either window, automatic voting targets 100%. Outside them, nor
 Exceptions: Flash, last-minute and pre-Boost voting can still win earlier in the rule order. An overlapping voting pause blocks the scheduled window. Scheduled voting casts votes; it does not spend fill currency.
 
 ## Separate the trigger from the target
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/core-general.png)
 
 Goal: allow exposure to fall before a larger top-up.
 
@@ -81,6 +95,8 @@ The new-entry trigger bridges the gap between trigger and target. It does not ex
 An Exposure Target of 0 means use the Exposure trigger value. It does not turn voting off. For this example, leave the target at 95% and check both fields before clicking Save.
 
 ## Taper before the final push
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/final-window.png)
 
 Goal: maintain 95% normally, allow a lower level during the final hour, then finish at 100%.
 
@@ -163,6 +179,12 @@ Expected: automatic spending routes that honor reserves retain these amounts. Sc
 Trade-off: a due automatic action can be skipped even though the balance is not zero. Manual currency actions can bypass reserves. Review their confirmation rather than assuming the reserve protects every click.
 
 ## A two-phase plan for a multi-day challenge
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/scenario-builder.png)
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/scenario-builder-finish.png)
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/scenario-simulation.png)
 
 Goal: use a lower normal trigger early, then raise it in the last day without spending keys, swaps or fills through scenario actions.
 

@@ -8,6 +8,8 @@ Lapa attiecas uz **1.15.8-beta.0**. Stabilajā **1.15.7** versijā darbība var 
 
 ## Izvēlies palīdzību misijām
 
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/missions.png)
+
 Atver zobratu **Uzstādījumi → Lietotnes uzstādījumi** un atrodi **Misijas**. Visi pieci slēdži attiecas uz visu lietotni un pēc noklusējuma ir izslēgti. Ieslēdz tikai vajadzīgo palīdzību un nospied **Saglabāt**. Ja balsošana apturēta, galvenajā ekrānā nospied **Sākt automātisko balsošanu**. Automātiskajos ciklos lietotne pārbauda atbalstītās misijas un atlikušās prasības.
 
 Palīdzība aptver pievienošanos izaicinājumiem, Turbo iegūšanu, uzpilžu un Boost izmantošanu un balsošanu par foto. All-star misija netiek automatizēta.

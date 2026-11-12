@@ -65,6 +65,8 @@ Misiju uzpildēm apzināti ir cits noteikums. Tās var tērēt zem 100 %, lai vi
 
 ## Izproti laikus un rezerves
 
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/currency.png)
+
 Katrai automātiskajai valūtas darbībai jāizpildās visiem nenulles laika nosacījumiem:
 
 - kopš sākuma pagājis pietiekams laiks;

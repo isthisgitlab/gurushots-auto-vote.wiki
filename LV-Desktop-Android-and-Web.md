@@ -62,6 +62,12 @@ Pārlūka saskarne atver laidiena informāciju, nevis uzstāda atjauninājumu. D
 
 ## Lietošana pārlūkā
 
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/login.png)
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/overview.png)
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/challenge-settings.png)
+
 Tālruņa vadībai datorā atveriet Uzstādījumi → Lietotnes uzstādījumi → Attālinātā piekļuve un sekojiet lapai [Attālā piekļuve](LV-Remote-Access). Neizpaudiet savienošanas saiti. Tālruņa vadības lapas aizvēršana neaptur datora balsotāju.
 
 Balsošanas saskarne pārlūkā atšķiras no pārī savienotas vadības lapas. Ja jau izmantojat šādu saskarni, atstājiet tās balsošanas cilni atvērtu un lapu nodrošinošo pakalpojumu ieslēgtu. Datora lietotnē nav pogas atsevišķa pārlūka balsošanas pakalpojuma uzstādīšanai vai sākšanai. Ja tāds jums nav pieejams, izmantojiet datora vai Android lietotni.

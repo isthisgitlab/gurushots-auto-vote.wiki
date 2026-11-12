@@ -19,6 +19,8 @@ Normal checks use the configured frequency range. Checks become more frequent ar
 
 ## Read the overview and cards
 
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/overview.png)
+
 The status header shows active challenges, ready Boosts and Turbos, missed Boost windows, low exposure and the next armed action. Bankroll shows keys, swaps, fills and coins.
 
 Use the challenge navigation bar to jump to a card. Its markers distinguish personal overrides, values supplied by a profile or rule, team matches, Boost windows and low exposure. The challenge list follows its current order; it has no general challenge sort or filter control.
@@ -64,6 +66,8 @@ Pin for Boost or Pin for Turbo selects the intended photo without changing timin
 Swap with replaces a photo you name. Recorded swap-back offers can restore a previously swapped-out photo and its associated status. Review the offer and cost before confirming.
 
 ## Edit settings and preserve changes
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/challenge-settings.png)
 
 1. Click the top-bar cog, Settings, for global choices. Use a challenge card's cog to change only that challenge.
 2. In global Settings, use Filter settings… to find a control. Clear the filter if a tab seems to be missing.

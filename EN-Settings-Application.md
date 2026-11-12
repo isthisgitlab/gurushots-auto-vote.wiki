@@ -23,6 +23,8 @@ A reset control restores the applicable default. In challenge settings, removing
 
 ## Appearance and language
 
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/application.png)
+
 Open **Settings → Application Settings**. In **Theme**, choose a color scheme; in **Language**, choose **English** or **Latviešu**. Click **Save**.
 
 | Setting | Default | Choice, purpose and example |
@@ -108,6 +110,8 @@ Discovering an upcoming challenge does not join it before it opens. Selecting ph
 On a paired remote, compact-card preferences belong to that device's view. They do not change the voting app's actions.
 
 ## Saved data and privacy
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/about-data.png)
 
 Use the app's Start, Stop and update controls rather than trying to change saved session information yourself. The app remembers session restoration, skipped updates, notice acknowledgements and window placement automatically.
 

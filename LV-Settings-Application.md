@@ -23,6 +23,8 @@ Atiestatīšanas vadīkla atjauno piemērojamo noklusējumu. Izaicinājuma vērt
 
 ## Izskats un valoda
 
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/application.png)
+
 Atveriet **Uzstādījumi → Lietotnes uzstādījumi**. Laukā **Tēma** izvēlieties krāsas, bet laukā **Valoda** — **English** vai **Latviešu**. Nospiediet **Saglabāt**.
 
 | Uzstādījums | Noklusējums | Izvēle, mērķis un piemērs |
@@ -108,6 +110,8 @@ Gaidāma izaicinājuma atrašana tam nepievienojas pirms sākuma. Arī iepriekš
 Tālvadības lapā kompakto kartīšu preferences pieder tās ierīces skatam. Tās nemaina lietotnes darbības ierīcē, kurā notiek balsošana.
 
 ## Saglabātie dati un privātums
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/about-data.png)
 
 Izmantojiet lietotnes sākšanas, apturēšanas un atjaunināšanas vadīklas, nevis mēģiniet paši mainīt saglabāto sesijas informāciju. Lietotne pati atceras sesijas atsākšanu, izlaistos atjauninājumus, paziņojumu apstiprinājumus un logu novietojumu.
 

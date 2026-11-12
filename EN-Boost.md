@@ -22,6 +22,8 @@ A zero value disables the corresponding ordinary timing route. The clocks are in
 
 ## Applying Boost and spending a key
 
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/boost.png)
+
 **Auto-Apply Boost** is on by default. It uses a Boost that is already available; it does not itself authorize spending a key.
 
 Automatic key use is a separate, opt-in currency feature. The card’s **Unlock** action spends a key and unlocks Boost without applying it. Automatic currency reserves constrain automatic spending, but do not constrain an explicit manual spend.

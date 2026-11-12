@@ -20,6 +20,8 @@ For **Boost Time**, **Key-Unlocked Boost Time** and **Turbo Apply Time**, choose
 
 ## Boost timing and exposure preparation
 
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/boost.png)
+
 | Setting | Default; bounds | Explanation and example |
 |---|---|---|
 | **Auto-Apply Boost** | On; switch. | Enables ordinary application of an available Boost. It does not enable key spending. Example: leave it on to use a free timer-based Boost near its expiry. |
@@ -69,6 +71,8 @@ The sleep attempt does not submit a fresh photo and skips the ordinary fresh-ent
 Turning this off does not remove the quit warning for a Boost due within 60 minutes. Neither feature makes the sleeping computer run future cycles.
 
 ## Turbo earning and application
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/turbo.png)
 
 | Setting | Default; bounds | Explanation and example |
 |---|---|---|

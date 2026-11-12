@@ -57,6 +57,8 @@ If you report a problem, give the version, operating system, action, expected re
 
 ## What stays on this device
 
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/about-data.png)
+
 Open Settings → Application Settings → About and data for the installed version, licenses and local-data deletion controls.
 
 The app keeps your settings, saved login token, profiles, scenarios, progress, logs, caches and pairing information on this device. The saved token is readable local data, not an encrypted password vault. Do not share the app's data or include it in a public support attachment.

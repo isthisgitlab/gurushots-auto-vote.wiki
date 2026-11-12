@@ -44,6 +44,8 @@ Android and device-vendor controls can still stop background work. See [platform
 
 ## Sign in and choose session retention
 
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/login.png)
+
 1. On the login screen, select your language and theme.
 2. Enter your GuruShots email in Username and your password in Password.
 3. Select Stay logged in if you want to retain the session, then click Login.
@@ -53,6 +55,10 @@ Session retention is off by default. With it off and automatic voting stopped, a
 The app stores an authentication token locally. Treat the app-data folder as private. Logout removes the current saved token, but does not erase all settings, logs or preserved files. See [data and privacy](EN-Troubleshooting-and-Data).
 
 ## Review before starting
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/overview.png)
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/challenge-settings.png)
 
 1. Click the top-bar cog, Settings. Open Application Settings and check Timezone. Daily clock schedules use this timezone; the default is Europe/Riga.
 2. Open Core to review voting, Boost, Turbo and currency actions. Open Entries to review submission and joining. Open Timing Overrides for schedules and pauses.

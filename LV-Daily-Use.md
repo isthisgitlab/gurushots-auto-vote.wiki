@@ -19,6 +19,8 @@ Parastie pārbaužu intervāli atbilst uzstādītajam diapazonam. Tuvojoties sva
 
 ## Pārskats un kartītes
 
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/overview.png)
+
 Statusa joslā redzami aktīvie izaicinājumi, pieejamie Boost un Turbo, nokavētie Boost logi, zema ekspozīcija un nākamā ieplānotā darbība. Valūtas pārskatā redzamas atslēgas, maiņas, ekspozīcijas papildinājumi un monētas.
 
 Navigācijas joslā izvēlieties izaicinājumu, lai pārietu uz tā kartīti. Atzīmes norāda paša pievienotas vērtības, profila vai noteikuma vērtības, komandas spēli, Boost logu un zemu ekspozīciju. Izaicinājumu saraksts saglabā pašreizējo secību; tam nav vispārīgas kārtošanas vai filtrēšanas vadīklas.
@@ -64,6 +66,8 @@ Boost vai Turbo piesaiste norāda paredzēto foto, bet nemaina darbības laiku. 
 Foto maiņai izvēlieties aizstājamo foto. Saglabāts atpakaļmaiņas piedāvājums var atjaunot iepriekš izņemto foto un tā statusu. Pirms apstiprināšanas pārbaudiet piedāvājumu un cenu.
 
 ## Uzstādījumu maiņa
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/challenge-settings.png)
 
 1. Kopējām izvēlēm nospiediet augšējās joslas zobratu Uzstādījumi. Viena izaicinājuma maiņai izmantojiet tā kartītes zobratu.
 2. Kopējos uzstādījumos izmantojiet Filtrēt uzstādījumus…. Ja kāda cilne nav redzama, notīriet filtru.

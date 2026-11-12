@@ -62,6 +62,12 @@ The browser interface opens release information rather than installing an update
 
 ## Using a browser
 
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/login.png)
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/overview.png)
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/challenge-settings.png)
+
 For phone control, start with Settings → Application Settings → Remote access on the computer and follow [Remote access](EN-Remote-Access). Keep its pairing link private. Closing the phone's control page does not stop the computer's voter.
 
 A browser voting interface is different from a paired control page. If you already use that interface, keep its voting tab open and its supporting service running. There is no button in the desktop app that installs or starts a separate browser voting service. Use the desktop or Android app if you do not already have access to one.

@@ -29,6 +29,8 @@ Piemēram, izmantojiet Balsot, ja vēlaties tagad palielināt redzamību, nepala
 
 ## Slieksnis un mērķis
 
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/core-general.png)
+
 Nospiediet augšējās joslas zobratu **Uzstādījumi**, atveriet **Pamata** un atrodiet **Vispārīgi**. Norādiet **Redzamību** un **Redzamības mērķi**, tad nospiediet **Saglabāt**. Tie ir noklusējumi izaicinājumiem bez konkrētākas izvēles. Vienam izaicinājumam atveriet tā kartītes zobratu un mainiet vērtības tur.
 
 **Slieksnis** nosaka, vai redzamība ir pietiekami zema, lai sāktu balsot. **Mērķis** nosaka, līdz kādai redzamībai turpināt šo balsošanas mēģinājumu.
@@ -70,6 +72,14 @@ Sestās rindas noslēguma balsošana darbojas arī tad, ja **Balsot tikai pēdē
 **Tikai Boost režīms** aizliedz automātisko balsošanu. Tas neizslēdz visas pārējās automātiskās iespējas. Ja izaicinājumā nevēlaties nekādas automātiskas darbības, izmantojiet Tikai manuāli.
 
 ## Noteikumu pārklāšanās piemēri
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/final-window.png)
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/last-minute.png)
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/scheduled-voting.png)
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/voting-pause.png)
 
 Atveriet **Uzstādījumi → Laika noteikumi**. Tur ir **Balsošanas pauze**, **Plānotā balsošana**, **Beigu loga redzamība** un **Pēdējā minūte**. Iespēja **Uzpildīt redzamību pirms Boost** un tās priekšlaiks ir sadaļā **Pamata → Boost**. Pēc izvēļu ievades nospiediet **Saglabāt**. Viena izaicinājuma uzstādījumiem izmantojiet tā kartītes zobratu.
 

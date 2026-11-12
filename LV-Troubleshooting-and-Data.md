@@ -57,6 +57,8 @@ Problēmas pieteikumā norādiet versiju, operētājsistēmu, darbību, gaidīto
 
 ## Kas paliek šajā ierīcē
 
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/about-data.png)
+
 Atveriet Uzstādījumi → Lietotnes uzstādījumi → Par lietotni un datiem, lai redzētu versiju, licences un vietējo datu dzēšanas vadīklu.
 
 Lietotne šajā ierīcē glabā uzstādījumus, autentifikācijas pilnvaru, profilus, scenārijus, progresu, žurnālus, kešatmiņas un savienošanas informāciju. Saglabātā pilnvara ir nolasāmi vietējie dati, nevis šifrēts paroļu seifs. Nekopīgojiet lietotnes datus un nepievienojiet tos publiskam atbalsta pieteikumam.

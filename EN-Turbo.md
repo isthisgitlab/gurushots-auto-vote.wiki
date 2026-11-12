@@ -8,6 +8,8 @@ This guide follows the current development version. See [version coverage](Home#
 
 ## Earn now, apply later
 
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/turbo.png)
+
 Open the top-bar cog **Settings → Core → Turbo**. Review **Auto-Earn Turbo**, **Auto-Apply Turbo** and **Turbo Apply Time**, then click **Save**. For a different choice in one challenge, use that card’s cog. The example below shows why earning and applying have separate controls.
 
 **Auto-Earn Turbo** defaults to on. When the recognized game is available, the app can play it without waiting for the application time. It can also resume a game already in progress or start one after its opening countdown expires.

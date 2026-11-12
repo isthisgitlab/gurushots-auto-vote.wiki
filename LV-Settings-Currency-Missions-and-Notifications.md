@@ -26,6 +26,8 @@ Piemēram, izvēlies 11 stundas un 0 minūtes pēc sākuma, 7 stundas un 0 minū
 
 ## Automātiskās atslēgas uzstādījumi
 
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/currency.png)
+
 | Uzstādījums | Noklusējums un robežas | Skaidrojums un piemērs |
 |---|---|---|
 | Automātiski izmantot atslēgu | Izslēgts; slēdzis | Ar atslēgu atbloķē piedāvātu bloķētu vai nokavētu Boost. Ieslēdz tikai tur, kur tas ir atslēgas vērts. Boost vēl netiek izmantots. |
@@ -92,6 +94,8 @@ Tiešas manuālās darbības izaicinājumu kartītēs var tērēt zem rezervēm.
 
 ## Misiju uzstādījumi
 
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/missions.png)
+
 Atver **Uzstādījumi → Lietotnes uzstādījumi → Misijas**. Visi pieci slēdži ir kopēji un pēc noklusējuma izslēgti. Ieslēdz vajadzīgo palīdzību, nospied **Saglabāt** un, ja balsošana apturēta, **Sākt automātisko balsošanu**. Pilns agrākas pievienošanās piemērs ir [misiju ceļvedī](LV-Missions-and-Rewards).
 
 | Uzstādījums | Darbība, atkarība un piemērs |
@@ -115,6 +119,8 @@ Automātiskās darbības laikā tas saņem pieejamos resursus no pabeigtiem izai
 Piemēram, ieslēdz to, lai automātiskās balsošanas laikā savāktu pabeigto izaicinājumu resursus arī ar izslēgtiem visiem pieciem palīdzības slēdžiem.
 
 ## Paziņojumu uzstādījumi
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/notifications.png)
 
 Atver **Uzstādījumi → Lietotnes uzstādījumi → Paziņojumi**. Izvēlies vajadzīgos paziņojumus, laukā **Cik laicīgi brīdināt** norādi minūtes un nospied **Saglabāt**. Visas šīs izvēles ir kopējas.
 

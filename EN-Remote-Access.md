@@ -26,6 +26,8 @@ A paired phone does not need a second GuruShots login. Account login and logout 
 
 ## Use the phone as a controller
 
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/application.png)
+
 The phone can inspect challenges and balances, change allowed settings and request supported challenge actions. Automatic voting still runs on the computer.
 
 Theme, language, Compact Cards and Actions on Compact Cards are phone-local view preferences. Change them in the phone page's Settings. They affect that phone's view, not the computer's view.

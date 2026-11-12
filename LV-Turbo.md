@@ -8,6 +8,8 @@ Turbo izmantošanai ir divi posmi: vispirms spēlē jāiegūst Turbo, pēc tam t
 
 ## Iegūt tagad, izmantot vēlāk
 
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/turbo.png)
+
 Atveriet augšējās joslas zobratu **Uzstādījumi → Pamata → Turbo**. Pārbaudiet **Automātiski iegūt Turbo**, **Automātiski izmantot Turbo** un **Turbo izmantošanas laiku**, tad nospiediet **Saglabāt**. Citādai izvēlei vienā izaicinājumā izmantojiet tā kartītes zobratu. Tālāk redzamais piemērs paskaidro, kāpēc iegūšanai un izmantošanai ir atsevišķi slēdži.
 
 **Automātiski iegūt Turbo** pēc noklusējuma ir ieslēgts. Ja atpazītā spēle ir pieejama, lietotne var to spēlēt, negaidot izmantošanas laiku. Tā var arī turpināt jau sāktu spēli vai sākt to pēc atvēršanās atpakaļskaitījuma beigām.

@@ -8,6 +8,8 @@ This guide covers **1.15.8-beta.0**. Stable **1.15.7** can behave differently. T
 
 ## Submit photos yourself
 
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/photo-chooser.png)
+
 A challenge card with empty entry slots offers **+1**, **+N** and **Pick photos…**.
 
 - **+1** chooses and submits one photo.
@@ -43,6 +45,8 @@ Use **Load more photos** to read another batch. The chooser hides photos refused
 A recent challenge listing can be reused for five minutes. Eligibility can therefore lag behind a submission or swap elsewhere. Press **Refresh** after uploading a photo, entering it in another challenge, or receiving a win. A won photo already saved in Chosen Photos remains there until you remove it.
 
 ## Chosen Photos
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/chosen-photos.png)
 
 **Chosen Photos** is a preference list of up to 20 unique photos. Automatic joining, submission and swap selection consider usable chosen photos first. GuruShots eligibility still applies.
 
@@ -113,6 +117,8 @@ The app does not treat user-chosen or manually submitted photos as possibly off-
 This setting concerns whether the photo appears to show the subject. It does not resolve an uncertain network submission or guarantee protection from every action.
 
 ## Automatic and emergency submission
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/auto-submit.png)
 
 Open **Settings → Entries → Auto-Submit**. Enable **Auto-Submit Missing Entries**, adjust **Auto-Submit Schedule** or **Auto-Submit Clock Times**, and click **Save**. To keep the change within one challenge, use its card’s cog. Review **Emergency Submit** separately because it can act even when ordinary auto-submit is off.
 

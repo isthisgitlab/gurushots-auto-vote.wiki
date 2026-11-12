@@ -8,6 +8,8 @@ Lapa attiecas uz **1.15.8-beta.0**. Stabilajā **1.15.7** versijā darbība var 
 
 ## Pievienojies no atklāto izaicinājumu saraksta
 
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/discover.png)
+
 1. Zem izaicinājumu saraksta atver **Atrast izaicinājumus**.
 2. Pārbaudi izaicinājuma tipu, tagus, beigu laiku un cenu.
 3. Nospied **Izvēlēties foto**, ja vēlies sagatavot pirmo iesniegumu, un saglabā izvēli ar **Izmantot šos foto**.
@@ -31,6 +33,8 @@ Ja sākuma laiks jau pagājis, bet GuruShots vēl nerāda izaicinājumu kā atv�
 Šajā sarakstā saglabātā foto izvēle pieder konkrētajam izaicinājumam. Ja savas izvēles nav, tas var mantot foto no noteikumiem vai kopējiem noklusējumiem. Iztīrot šeit saglabāto izvēli, tu noņem šo sarakstu un atjauno mantošanu.
 
 ## Ieslēdz automātisko pievienošanos
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/auto-join.png)
 
 **Automātiski pievienoties izaicinājumiem** pēc noklusējuma ir izslēgts. Ja tas ir ieslēgts, automātiskais cikls pirms jau pievienoto izaicinājumu apstrādes atrod atvērtos izaicinājumus.
 

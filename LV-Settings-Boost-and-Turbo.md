@@ -20,6 +20,8 @@ Laukos **Boost laiks**, **Boost laiks (atbloķēts ar atslēgu)** un **Turbo izm
 
 ## Boost laiks un redzamības sagatavošana
 
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/boost.png)
+
 | Uzstādījums | Noklusējums; robežas | Skaidrojums un piemērs |
 |---|---|---|
 | **Automātiski izmantot Boost** | Ieslēgts; slēdzis. | Atļauj pieejama Boost parasto automātisko izmantošanu. Tas neieslēdz atslēgu tērēšanu. Piemēram, atstājiet ieslēgtu, lai izmantotu bezmaksas Boost pirms tā derīguma beigām. |
@@ -69,6 +71,8 @@ Miega mēģinājums neiesniedz jaunu foto un izlaiž parasto gaidīšanu jaunam 
 Izslēgšana nenoņem brīdinājumu par aizvēršanu, ja Boost laiks pienāk 60 minūšu laikā. Neviena no šīm iespējām nenodrošina turpmākus ciklus guļošā datorā.
 
 ## Turbo iegūšana un izmantošana
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/turbo.png)
 
 | Uzstādījums | Noklusējums; robežas | Skaidrojums un piemērs |
 |---|---|---|

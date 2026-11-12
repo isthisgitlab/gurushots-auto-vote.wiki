@@ -45,6 +45,8 @@ The optional rule name is only a display label. Naming a rule “Birds” does n
 
 ## Add and edit a rule
 
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/rules.png)
+
 1. Open the cog **Settings → Challenge Rules** and add a rule.
 2. Give it a useful name, such as “Long exhibitions.”
 3. Enter its conditions.
@@ -112,6 +114,8 @@ For example, a higher rule with percent elapsed explicitly 0 prevents a lower ru
 A broad auto-join rule can also bypass the general type/tag filters. Read the join guide before enabling auto-join across a whole class.
 
 ## Create and revise profiles
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/profiles.png)
 
 Open **Settings → Profiles**. The selector shows each profile’s name and number of stored values. A star marks a built-in intent profile. Available built-in intents include **Just Participate**, **Finish Strong** and **Max Exposure**. Inspect their actual values before using them.
 

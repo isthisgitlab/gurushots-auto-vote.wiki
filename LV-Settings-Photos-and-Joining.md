@@ -24,6 +24,8 @@ Lapas beigās aprakstīto kopējo gaidāmo izaicinājumu periodu meklē **Uzstā
 
 ## Iesniegšanas slēdži un laiki
 
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/auto-submit.png)
+
 | Uzstādījums | Noklusējums un robežas | Nozīme un piemērs |
 |---|---|---|
 | Automātiski iesniegt trūkstošos foto | Izslēgts; slēdzis | Ieslēdz parasto plānoto iesniegšanu brīvajās vietās. Izmanto izaicinājumam, kurā vēlāk jāpapildina iesniegumi. |
@@ -65,6 +67,8 @@ Noteikumu obligātie un vēlamie tagi var tikt pievienoti faktiskajiem sarakstie
 
 ## Izvēlētie foto un tēmas aizsardzība
 
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/chosen-photos.png)
+
 | Uzstādījums | Noklusējums un robežas | Nozīme un piemērs |
 |---|---|---|
 | Izvēlētie foto | Nav izvēlētu foto; līdz 20 dažādiem foto. | Nospied **Izvēlēties foto**, atlasi vajadzīgos bibliotēkas foto, apstiprini izvēli un saglabā uzstādījumus. Piemēram, sagatavo ainavu foto ainavu izaicinājumam. Pieejamība joprojām ir svarīga. |
@@ -83,6 +87,10 @@ Lietotne izņem iesniegtos foto tikai no paša izaicinājuma izvēlēto foto sar
 Boost gadījumā šī aizsardzība neaptur foto, kas piesprausts Boost, foto, ko izvēlas, kad Turbo vairs to nerezervē, pieejamu Boost ar savu derīguma termiņu vai darbību izaicinājuma ārkārtas iesniegšanas logā. Turbo gadījumā izņēmums ir Turbo piesprausts foto vai darbība šajā ārkārtas logā. Šie izņēmumi negarantē darbības izpildi.
 
 ## Automātiskā pievienošanās un atlases filtri
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/auto-join.png)
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/discover.png)
 
 | Uzstādījums | Noklusējums un vērtības | Nozīme un piemērs |
 |---|---|---|

@@ -20,6 +20,12 @@ Use phase settings to prevent unwanted overlap. For example, turn ordinary auto-
 
 ## Build and assign a scenario
 
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/scenario-library.png)
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/scenario-builder.png)
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/scenario-builder-finish.png)
+
 1. Open **Settings → Scenarios → New scenario**.
 2. Stay on **Builder**.
 3. Enter **Name**, an optional **Description**, and **Starts in phase**.
@@ -231,13 +237,19 @@ Open **Settings → Scenarios → Start from a template…**, select an example 
 
 Templates are editable examples. They do not run until copied, saved and assigned.
 
-To use a shared plan, open **Settings → Scenarios → Import…**. Paste its complete shared text into **Paste the scenario JSON**. Here JSON means the saved text format the app exchanges; you do not need to edit it. Click **Check**, inspect the phases, spending actions and limits, then click **Import**. If replacing a saved plan, review the replacement choice before confirming. Blank, oversized or invalid text is refused.
+To use a shared plan, open **Settings → Scenarios → Import…**. Paste the plan you received into the large box shown below. Click **Check**, inspect the phases, spending actions and limits, then click **Import**. If replacing a saved plan, review that choice before confirming. Blank, oversized or invalid plans are refused.
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/scenario-import.png)
 
 To share a saved plan, click its **Export** button. Copy the displayed text and use **Hide** when finished. This screen displays text; it does not automatically save a file. Account-specific Chosen Photos are omitted. Review that notice and prepare your own photos after importing. Never include credentials, pairing links or private account data when sharing a plan.
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/scenario-export.png)
 
 Use **Rename** to rename a saved scenario. **Delete** removes it. A challenge referring to a missing scenario does not invent a replacement plan.
 
 ## Preview, failures and reset
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/scenario-simulation.png)
 
 Simulation accepts unsaved Builder edits and projects a timeline until close. It assumes actions succeed and votes/rank remain as currently read. It does not spend resources or predict future votes, eligibility, network responses or real success.
 

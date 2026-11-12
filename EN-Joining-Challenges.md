@@ -8,6 +8,8 @@ This page covers **1.15.8-beta.0**. Stable **1.15.7** can differ. This independe
 
 ## Join through Discover
 
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/discover.png)
+
 1. Open **Discover Challenges** below the challenge list.
 2. Inspect the challenge’s type, tags, closing time and price.
 3. Use **Choose photos** if you want to prepare the first photo.
@@ -31,6 +33,8 @@ When the start passes before GuruShots lists the challenge as open, Discover can
 A chosen list in Discover belongs to that challenge. Without a list of its own, a row can inherit photos from rules or global defaults. Clearing Discover’s own selection removes that list and restores inheritance.
 
 ## Enable automatic joining
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/auto-join.png)
 
 **Auto-Join Challenges** is off by default. When enabled, an automatic cycle discovers open, unjoined challenges before processing joined challenges.
 

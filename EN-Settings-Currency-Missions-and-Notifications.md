@@ -26,6 +26,8 @@ For example, choose 11 hours and 0 minutes after start, 7 hours and 0 minutes be
 
 ## Automatic key settings
 
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/currency.png)
+
 | Setting | Default and bounds | Explanation and example |
 |---|---|---|
 | Auto-Use a Key | Off; switch | Unlocks an offered locked or missed Boost with a key. Enable only where unlocking is worth a key. It does not itself apply Boost. |
@@ -92,6 +94,8 @@ Explicit manual actions on challenge cards can spend below these reserves. Reser
 
 ## Mission settings
 
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/missions.png)
+
 Open **Settings → Application Settings → Missions**. All five switches are app-wide and off by default. Enable the assistance you want, click **Save**, then click **Start Auto Vote** if stopped. The [mission guide](EN-Missions-and-Rewards) gives the complete early-joining walkthrough.
 
 | Setting | Effect, dependency and example |
@@ -115,6 +119,8 @@ It claims available resources from finished challenges and prizes from completed
 For example, enable it when you want completed challenge resources collected while auto-vote runs, even with all five mission-assistance switches off.
 
 ## Notification settings
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/notifications.png)
 
 Open **Settings → Application Settings → Notifications**. Choose the notices you want, set **Warn this far ahead** in minutes and click **Save**. All these choices are app-wide.
 

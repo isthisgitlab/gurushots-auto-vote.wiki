@@ -28,6 +28,8 @@ Pilna lēmumu secība un pārklāšanās piemēri ir lapā [Balsošana un tās l
 
 ## Parastā redzamība un vispārīgā vadība
 
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/core-general.png)
+
 | Uzstādījums | Noklusējums; robežas | Mērķis un piemērs |
 |---|---|---|
 | **Redzamība** | 100 %; 1–100 %. | Sāk parasto balsošanu zem šī sliekšņa. Piemēram, 80 gaida pie 85 %, bet sāk pie 79 %. |
@@ -52,6 +54,8 @@ Pie 79 % parastā balsošana tiecas uz 95 %. Pie 85 % tā gaida. Flash, plānot�
 
 ## Beigu loga redzamība
 
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/final-window.png)
+
 Šiem sešiem uzstādījumiem ir izaicinājumu vērtības un globāli noklusējumi.
 
 | Uzstādījums | Noklusējums; robežas | Mērķis un piemērs |
@@ -73,6 +77,8 @@ Ja izaicinājums beidzas 20:00, papildināšana izmanto 80/95 no 18:45 līdz 19:
 
 ## Balsošana pēdējās minūtēs
 
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/last-minute.png)
+
 Nosaukums “Pēdējā minūte” attiecas uz jūsu izvēlēto noslēguma periodu, nevis obligāti vienu minūti.
 
 | Uzstādījums | Noklusējums; robežas; tvērums | Mērķis un piemērs |
@@ -86,6 +92,8 @@ Ja izaicinājums beidzas 20:00 un slieksnis ir 10 minūtes, noslēguma balsošan
 Izvēlieties pietiekami īsu pārbaudes intervālu saviem logiem. Trīsdesmit minūšu intervāls nevar nodrošināt atkārtotas pārbaudes desmit minūšu noslēguma periodā.
 
 ## Plānotā balsošana
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/scheduled-voting.png)
 
 Atveriet **Uzstādījumi → Laika noteikumi → Plānotā balsošana** vai izaicinājuma paša uzstādījumus. Šī iespēja balso; tā neiesniedz foto un netērē uzpilžu valūtu. Pēc izmaiņām nospiediet **Saglabāt**.
 
@@ -108,6 +116,8 @@ Plānotais noteikums tiecas uz 100 % no 09:00 līdz 09:30 un no 18:00 līdz 18:3
 Ja automātiskā balsošana ir apturēta visu plānoto logu, šo logu vēlāk neatkārto. Ja vēlaties parasto balsošanu starp plānotajiem logiem, atstājiet Tikai plānotā balsošana izslēgtu.
 
 ## Balsošanas pauzes
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/voting-pause.png)
 
 Atveriet **Uzstādījumi → Laika noteikumi → Balsošanas pauze** vai izaicinājuma paša uzstādījumus. Izvēlieties slēdzi, sākuma laikus un ilgumu, tad nospiediet **Saglabāt**.
 

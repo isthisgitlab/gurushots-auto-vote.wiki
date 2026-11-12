@@ -20,6 +20,12 @@ Novērs nevēlamu pārklāšanos ar fāzes uzstādījumiem. Ja iesniegšanu un B
 
 ## Izveido un piešķir scenāriju
 
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/scenario-library.png)
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/scenario-builder.png)
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/scenario-builder-finish.png)
+
 1. Atver **Uzstādījumi → Scenāriji → Jauns scenārijs**.
 2. Paliec cilnē **Veidotājs**.
 3. Ievadi **Nosaukumu**, neobligātu **Aprakstu** un **Sākas fāzē**.
@@ -231,13 +237,19 @@ Atver **Uzstādījumi → Scenāriji → Sākt no šablona…**, izvēlies piem�
 
 Veidnes ir rediģējami piemēri. Tās nedarbojas, līdz ir nokopētas, saglabātas un piešķirtas.
 
-Kopīgota plāna izmantošanai atver **Uzstādījumi → Scenāriji → Importēt…**. Laukā **Ielīmē scenārija JSON** ielīmē visu saņemto tekstu. JSON šeit ir lietotnes plāna apmaiņas formāts; tas nav pašam jārediģē. Nospied **Pārbaudīt**, apskati fāzes, tēriņu darbības un limitus, tad nospied **Importēt**. Esoša plāna aizstāšanai pirms apstiprināšanas pārbaudi aizstāšanas izvēli. Tukšs, pārāk liels vai nederīgs teksts tiek atteikts.
+Lai izmantotu kopīgotu plānu, atver **Uzstādījumi → Scenāriji → Importēt…**. Ielīmē saņemto plānu tālāk redzamajā lielajā laukā. Nospied **Pārbaudīt**, apskati fāzes, tēriņu darbības un limitus, tad nospied **Importēt**. Ja aizstāj saglabātu plānu, pirms apstiprināšanas pārbaudi šo izvēli. Tukšus, pārāk lielus vai nederīgus plānus nepieņem.
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/scenario-import.png)
 
 Saglabāta plāna kopīgošanai nospied tā pogu **Eksportēt**. Nokopē parādīto tekstu un beigās izmanto **Paslēpt**. Šis skats rāda tekstu, nevis automātiski saglabā failu. Kontam piederīgie izvēlētie foto netiek iekļauti. Izlasi šo paziņojumu un pēc importa sagatavo savus foto. Nekad nekopīgo akreditācijas datus, savienošanas saites vai privātus konta datus kopā ar plānu.
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/scenario-library.png)
 
 Pārdēvēšana maina saglabāto nosaukumu. Dzēšana noņem scenāriju. Ja izaicinājums atsaucas uz trūkstošu scenāriju, lietotne tā vietā neizdomā citu plānu.
 
 ## Priekšskatījums, kļūmes un atiestatīšana
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/scenario-simulation.png)
 
 Simulācija pieņem nesaglabātus veidotāja labojumus un veido laika gaitu līdz beigām. Tā pieņem, ka darbības izdodas un balsis un vietas paliek pašlaik nolasītās. Tā netērē resursus un neprognozē nākotnes balsis, atbilstību, tīkla atbildes vai reālu izdošanos.
 

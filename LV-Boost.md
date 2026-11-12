@@ -22,6 +22,8 @@ Vērtība nulle izslēdz attiecīgo parastās izmantošanas laika nosacījumu. A
 
 ## Boost izmantošana un atslēgas tērēšana
 
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/boost.png)
+
 **Automātiski izmantot Boost** pēc noklusējuma ir ieslēgts. Tas izmanto jau pieejamu Boost un pats par sevi neatļauj tērēt atslēgu.
 
 Automātiska atslēgas izmantošana ir atsevišķa iespēja, kas jāieslēdz. Kartītes darbība **Atbloķēt** iztērē atslēgu un atbloķē Boost, bet to vēl neizmanto. Automātiskās valūtas rezerves ierobežo automātisko tērēšanu, nevis tiešu manuālu pieprasījumu.

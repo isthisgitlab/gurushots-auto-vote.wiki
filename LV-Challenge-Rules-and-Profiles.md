@@ -45,6 +45,8 @@ Noteikuma nosaukums ir tikai attēlošanai. Nosaucot noteikumu “Putni”, tas 
 
 ## Pievieno un rediģē noteikumu
 
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/rules.png)
+
 1. Atver zobratu **Uzstādījumi → Izaicinājumu noteikumi** un pievieno jaunu noteikumu.
 2. Piešķir saprotamu nosaukumu, piemēram, “Garās izstādes”.
 3. Aizpildi nosacījumus.
@@ -112,6 +114,8 @@ Piemēram, augstāks noteikums ar skaidri norādītiem 0 pagājušajiem procenti
 Plašs automātiskās pievienošanās noteikums var apiet arī vispārīgos tipu un tagu filtrus. Pirms to ieslēdz visai grupai, izlasi pievienošanās ceļvedi.
 
 ## Izveido un maini profilus
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/profiles.png)
 
 Atver **Uzstādījumi → Profili**. Izvēlnē redzams profila nosaukums un saglabāto vērtību skaits. Zvaigzne apzīmē iebūvētu profilu. Pieejami **Vienkārši piedalīties**, **Spēcīgs finišs** un **Maksimāla redzamība**. Pirms lietošanas apskati to faktiskās vērtības.
 

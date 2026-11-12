@@ -8,6 +8,8 @@ This page covers **1.15.8-beta.0**. Stable **1.15.7** can differ. The project is
 
 ## Choose mission assistance
 
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/missions.png)
+
 Open the cog **Settings → Application Settings** and find **Missions**. The five switches apply to the whole app and are off by default. Turn on only the assistance you want and click **Save**. On the main screen, click **Start Auto Vote** if stopped. During automatic cycles the app checks supported missions and their remaining requirements.
 
 Supported assistance covers joining challenges, winning Turbo, using fills, using Boost and voting on photos. The all-star mission is not automated.

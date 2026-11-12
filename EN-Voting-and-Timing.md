@@ -29,6 +29,8 @@ For example, use Vote when you want exposure raised now without running the chal
 
 ## Trigger and target
 
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/core-general.png)
+
 Open the top-bar cog **Settings**, select **Core**, and find **General**. Set **Exposure** and **Exposure Target**, then click **Save**. These are defaults for challenges that do not have a more specific choice. To change one challenge, open that card’s cog and change its values there instead.
 
 The **trigger** answers "Is exposure low enough to start voting?" The **target** answers "Where should this voting attempt stop?"
@@ -70,6 +72,14 @@ The final push in row 6 applies even when **Vote Only in Last Minute** is off. T
 **Only Boost Mode** blocks the voting decision. It is not a general switch that disables every other automatic feature. Use Manual Only when you want no automatic action on a challenge.
 
 ## Worked overlaps
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/final-window.png)
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/last-minute.png)
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/scheduled-voting.png)
+
+![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/voting-pause.png)
 
 Open **Settings → Timing Overrides** for **Voting Pause**, **Scheduled Voting**, **Final Window Exposure** and **Last Minute**. Open **Settings → Core → Boost** for **Fill Exposure Before Boost** and its lead time. Click **Save** after entering a setup. For one challenge, use its card’s cog instead of changing the global defaults.
 

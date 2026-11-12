@@ -46,6 +46,8 @@ Android un ierīces ražotāja ierobežojumi joprojām var apturēt darbu fonā.
 
 ## Pieteikšanās un sesijas saglabāšana
 
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/login.png)
+
 1. Pieteikšanās logā izvēlieties valodu un tēmu.
 2. Laukā Lietotājvārds ievadiet savu GuruShots e-pastu, bet laukā Parole ievadiet paroli.
 3. Ja vēlaties saglabāt sesiju, atzīmējiet Saglabāt pieteikšanos. Nospiediet Pieteikties.
@@ -55,6 +57,10 @@ Pēc noklusējuma pieteikšanās saglabāšana ir izslēgta. Ja tā ir izslēgta
 Lietotne saglabā autentifikācijas pilnvaru vietējā ierīcē. Neizpaudiet lietotnes datu mapes saturu. Atteikšanās no konta noņem pašreiz saglabāto pilnvaru, bet neizdzēš visus uzstādījumus, žurnālus un saglabātās datnes. Vairāk lasiet par [datiem un privātumu](LV-Troubleshooting-and-Data).
 
 ## Pārbaude pirms sākšanas
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/overview.png)
+
+![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/challenge-settings.png)
 
 1. Nospiediet augšējās joslas zobratu Uzstādījumi. Atveriet Lietotnes uzstādījumi un pārbaudiet lauku Laika josla. Ikdienas grafiki izmanto šo laika joslu; noklusējums ir Europe/Riga.
 2. Sadaļā Pamata pārskatiet balsošanu, Boost, Turbo un valūtas darbības. Sadaļā Foto pārskatiet iesniegšanu un pievienošanos. Sadaļā Laika noteikumi pārskatiet grafikus un pauzes.
