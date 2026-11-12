@@ -50,14 +50,16 @@ Normally the app ranks the chosen photos among themselves, then uses its normal 
 
 To prepare a list:
 
-1. Open the challenge settings or **Choose photos** in Discover.
-2. Select the photos in your preferred order.
-3. Set **Submit Only Chosen Photos** if automatic selection must stay within that list.
-4. Save with **Use these photos**.
+1. Open the challenge card’s cog, find **Chosen Photos**, and click **Choose photos**. For an unjoined challenge, use **Choose photos** in **Discover Challenges**.
+2. Select the photos in your preferred order and click **Use these photos**.
+3. In the challenge’s settings, enable **Submit Only Chosen Photos** if ordinary automatic selection must stay within that list.
+4. Click **Save** in the settings window.
+
+For defaults shared by challenges, open **Settings → Entries → Auto-Submit** instead. A chosen list prepares future selection; use Pick photos… when you want to submit selected photos now.
 
 Deselecting and selecting a photo again puts it last. The chooser numbers the saved order.
 
-With chosen-only mode off, the app removes entered IDs only from the challenge’s own Chosen Photos list. When that list becomes empty, the app removes it and inheritance can resume. Inherited lists remain unchanged. With chosen-only mode on, the list stays and entered photos are skipped. A list does not reserve one photo for several challenges.
+With chosen-only mode off, the app removes submitted photos only from the challenge’s own Chosen Photos list. When that list becomes empty, the app removes it and inheritance can resume. Inherited lists remain unchanged. With chosen-only mode on, the list stays and entered photos are skipped. A list does not reserve one photo for several challenges.
 
 With Submit Only on and a chosen list in effect, entered photos remain listed but are skipped for further submissions. When none is usable, ordinary automatic joining or submission waits. The switch alone supplies no photos and has no limiting effect when no chosen list reaches the challenge.
 
@@ -81,27 +83,27 @@ A list does not reserve one photo for several challenges.
 
 The app searches GuruShots’ photo-tag index using your photo tags or words from the challenge theme. It also tries related library tags. If that search finds nothing suitable, it can search the eligible library.
 
-The ranking considers semantic theme fit, or keyword and label matches when semantic information is unavailable. Popularity information helps distinguish candidates. For joining, GuruShots-recommended photos receive preference.
+The app compares the meaning of the challenge theme with the words describing each photo. When it cannot compare those meanings, it looks for matching words and labels instead. Photo popularity also helps determine the order. When joining a challenge, the app gives preference to GuruShots-recommended photos.
 
 **Must Include Tags** requires every specified tag. **Should Include Tags** gives preference without requiring a match. **Submit Even Without a Tag Match** allows a fallback when nothing satisfies the hard tag filter.
 
-Chosen photos must still meet eligibility requirements. This fallback requires Submit Even Without a Tag Match. With chosen-only mode on, the app evaluates hard-tag fallback within the chosen list. Otherwise, it evaluates the whole candidate pool. A matching unchosen candidate can therefore prevent relaxing the hard tags for an unmatched chosen photo.
+Chosen photos must still meet the challenge’s entry requirements. Allowing a photo without all required tags needs Submit Even Without a Tag Match to be on. With chosen-only mode on, the app checks only your chosen list for photos matching all required tags. Otherwise, it checks all photos being considered for submission. If a photo outside your chosen list matches all required tags, the app will not relax those requirements for a chosen photo that does not match.
 
 The app reads the title and description together. Descriptive words such as “epic” can be removed through **Ignore These Words in Challenge Titles**. Remove a word from that list if it matters to the actual subject.
 
-Open themes skip themed search, semantic theme ranking and visual review. Popularity and your explicit tag preferences still matter. Description exclusions, such as “no people,” and letter challenges also affect selection. Their filters can relax when no photo fits and Submit Even Without a Tag Match allows fallback.
+For open themes, the app skips searching for a particular subject, comparing photos with a theme and checking their images. Popularity and your explicit tag preferences still matter. Description exclusions, such as “no people,” and letter challenges also affect selection. Those restrictions can relax when no photo fits and Submit Even Without a Tag Match allows it.
 
 Automatic swaps do not bring back photos previously swapped out of that challenge. Ordinary submission can reuse a swapped-out photo named in Chosen Photos, subject to current eligibility.
 
 ## Local image review and uncertain subjects
 
-Full builds can review up to 12 leading candidates with the local image model. It can reorder photos according to subject evidence, theme fit and popularity. It cannot guarantee that a photo meets the challenge rules.
+In a full build, the app can check the images of up to 12 of its highest-ranked photos on your device. It can change their order based on what they appear to show, how well they fit the theme and their popularity. This check cannot guarantee that a photo meets the challenge rules.
 
-The model can abstain when it has no confident visual match. Missing assets, errors or cancellation can also leave the existing ranking in use. Lite builds do not provide the bundled local image review.
+The image check can leave the order unchanged when it cannot confidently match a photo to the subject. Missing files, an error or cancellation can also leave the existing order in use. Lite builds do not include this image check.
 
-No visual judgment is different from confirmed subject evidence. After an automatic submission, the app can also use semantic and subject-tag evidence to record uncertainty. A model that abstains does not guarantee that no uncertainty is recorded.
+An image check that gives no answer does not confirm that a photo fits the theme. After an automatic submission, the app can also compare the meaning of the words describing the photo and its subject tags with the challenge theme. It can therefore treat the photo as possibly off-topic even when the image check gives no answer.
 
-Chosen photos and manually submitted photos are exempt from this uncertainty recording. Open themes are exempt too.
+The app does not treat user-chosen or manually submitted photos as possibly off-topic for this protection. It does not apply this check to open themes either.
 
 **Protect uncertain auto-submitted photos**, on by default, protects against some automatic Boost and Turbo uses:
 
@@ -111,6 +113,8 @@ Chosen photos and manually submitted photos are exempt from this uncertainty rec
 This setting concerns whether the photo appears to show the subject. It does not resolve an uncertain network submission or guarantee protection from every action.
 
 ## Automatic and emergency submission
+
+Open **Settings → Entries → Auto-Submit**. Enable **Auto-Submit Missing Entries**, adjust **Auto-Submit Schedule** or **Auto-Submit Clock Times**, and click **Save**. To keep the change within one challenge, use its card’s cog. Review **Emergency Submit** separately because it can act even when ordinary auto-submit is off.
 
 Ordinary auto-submit adds at most one photo per cycle. The default four-photo schedule aims for two entries with 30 minutes left, three with 20 minutes left and four with 10 minutes left.
 

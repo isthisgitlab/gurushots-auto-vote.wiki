@@ -14,7 +14,7 @@ For a joined challenge, the first layer supplying a value wins:
 2. An explicit setting for this challenge.
 3. Matching challenge rules, in saved order.
 4. The global default.
-5. The schema default.
+5. The app’s built-in default.
 
 The scenario assignment itself is not overlaid by a phase. A phase cannot set Scenario or Manual Only.
 
@@ -22,7 +22,7 @@ Rules resolve settings individually. One rule can supply exposure while another 
 
 Only one matching profile is inherited: the profile selected by the first matching rule that names an applicable profile. Later matching rules can still supply direct values for settings not already supplied.
 
-A challenge-only setting, such as Manual Only or Scenario, has no operative global value. It starts from its schema default unless a challenge setting or applicable rule/profile supplies it.
+Manual Only and Scenario are choices for individual challenges rather than global defaults. Without a challenge choice or an applicable rule or profile, Manual Only is off and no scenario is selected.
 
 ## Match a recurring challenge
 
@@ -32,7 +32,7 @@ Open **Settings → Challenge Rules**. A rule can combine:
 |---|---|
 | Titles | Any listed title can match. Each title has its own **Is exactly**, **Starts with** or **Contains** mode. Matching ignores case. |
 | Challenge tag | Matches a GuruShots challenge tag, not a photo tag. |
-| Type | Matches the challenge type, such as `flash` or `exhibition`. |
+| Type | Matches the challenge type shown on the card, such as Flash or an exhibition. |
 | Photo count | Matches the number of allowed submissions. The rule field accepts whole numbers 1–10, although current challenges allow at most four photos. |
 | Runs at least / runs at most | Limits total start-to-end duration in hours. Positive values up to 2,000 hours are accepted. |
 | Close time | Matches any listed `HH:MM` closing time in the app’s Timezone, on any date. |
@@ -45,20 +45,20 @@ The optional rule name is only a display label. Naming a rule “Birds” does n
 
 ## Add and edit a rule
 
-1. Open Challenge Rules and add a rule.
+1. Open the cog **Settings → Challenge Rules** and add a rule.
 2. Give it a useful name, such as “Long exhibitions.”
 3. Enter its conditions.
 4. Choose a profile or set its direct behavior.
 5. Move it to the intended position.
-6. Save the settings.
+6. Click **Save**.
 
-For the example, use type `exhibition` and a minimum duration of 168 hours. It will not match a three-day exhibition.
+For the example, copy the exhibition type shown on its challenge card into **Type** and set **Runs at least** to 168 hours. It will not match a three-day exhibition.
 
 Direct behavior can include auto-join, auto-submit, Manual Only, Scenario, Chosen Photos, chosen-only and chosen-order behavior, join timing and photo tags. Leave a field inherited when that rule should not decide it.
 
 Selecting a rule in the dropdown opens its form. Use the arrows to move the selected rule. The removal control requires a second confirmation. Save to persist the changed rule list.
 
-There is no need to copy a whole settings collection for a similar rule. Add another rule and repeat only the conditions or direct fields it needs. For portable copies, use rule export/import through the CLI.
+For a similar rule, add another rule and repeat the required conditions. Select the same profile when both rules should share voting, Boost or Turbo choices. The rule editor does not provide a rule-file import or export control.
 
 ## What rule order changes
 
@@ -126,7 +126,7 @@ The selected original remains unchanged when you save under a different new name
 
 For an existing profile, **Save profile** saves changes and **Discard changes** restores its saved form. Both are available when the form has unsaved changes. Switching away from edits offers Discard changes or Keep editing.
 
-A challenge-only field displays its schema default when inherited. For fields supported only as an enabled override, turning them off removes that profile value rather than storing false.
+An inherited challenge-only field shows the app’s built-in choice. Manual Only can be enabled by a profile; removing that profile choice restores inheritance rather than forcing Manual Only off against another matching rule.
 
 Profile names are trimmed and compared without case differences. Empty names, reserved names and invalid values are rejected. An empty profile is allowed. A save can also be refused when its assigned rules conflict with known manual challenge settings.
 
@@ -134,24 +134,20 @@ Profile names are trimmed and compared without case differences. Empty names, re
 
 Assigning a profile through a rule keeps it inherited. Editing that profile can affect every matching challenge.
 
-Applying a profile to one challenge through its profile control or CLI creates that challenge’s selected values. Treat this as a deliberate change to the challenge, rather than assuming it will behave like rule inheritance.
+Open a challenge card’s cog and find **Profiles**.
 
-The Profiles tab does not provide a delete button. The CLI supports deletion. Deleting a profile removes its rule assignments but preserves those rules’ tags and direct settings.
+1. Select the saved profile.
+2. Click **Apply**.
+3. Review the values shown below.
+4. Click **Save** to save the challenge’s changes.
 
-Use these commands with your own challenge ID and profile name:
+Applying a profile this way sets values for that challenge. It is different from inheriting a profile through a recurring rule.
 
-```text
-gurucli list-profiles
-gurucli save-profile "Late exhibitions" --challenge=<id>
-gurucli apply-profile "Late exhibitions" --challenge=<id>
-gurucli delete-profile "Late exhibitions"
-gurucli title-profile --challenge=<id>
-gurucli list-title-rules
-gurucli export-title-rules rules.json
-gurucli import-title-rules rules.json --yes
-```
+To save the challenge’s current choices for reuse, enter a profile name and click **Save current as profile**. Review the confirmation when replacing an existing profile.
 
-`list-profiles`, `title-profile` and `list-title-rules` inspect configuration. Saving, applying, deleting and importing change it. Export writes a local file. Inspect an imported rule set before authorizing it: broad rules can enable spending.
+The global Profiles tab does not offer deletion. The profile controls inside a challenge’s settings do: select a profile, click **Delete**, and confirm with **Confirm delete?**. Deleting it removes its assignments from rules but keeps those rules’ tags and direct settings.
+
+For example, apply “Title exposure” to one challenge, inspect its Exposure value, and save. If the goal is to affect each future recurrence instead, select that profile in a matching challenge rule. Review broad rules before saving because they can enable automatic submissions or spending.
 
 ## Related pages
 

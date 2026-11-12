@@ -6,7 +6,7 @@ Lietotnes preferences nosaka saskarni, pulksteņa laiku interpretāciju, pieteik
 
 Šī pamācība apraksta pašreizējo izstrādes versiju. Pirms salīdzināšanas ar savu lietotni izlasiet [versiju tvērumu](Home#versiju-tvērums).
 
-Pilnajā shēmā ir **107 atslēgas: 103 grupēti uzstādījumi un četras negrupētas iekšējā stāvokļa vērtības**. Ārpus shēmas esošās lietotnes preferences šim skaitam nepieskaita.
+Atveriet zobrata pogu **Uzstādījumi → Lietotnes uzstādījumi**, lai mainītu izskatu, valodu, laika joslu un savienojuma preferences. Palaišanas un atrašanas vadīklas meklējiet **Pamata → Vispārīgi**.
 
 ## Uzstādījuma atrašana un saglabāšana
 
@@ -19,49 +19,47 @@ Ja filtrs atrod uzstādījuma nosaukumu, nosaukumu atbilstībai ir priekšroka p
 
 Galvenā saglabāšanas darbība neaizstāj profilu, noteikumu vai scenāriju redaktoru atsevišķo saglabāšanu. Izmantojiet to pašu vadīklas un ievērojiet brīdinājumus par nesaglabātu darbu. Sadaļas paslēpšana ar filtru nenozīmē, ka tās izmaiņas ir atmestas.
 
-Atiestatīšanas vadīkla atjauno piemērojamo noklusējumu. Izaicinājuma vērtības noņemšana var atklāt noteikuma vai profila vērtību, nevis shēmas noklusējumu. Pirms mantotās darbības atiestatīšanas izlasiet [Izaicinājumu noteikumi un profili](LV-Challenge-Rules-and-Profiles).
+Atiestatīšanas vadīkla atjauno piemērojamo noklusējumu. Izaicinājuma vērtības noņemšana var atklāt noteikuma vai profila vērtību, nevis iebūvēto noklusējumu. Pirms mantotās darbības atiestatīšanas izlasiet [Izaicinājumu noteikumi un profili](LV-Challenge-Rules-and-Profiles).
 
 ## Izskats un valoda
 
-Šīs ir lietotnes preferences, nevis shēmas atslēgas.
+Atveriet **Uzstādījumi → Lietotnes uzstādījumi**. Laukā **Tēma** izvēlieties krāsas, bet laukā **Valoda** — **English** vai **Latviešu**. Nospiediet **Saglabāt**.
 
-| Saskarnes nosaukums un atslēga | Noklusējums un atļautās vērtības | Darbība un piemērs |
+| Uzstādījums | Noklusējums | Izvēle, mērķis un piemērs |
 |---|---|---|
-| **Tēma** — `theme` | `light`; izvēlieties tālāk norādītu atbalstīto tēmu. | Maina saskarnes krāsas. Piemēram, `dark` dod tumšāku skatu un nemaina balsošanu. |
-| **Valoda** — `language` | `en`; `en` vai `lv`. | Izvēlas angļu vai latviešu saskarni. Piemēram, pārslēdziet valodu uz latviešu, saglabājot tās pašas balsošanas vērtības. |
+| **Tēma** | **Gaišs** | Izvēlieties tēmu sarakstā. Piemēram, **Tumšs** dod tumšāku skatu. Tas maina izskatu, nevis balsošanu. |
+| **Valoda** | **English** | Izvēlieties **English** vai **Latviešu**. Saskarne maina valodu, bet balsošanas izvēles paliek. |
 
-Atbalstītie tēmu identifikatori:
+Tēmu sarakstā ir Gaišs, Tumšs, Kēksiņš, Kamene, Smaragds, Korporatīvs, Synthwave, Retro, Kiberpanks, Valentīndiena, Helovīns, Dārzs, Mežs, Akva, Lo-Fi, Pasteļi, Fantāzija, Karkass, Melns, Luksuss, Drakula, CMYK, Rudens, Bizness, Skābe, Limonāde, Nakts, Kafija, Ziema, Krēsla, Nord, Saulriets, Karameļu latte, Bezdibenis un Zīds.
 
-`light`, `dark`, `cupcake`, `bumblebee`, `emerald`, `corporate`, `synthwave`, `retro`, `cyberpunk`, `valentine`, `halloween`, `garden`, `forest`, `aqua`, `lofi`, `pastel`, `fantasy`, `wireframe`, `black`, `luxury`, `dracula`, `cmyk`, `autumn`, `business`, `acid`, `lemonade`, `night`, `coffee`, `winter`, `dim`, `nord`, `sunset`, `caramellatte`, `abyss`, `silk`.
-
-Parasti šīs preferences pieder darbojošajai lietotnei. Pārī savienotā tālvadības lapā tēmu, valodu un abas kompakto kartīšu preferences glabā pašā tālvadības ierīcē. Tālruņa skata maiņa nemaina saimniekierīces balsošanu.
+Pārī savienotā tālvadības lapā tēma, valoda un kompakto kartīšu izvēles pieder tās ierīcei. Tālruņa skata maiņa nemaina tās lietotnes balsošanu, kuru vadāt.
 
 ## Laika josla un papildu joslas
 
-**Laika josla** (`timezone`) pēc noklusējuma ir `Europe/Riga`. Tā nosaka ikdienas pulksteņa noteikumus, beigu laika interpretāciju un laiku attēlojumu. Tā ir globāla, nevis katram izaicinājumam atsevišķa.
+Atveriet **Uzstādījumi → Lietotnes uzstādījumi → Laika josla**. Noklusējums ir **Europe/Riga**. Šī kopējā izvēle nosaka ikdienas balsošanas un iesniegšanas laikus, laiku attēlojumu un izaicinājumu beigu laika noteikumus.
 
-Iebūvētās izvēles ietver `Europe/Riga` un `UTC`. Ar laika joslas vadīklu var pievienot atbalstītu IANA joslu, piemēram, `Europe/London`. Vērtība `local` izmanto ierīces laika joslu.
+1. Izvēlieties **Europe/Riga** vai **UTC**, vai ar pogu **+** pievienojiet atbalstītu joslu, piemēram, **Europe/London**.
+2. Izvēlieties izmantojamo joslu.
+3. Nospiediet **Saglabāt** un pārbaudiet attēlotos izaicinājumu laikus.
 
-Ja vērtības nav, izmanto `Europe/Riga`. Tukša vai nezināma vērtība nozīmē UTC. Atpazītie nosaukumi ir atkarīgi no platformas laika joslu datiem, tāpēc pēc papildu joslas pievienošanas pārbaudiet attēlotos laikus.
+Derīgas papildu joslas pievienošana uzreiz izvēlas to formā. Poga **×** noņem izvēlēto papildu joslu un izvēlas **Europe/Riga**. Lai paturētu kādu no šīm izmaiņām, nospiediet **Saglabāt**. Iebūvētās Europe/Riga un UTC izvēles tā noņemt nevar.
 
-Piemērs: ikdienas balsošanas laiks `09:00` seko Europe/Riga, kamēr tā ir izvēlēta, arī tad, ja dators atrodas citur. Relatīvs nosacījums, piemēram, 4 stundas pirms beigām, joprojām seko izaicinājuma faktiskajam termiņam.
+Piemēram, ikdienas balsošanas laiks 09:00 seko Europe/Riga, kamēr tā ir izvēlēta, arī tad, ja dators atrodas citur. Relatīvs laiks, piemēram, 4 stundas pirms beigām, joprojām seko faktiskajam termiņam.
 
-`customTimezones` noklusējums ir `[]`. Tas ir izvēlnes papildu pieņemto laika joslu saraksts, nevis otra aktīvā josla. Pievienojot `Europe/London`, to var izvēlēties, bet aktīvā josla nemainās, kamēr to neizvēlaties. Sarakstā ir virknes, un shēma nenosaka ierakstu skaita ierobežojumu. Iebūvētās izvēles ar papildu ierakstu noņemšanas vadīklu nevar izdzēst.
-
-Pāreja uz vasaras vai ziemas laiku var mainīt ikdienas notikumu brīžus. Skatiet [Balsošana un tās laiki](LV-Voting-and-Timing).
+Ja ierīce laika joslas nosaukumu neatpazīst, var tikt rādīti UTC laiki. Pēc joslas pievienošanas pārbaudiet skatu. Pāreja uz vasaras vai ziemas laiku var mainīt ikdienas notikumu brīžus. Skatiet [Balsošana un tās laiki](LV-Voting-and-Timing).
 
 ## Pārbaudes biežums
 
-Abi pārbaudes biežuma lauki pieņem daļskaitļus. Piemēram, 1,5 minūtes ir 90 sekundes.
+Atveriet **Uzstādījumi → Lietotnes uzstādījumi → Pārbaudes biežums**. Laukos **Min** un **Max** ievadiet veselas minūtes un nospiediet **Saglabāt**.
 
-Saskarne pārāk mazu `Max` vērtību palielina līdz `Min`. Ja saglabātā `Max` vērtība ir mazāka par `Min`, parastā plānošana izmanto `Min` kā nemainīgu intervālu.
+Izvēlieties **Max**, kas nav mazāks par **Min**. Saskarne to palielina, ja vajadzīgs.
 
 Lietotnes pārbaudes biežumam ir divi lauki:
 
-| Lauks un atslēga | Noklusējums | Robežas un mērvienība |
+| Lauks | Noklusējums | Robežas un mērvienība |
 |---|---|---|
-| **Min** — `checkFrequencyMin` | 3 | 1–60 minūtes. |
-| **Max** — `checkFrequencyMax` | 3 | 1–60 minūtes |
+| **Min** | 3 | 1–60 minūtes. |
+| **Max** | 3 | 1–60 minūtes |
 
 Abi ir globāli. Vienādas vērtības dod nemainīgu parasto intervālu. Atšķirīgas vērtības ļauj katram ciklam izvēlēties nejaušu intervālu šajās robežās.
 
@@ -69,27 +67,22 @@ Piemērs: Min 3 un Max 5 nozīmē parastās pārbaudes ar 3–5 minūšu interv�
 
 Nav jāsamazina parastais intervāls tikai tāpēc, lai atdarinātu noslēguma balsošanu. **Pēdējās minūtes pārbaudes biežums** atsevišķi nosaka biežākās noslēguma pārbaudes. Laiku lapā aprakstīti svarīgie brīži, minimālā pauze un atkārtošana pēc ielādes kļūmes.
 
-## Pieprasījumu atkārtošana un gaidīšanas laiks
+## Pieprasījumu atkārtošana
 
-Gaidīšanas laiks pieņem arī sekunžu daļskaitļus. Piemēram, 1,5 sekundes ir 1500 milisekundes.
+Atveriet **Uzstādījumi → Lietotnes uzstādījumi → Uzticamība**. Mainiet tālāk norādītos laukus un nospiediet **Saglabāt**. Tie attiecas uz visu lietotni.
 
-Šīs ir globālas lietotnes preferences. Tās nevar atsevišķi noteikt katram izaicinājumam.
-
-| Saskarnes nosaukums vai saglabātā preference | Noklusējums | Atļautās vērtības un piemērs |
+| Uzstādījums | Noklusējums un robežas | Ko izvēlēties un kāpēc |
 |---|---|---|
-| **Atkārtoti mēģinājumi** — `apiMaxRetries` | 3 | Vesels skaitlis 0–10. `0` izslēdz īslaicīgu kļūmju atkārtošanu. Piemēram, 2 atļauj divus atkārtojumus pēc sākotnējā piemērotā pieprasījuma. |
-| **Pauze starp mēģinājumiem (ms)** — `apiRetryBaseDelayMs` | 1000 ms | Vesels skaitlis 100–10 000 ms; saskarnes solis ir 100 ms. Tā ir augošās atkārtojumu pauzes sākumvērtība, nevis nemainīga kopējā pauze. Piemēram, 2000 sāk ar 2 sekunžu pamatu. |
-| **Gaidīšanas laiks** — `apiTimeout` | 30 sekundes | 1–300 sekundes. Šai saglabātajai pieprasījumu preferencei pašreizējā lietotnes uzstādījumu panelī nav skaitliska lauka. Piemēram, 60 ļauj parastam pieprasījumam gaidīt līdz minūtei pirms noildzes apstrādes. |
+| **Atkārtoti mēģinājumi** | 3; veseli skaitļi 0–10 | Izvēlieties, cik reižu atkārtot piemērotas īslaicīgas kļūmes. Piemēram, 2 atļauj divus atkārtojumus pēc pirmā pieprasījuma. Nulle tos izslēdz. |
+| **Pauze starp mēģinājumiem (ms)** | 1000; veseli skaitļi 100–10 000 ar 100 ms soli | Nosaka sākuma pauzi pirms atkārtojumiem; turpmākās pauzes pieaug. Tūkstoš milisekundes ir viena sekunde. Piemēram, izvēlieties 2000 divu sekunžu sākuma pauzei. |
 
-Atkārtojumi attiecas uz piemērotām īslaicīgām kļūmēm. Tas nenozīmē, ka atkārto katru darbību. Valūtas tērēšanai ir atsevišķs vienreizējas nosūtīšanas ceļš; neskaidrs rezultāts nav atļauja tērēt vēlreiz.
-
-Garāks gaidīšanas laiks var pagarināt neveiksmīgu ciklu. Tas neizlabo nepareizus pieteikšanās datus un negarantē, ka noilgušais pieprasījums nesasniedza GuruShots.
+Šīs vadīklas neatkārto visas darbības. Valūtas tēriņus apstrādā atsevišķi. Pieprasījums bez atbildes tomēr var būt izpildīts; neuzskatiet to par atļauju tērēt vēlreiz. Atkārtojumu maiņa neizlabo nederīgus pieteikšanās datus.
 
 ## Pieteikšanās saglabāšana
 
-**Saglabāt pieteikšanos** (`stayLoggedIn`) ir pieteikšanās ekrāna preference. Noklusējums ir `false`; atļauts `true` vai `false`.
+Pieteikšanās ekrānā pirms pieteikšanās ieslēdziet vai izslēdziet **Saglabāt pieteikšanos**. Noklusējumā tas ir izslēgts.
 
-Ieslēdziet to, ja vēlaties saglabāt pieteikšanos nākamajām palaišanas reizēm. Atstājiet izslēgtu, ja vēlaties pieteikties atkārtoti. Piemēram, koplietotā datorā saglabāšanu var atstāt izslēgtu, bet personīgai bez uzraudzības darbojošai instancei tā var būt vajadzīga darbības atsākšanai.
+Ieslēdziet to, ja vēlaties saglabāt pieteikšanos nākamajām palaišanas reizēm. Atstājiet izslēgtu, ja vēlaties pieteikties atkārtoti. Piemēram, koplietotā datorā saglabāšanu var atstāt izslēgtu, bet personīgā ierīcē atstātai lietotnei tā var būt vajadzīga darbības atsākšanai.
 
 Šī preference pati nesāk balsošanu. Pieteikšanās un automātiskās balsošanas atjaunošana ir atsevišķas darbības.
 
@@ -97,52 +90,31 @@ Neievietojiet saglabātos autentifikācijas datus atbalsta pieteikumā, wiki pie
 
 ## Palaišana, atrašana un kompaktās kartītes
 
-Šie četri ieraksti pieder grupētajai shēmai.
+Pirmajām divām vadīklām atveriet **Uzstādījumi → Pamata → Vispārīgi**. Kompaktajām kartītēm atveriet **Uzstādījumi → Lietotnes uzstādījumi → Attēlojums**. Mainiet lauku vai slēdzi un nospiediet **Saglabāt**. Kompaktas kartītes var izvēlēties arī atsevišķa izaicinājuma uzstādījumos.
 
-| Saskarnes nosaukums un atslēga | Noklusējums; vērtības; tvērums | Skaidrojums un piemērs |
+| Uzstādījums | Noklusējums; izvēles; tvērums | Skaidrojums un piemērs |
 |---|---|---|
-| **Gaidīt pēc palaišanas, pirms atsākt automātisko balsošanu** — `autovoteStartupDelay` | 60 sekundes; vesels skaitlis 0–3600; globāls. | Atliek pārtrauktas automātiskās sesijas atjaunošanu. `0` atsāk uzreiz. Piemēram, 120 dod iespēju pēc palaišanas pārskatīt uzstādījumus, pirms automatizācija atsāk darbības. |
-| **Cik stundas uz priekšu rādīt gaidāmos izaicinājumus** — `discoverUpcomingHours` | 24 stundas; vesels skaitlis 0–168; globāls. | Atrašanas skatā iekļauj gaidāmos izaicinājumus šajā periodā. `0` rāda tikai atvērtos. Piemēram, 48 ļauj sagatavot foto izaicinājumiem, kas sāksies divu dienu laikā. |
-| **Kompaktas kartītes** — `compactCards` | `false`; loģiska vērtība; globāls noklusējums ar izaicinājumu vērtībām. | Izmanto mazāku izaicinājuma kartīti. Piemēram, lielāko daļu atstājiet kompaktu, bet svarīgo izaicinājumu detalizētu. Tas maina attēlojumu, nevis automatizāciju. |
-| **Darbības kompaktajās kartītēs** — `compactCardActions` | `false`; loģiska vērtība; globāls. | Rāda darbību pogas kompaktajās kartītēs. Piemēram, ieslēdziet, lai manuālās darbības būtu pieejamas bez katras kartītes izvēršanas. Tas nemaina detalizēto kartīšu automatizāciju. |
+| **Gaidīt pēc palaišanas, pirms atsākt automātisko balsošanu** | 60 sekundes; vesels skaitlis 0–3600; globāls. | Atliek pārtrauktas automātiskās sesijas atjaunošanu. `0` atsāk uzreiz. Piemēram, 120 dod iespēju pēc palaišanas pārskatīt uzstādījumus, pirms automatizācija atsāk darbības. |
+| **Cik stundas uz priekšu rādīt gaidāmos izaicinājumus** | 24 stundas; vesels skaitlis 0–168; globāls. | Atrašanas skatā iekļauj gaidāmos izaicinājumus šajā periodā. `0` rāda tikai atvērtos. Piemēram, 48 ļauj sagatavot foto izaicinājumiem, kas sāksies divu dienu laikā. |
+| **Kompaktas kartītes** | Izslēgts; slēdzis; globāls noklusējums ar izaicinājumu vērtībām. | Izmanto mazāku izaicinājuma kartīti. Piemēram, lielāko daļu atstājiet kompaktu, bet svarīgo izaicinājumu detalizētu. Tas maina attēlojumu, nevis automatizāciju. |
+| **Darbības kompaktajās kartītēs** | Izslēgts; slēdzis; globāls. | Rāda darbību pogas kompaktajās kartītēs. Piemēram, ieslēdziet, lai manuālās darbības būtu pieejamas bez katras kartītes izvēršanas. Tas nemaina detalizēto kartīšu automatizāciju. |
 
-Palaišanas gaidīšanas laikā tūlītējas sākšanas poga sāk sesiju, bet atteikšanās no atsākšanas atceļ atjaunošanu. Gaidīšanu skaita no lietotnes palaišanas, nevis uzstādījumu loga atvēršanas.
+Palaišanas gaidīšanas laikā **Sākt tūlīt** sāk sesiju, bet **Neatsākt** atceļ atjaunošanu. Gaidīšanu skaita no lietotnes palaišanas, nevis uzstādījumu loga atvēršanas.
 
-Tieša CLI komanda `start` šo atjaunošanas pauzi negaida. Arī jau darbojošos Android vietējo pakalpojumu var pārņemt bez jaunas gaidīšanas.
+Jau darbojošs Android fona pakalpojums var turpināt bez jaunas palaišanas gaidīšanas.
 
 Gaidāma izaicinājuma atrašana tam nepievienojas pirms sākuma. Arī iepriekšēja foto izvēle pati par sevi nepievienojas izaicinājumam.
 
-Tālvadības lapā kompakto kartīšu preferences pieder tās ierīces skatam. Tās nemaina saimniekierīces darbību mērķus.
+Tālvadības lapā kompakto kartīšu preferences pieder tās ierīces skatam. Tās nemaina lietotnes darbības ierīcē, kurā notiek balsošana.
 
-## Shēmas iekšējais stāvoklis
+## Saglabātie dati un privātums
 
-Šīm četrām shēmas atslēgām nav uzstādījumu grupas. Tās pārvalda lietotnes darbības, nevis parastie maināmie lauki.
+Izmantojiet lietotnes sākšanas, apturēšanas un atjaunināšanas vadīklas, nevis mēģiniet paši mainīt saglabāto sesijas informāciju. Lietotne pati atceras sesijas atsākšanu, izlaistos atjauninājumus, paziņojumu apstiprinājumus un logu novietojumu.
 
-| Atslēga | Noklusējums un derīgā forma | Mērķis un piemērs |
-|---|---|---|
-| `autovoteRunning` | `false`; loģiska vērtība. | Saglabā sākšanas un apturēšanas stāvokli atjaunošanai. Sākot balsošanu, to atzīmē; nākamajā palaišanā var piedāvāt atsākšanu. |
-| `autovoteStartedLaunch` | `0`; nenegatīvs vesels skaitlis, milisekundes kopš Unix laika sākuma. | Norāda palaišanu, kurā sesija patiešām sākta. `0` nozīmē nezināmu vai nekad nesāktu. Datora miega un aizvēršanas darbības var atšķirt aktīvu sesiju no gaidāmas atjaunošanas. |
-| `skipUpdateVersion` | `''`; virkne. | Saglabā izlaisto atjauninājuma versiju platformās, kas izmanto šo vērtību. Tukša virkne nozīmē, ka tādas nav. To pārvalda atjauninātāja izlaišanas darbība; darbvirsma izmanto arī atjauninājumu metadatus. |
-| `noticeAcknowledgedVersion` | `0`; nenegatīvs vesels skaitlis. | Saglabā neoficiālās lietotnes paziņojuma apstiprinājumu. `0` nozīmē, ka tas nav apstiprināts. Jaunāka paziņojuma versija var prasīt apstiprinājumu vēlreiz. |
+Vietējie dati var saturēt pieteikšanās informāciju, preferences, izaicinājumu izvēles un scenāriju progresu. Preferenču atiestatīšana negarantē visu piekļuves datu vai saglabāto kopiju dzēšanu. Pirms žurnāla vai rezerves kopijas kopīgošanas pārbaudiet, vai tajā nav privātu konta datu. Atbalstītās dzēšanas un atjaunošanas darbības ir lapā [Problēmu novēršana un dati](LV-Troubleshooting-and-Data).
 
-Nesāciet sesiju, rediģējot šīs vērtības. Izmantojiet saskarnes vai CLI darbības, lai darbības stāvoklis atbilstu saglabātajam.
-
-## Citi lietotnes saglabātie dati
-
-Tālāk norādītais neietilpst četrās iekšējās shēmas atslēgās:
-
-- `app.mock` izvēlas demonstrācijas darbību. Izlaistajās būvēs noklusējums ir izslēgts, bet izstrādes vidē tas var būt ieslēgts. Demonstrācijas darbības nav darbības reālā GuruShots kontā.
-- `app.onboardingCompleted` noklusējums ir `false`; tas saglabā ievada pabeigšanu.
-- `app.windowBounds` glabā datora logu novietojumu un izmērus. Sākotnējais pieteikšanās un galvenā loga izmērs ir 800 × 960, bet novietojumu izvēlas sistēma.
-- `auth` glabā pieteikšanās stāvokli, arī privātās autentifikācijas vērtības un pēdējo lietotājvārdu.
-- `defaults`, `profiles`, `rules` un `challenges` glabā globālās vērtības, atkārtoti izmantojamos profilus, sakārtotos noteikumus un izaicinājumu izvēles vai piespraudes.
-- `scenarios` glabā scenāriju dokumentus. Izpildes progress un citi ieraksti, piemēram, foto vecums un valūtas lietošanas vēsture, ir pārvaldīts stāvoklis, nevis rediģējamas uzstādījumu rindas.
-- `version` un `imported` apraksta konfigurācijas formātu un importa ierakstu.
-
-Piemēram, datora loga pārvietošana maina loga stāvokli, nevis balsošanas vērtību. Foto piespraušana maina izaicinājuma izvēles, nevis pievieno jaunu shēmas uzstādījumu.
-
-`config.json` ir saglabāto uzstādījumu patiesības avots. Izņēmums ir tālvadības vietējās skata preferences. Nemainiet autentifikācijas vai darbības stāvokli ar roku, lai labotu sesiju; izmantojiet [Problēmu novēršana un dati](LV-Troubleshooting-and-Data).
+Pārī savienotā tālvadības lapā izskats un kompaktās kartītes pieder tās ierīcei. Citas izvēles maina tās lietotnes darbību, kas balso jūsu kontā. Tālvadības cilnes aizvēršana nepadara nederīgas saglabātās savienošanas saites kopijas. Lai atceltu piekļuvi, izmantojiet **Atiestatīt savienošanu pārī**.
 
 ## Saistītās lapas
 
-[Balsošanas uzstādījumi](LV-Settings-Voting) · [Boost un Turbo uzstādījumi](LV-Settings-Boost-and-Turbo) · [Balsošana un tās laiki](LV-Voting-and-Timing) · [Tālvadība](LV-Remote-Access) · [Darbvirsma, Android un tīmeklis](LV-Desktop-Android-and-Web) · [CLI](LV-CLI)
+[Balsošanas uzstādījumi](LV-Settings-Voting) · [Boost un Turbo uzstādījumi](LV-Settings-Boost-and-Turbo) · [Balsošana un tās laiki](LV-Voting-and-Timing) · [Tālvadība](LV-Remote-Access) · [Darbvirsma, Android un tīmeklis](LV-Desktop-Android-and-Web)

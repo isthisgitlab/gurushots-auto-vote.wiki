@@ -20,9 +20,8 @@ Choose your operating system and processor architecture:
 | macOS with Apple silicon | arm64 `.dmg` or `.app.zip` |
 | Linux x64 | Matching `.AppImage` |
 | Android 8 or later | `.apk` |
-| macOS or Linux terminal | Matching CLI executable |
 
-There is no Windows CLI download. Full builds include the local image model. Lite builds omit it and its runtime, so automatic selection works without the visual check. Snap Turbo needs model support unless its explicit no-model option is enabled. The model can make mistakes or abstain.
+Full downloads include a local image model that helps check photo subjects. Lite downloads omit it, so automatic selection works without the visual check. Snap Turbo normally needs the model. A separate option allows simpler answers without it; read [Full and lite builds](EN-Desktop-Android-and-Web#full-and-lite-builds) before enabling that option. The model can make mistakes or be unable to judge a photo.
 
 ## Install on a computer
 
@@ -32,13 +31,7 @@ There is no Windows CLI download. Full builds include the local image model. Lit
 
 Downloads are not publisher-signed. Windows may show SmartScreen and macOS may show Gatekeeper. Check where the file came from before choosing to proceed.
 
-If you choose to remove quarantine from the downloaded macOS app, the command for the standard Applications location is:
-
-```sh
-xattr -rd com.apple.quarantine /Applications/GuruShotsAutoVote.app
-```
-
-This removes the quarantine flag from that app. It does not verify the download or make it trustworthy.
+If macOS blocks an app from an unidentified developer, first check its origin. If you decide to proceed, open System Settings → Privacy & Security after the blocked launch and use Open Anyway if macOS offers it. This creates an exception; it does not verify the app. Follow [Apple's instructions](https://support.apple.com/en-ie/102445) for your macOS version.
 
 ## Install on Android
 
@@ -51,9 +44,9 @@ Android and device-vendor controls can still stop background work. See [platform
 
 ## Sign in and choose session retention
 
-1. Select your language and theme.
-2. Enter your GuruShots email and password in the login screen.
-3. Choose whether to remember the login, then sign in.
+1. On the login screen, select your language and theme.
+2. Enter your GuruShots email in Username and your password in Password.
+3. Select Stay logged in if you want to retain the session, then click Login.
 
 Session retention is off by default. With it off and automatic voting stopped, a later launch may ask you to sign in again. An armed Android voting session retains the session needed for background work.
 
@@ -61,19 +54,19 @@ The app stores an authentication token locally. Treat the app-data folder as pri
 
 ## Review before starting
 
-1. Open Settings and confirm the timezone. Daily clock schedules use the app timezone, whose default is `Europe/Riga`.
-2. Review voting, Boost, Turbo, submission and currency settings.
-3. Open each challenge's settings if it needs different behavior.
-4. Start auto-vote and inspect the first cycle's status and logs.
+1. Click the top-bar cog, Settings. Open Application Settings and check Timezone. Daily clock schedules use this timezone; the default is Europe/Riga.
+2. Open Core to review voting, Boost, Turbo and currency actions. Open Entries to review submission and joining. Open Timing Overrides for schedules and pauses.
+3. Click Save. For a challenge that needs different behavior, open its card's cog, change its settings and click Save there.
+4. On the main screen, click Start Auto Vote and check the first cycle's status. On desktop, choose Help → Logs from the application menu. On Android or a paired phone, use the document-shaped Logs button in the top bar to see what ran or was skipped.
 
 Defaults do not mean that every action is off. Auto-Apply Boost and Auto-Earn Turbo are enabled by default. Ordinary Auto-Submit, Auto-Join, automatic key use, swaps and exposure fills are off. Emergency Submit is separately enabled with a five-minute window and can submit missing photos and apply available Boost or won Turbo.
 
-Use Manual Only on a challenge if you want its automatic actions stopped. Its explicit manual controls remain available.
+To stop automatic actions for one challenge, open its card's cog → Core → General. Enable Manual Only and click Save. The card's explicit manual controls remain available.
 
 ## Keep one active voter
 
-Do not start the desktop app, CLI and Android voter together for the same account. Stop the current voter before moving to another device.
+Do not let the computer and Android app vote independently for the same account at the same time. On the current voter, click Stop Auto Vote before starting on another device.
 
 A paired phone is different: it controls the running desktop app. Closing the phone page does not stop that desktop voter. Closing the desktop window or allowing the computer to sleep prevents it from continuing normally.
 
-Related: [Daily use](EN-Daily-Use) · [Examples](EN-Examples) · [Remote access](EN-Remote-Access) · [CLI](EN-CLI)
+Related: [Daily use](EN-Daily-Use) · [Examples](EN-Examples) · [Remote access](EN-Remote-Access)

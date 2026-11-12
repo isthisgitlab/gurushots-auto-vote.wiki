@@ -22,9 +22,8 @@ Izvēlieties operētājsistēmai un procesoram atbilstošu failu:
 | macOS ar Apple silicon | arm64 `.dmg` vai `.app.zip` |
 | Linux x64 | Atbilstošais `.AppImage` |
 | Android 8 vai jaunāks | `.apk` |
-| macOS vai Linux terminālis | Atbilstošais komandrindas izpildfails |
 
-Windows komandrindas lejupielādes nav. Pilnajā būvē ir vietējais attēlu modelis. Lite būvē tā un tā izpildvides nav, tāpēc automātiskā atlase darbojas bez vizuālās pārbaudes. Snap Turbo vajadzīgs modeļa atbalsts, ja vien nav ieslēgta īpašā darbība bez modeļa. Modelis var kļūdīties vai atteikties vērtēt.
+Pilnajā lejupielādē ir vietējais attēlu modelis, kas palīdz pārbaudīt foto tēmu. Lite lejupielādē tā nav, tāpēc automātiskā atlase darbojas bez vizuālās pārbaudes. Snap Turbo parasti vajadzīgs modelis. Atsevišķa iespēja ļauj sniegt vienkāršotas atbildes bez tā; pirms ieslēgšanas izlasiet [Pilnās un lite būves](LV-Desktop-Android-and-Web#pilnās-un-lite-būves). Modelis var kļūdīties vai nespēt novērtēt foto.
 
 ## Uzstādīšana datorā
 
@@ -34,13 +33,7 @@ Windows komandrindas lejupielādes nav. Pilnajā būvē ir vietējais attēlu mo
 
 Lejupielādēm nav izdevēja paraksta. Windows var parādīt SmartScreen brīdinājumu, bet macOS var parādīt Gatekeeper brīdinājumu. Pirms turpināšanas pārbaudiet faila izcelsmi.
 
-Ja izvēlaties noņemt karantīnas atzīmi lejupielādētajai macOS lietotnei standarta vietā, izmantojiet:
-
-```sh
-xattr -rd com.apple.quarantine /Applications/GuruShotsAutoVote.app
-```
-
-Komanda noņem karantīnas atzīmi šai lietotnei. Tā nepārbauda lejupielādi un neapliecina tās uzticamību.
+Ja macOS bloķē nepazīstama izstrādātāja lietotni, vispirms pārbaudiet tās izcelsmi. Ja izvēlaties turpināt, pēc bloķētās atvēršanas atveriet sistēmas sadaļu System Settings → Privacy & Security un izmantojiet Open Anyway, ja macOS to piedāvā. Šis izņēmums nepārbauda lietotnes uzticamību. Sekojiet savai macOS versijai atbilstošajai [Apple pamācībai](https://support.apple.com/en-ie/102445).
 
 ## Uzstādīšana Android ierīcē
 
@@ -53,9 +46,9 @@ Android un ierīces ražotāja ierobežojumi joprojām var apturēt darbu fonā.
 
 ## Pieteikšanās un sesijas saglabāšana
 
-1. Izvēlieties valodu un izskata motīvu.
-2. Pieteikšanās logā ievadiet savu GuruShots e-pastu un paroli.
-3. Izvēlieties, vai saglabāt pieteikšanos, un piesakieties.
+1. Pieteikšanās logā izvēlieties valodu un tēmu.
+2. Laukā Lietotājvārds ievadiet savu GuruShots e-pastu, bet laukā Parole ievadiet paroli.
+3. Ja vēlaties saglabāt sesiju, atzīmējiet Saglabāt pieteikšanos. Nospiediet Pieteikties.
 
 Pēc noklusējuma pieteikšanās saglabāšana ir izslēgta. Ja tā ir izslēgta un automātiskā balsošana apturēta, nākamajā atvēršanas reizē var būt jāpiesakās atkārtoti. Ieslēgta Android balsošanas sesija saglabā darbam fonā vajadzīgo piekļuvi.
 
@@ -63,19 +56,19 @@ Lietotne saglabā autentifikācijas pilnvaru vietējā ierīcē. Neizpaudiet lie
 
 ## Pārbaude pirms sākšanas
 
-1. Atveriet uzstādījumus un pārbaudiet laika joslu. Ikdienas grafiki izmanto lietotnes laika joslu; noklusējuma vērtība ir `Europe/Riga`.
-2. Pārskatiet balsošanas, Boost, Turbo, iesniegšanas un valūtas uzstādījumus.
-3. Ja vajadzīgs, atveriet atsevišķa izaicinājuma uzstādījumus.
-4. Sāciet automātisko balsošanu un pārbaudiet pirmā cikla statusu un žurnālu.
+1. Nospiediet augšējās joslas zobratu Uzstādījumi. Atveriet Lietotnes uzstādījumi un pārbaudiet lauku Laika josla. Ikdienas grafiki izmanto šo laika joslu; noklusējums ir Europe/Riga.
+2. Sadaļā Pamata pārskatiet balsošanu, Boost, Turbo un valūtas darbības. Sadaļā Foto pārskatiet iesniegšanu un pievienošanos. Sadaļā Laika noteikumi pārskatiet grafikus un pauzes.
+3. Nospiediet Saglabāt. Ja vienam izaicinājumam vajadzīga cita darbība, atveriet tā kartītes zobratu, mainiet vērtības un nospiediet Saglabāt arī tur.
+4. Galvenajā logā nospiediet Sākt automātisko balsošanu un pārbaudiet pirmā cikla statusu. Datorā lietotnes izvēlnē izvēlieties Palīdzība → Žurnāli. Android vai pārī savienotā tālrunī izmantojiet dokumenta formas pogu Žurnāli augšējā joslā, lai redzētu izpildītās un izlaistās darbības.
 
 Noklusējuma vērtības nenozīmē, ka visas darbības ir izslēgtas. Automātiska Boost izmantošana un Turbo iegūšana ir ieslēgta. Parastā automātiskā iesniegšana, pievienošanās, atslēgu izmantošana, foto maiņa un ekspozīcijas papildināšana ar valūtu ir izslēgta. Ārkārtas iesniegšana darbojas atsevišķi: noklusējuma logs ir piecas minūtes. Tajā lietotne var iesniegt trūkstošos foto un izmantot pieejamu Boost vai iegūtu Turbo.
 
-Ieslēdziet Manual Only, ja vēlaties apturēt visas konkrētā izaicinājuma automātiskās darbības. Manuālās darbības paliek pieejamas.
+Lai apturētu viena izaicinājuma automātiskās darbības, atveriet tā kartītes zobratu → Pamata → Vispārīgi. Ieslēdziet Tikai manuāli un nospiediet Saglabāt. Kartītes manuālās darbības paliek pieejamas.
 
 ## Viena aktīva balsošanas instance
 
-Nedarbiniet datora lietotni, komandrindu un Android balsotāju vienlaikus vienam kontam. Pirms ierīces maiņas apturiet pašreizējo balsotāju.
+Neļaujiet datoram un Android lietotnei vienlaikus patstāvīgi balsot vienam kontam. Pirms citas ierīces sākšanas pašreizējā balsotājā nospiediet Apturēt automātisko balsošanu.
 
 Pārī savienots tālrunis vada datora lietotni. Tālruņa lapas aizvēršana neaptur datora balsošanu. Datora loga aizvēršana vai datora iemigšana neļauj tam turpināt darbu parastajā režīmā.
 
-Saistītās lapas: [Ikdienas lietošana](LV-Daily-Use) · [Piemēri](LV-Examples) · [Attālā piekļuve](LV-Remote-Access) · [Komandrinda](LV-CLI)
+Saistītās lapas: [Ikdienas lietošana](LV-Daily-Use) · [Piemēri](LV-Examples) · [Attālā piekļuve](LV-Remote-Access)

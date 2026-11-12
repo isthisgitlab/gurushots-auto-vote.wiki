@@ -14,7 +14,7 @@ Jau pievienotam izaicinājumam uzvar pirmais slānis, kurā attiecīgā vērtīb
 2. Paša izaicinājuma skaidri norādīts uzstādījums.
 3. Atbilstošie izaicinājumu noteikumi saglabātajā secībā.
 4. Kopējais noklusējums.
-5. Shēmas noklusējums.
+5. Lietotnes iebūvētais noklusējums.
 
 Fāze nepārraksta paša scenārija piešķiršanu. Fāzē nedrīkst norādīt Scenāriju vai Tikai manuāli.
 
@@ -22,7 +22,7 @@ Noteikumi nosaka katru vērtību atsevišķi. Viens var piegādāt redzamību, b
 
 Tiek mantots tikai viens atbilstošais profils: tas, kuru norāda pirmais atbilstošais noteikums ar piemērojamu profilu. Vēlāki noteikumi vēl var piegādāt tiešās vērtības, kas nav noteiktas agrāk.
 
-Tikai izaicinājumam paredzētam uzstādījumam, piemēram, Tikai manuāli vai Scenārijs, nav darbojošās kopējās vērtības. Tas sākas ar shēmas noklusējumu, ja vien piemērojams izaicinājuma uzstādījums, noteikums vai profils nenosaka citādi.
+Tikai manuāli un Scenārijs ir atsevišķu izaicinājumu izvēles, nevis kopēji noklusējumi. Ja izaicinājumam, noteikumam vai profilam nav attiecīgas izvēles, Tikai manuāli ir izslēgts un scenārijs nav izvēlēts.
 
 ## Atpazīsti atkārtotu izaicinājumu
 
@@ -32,7 +32,7 @@ Atver **Uzstādījumi → Izaicinājumu noteikumi**. Vienā noteikumā var apvie
 |---|---|
 | Nosaukumi | Pietiek ar vienu atbilstošu nosaukumu. Katram ir precīzas sakritības, sākuma vai ietvertā teksta režīms. Lielie un mazie burti nemaina rezultātu. |
 | Izaicinājuma tags | GuruShots izaicinājuma tags, nevis foto tags. |
-| Tips | Izaicinājuma tips, piemēram, `flash` vai `exhibition`. |
+| Tips | Kartītē parādītais izaicinājuma tips, piemēram, Flash vai izstāde. |
 | Foto skaits | Atļauto iesniegumu skaits. Lauks pieņem veselus skaitļus 1–10, lai gan pašreizējie izaicinājumi atļauj ne vairāk kā četrus foto. |
 | Ilgst vismaz / ne ilgāk kā | Kopējais ilgums no sākuma līdz beigām stundās. Pieņem pozitīvas vērtības līdz 2 000 stundām. |
 | Beigu laiks | Jebkurš norādītais `HH:MM` laiks lietotnes laika joslā, jebkurā datumā. |
@@ -45,20 +45,20 @@ Noteikuma nosaukums ir tikai attēlošanai. Nosaucot noteikumu “Putni”, tas 
 
 ## Pievieno un rediģē noteikumu
 
-1. Atver izaicinājumu noteikumus un pievieno jaunu noteikumu.
+1. Atver zobratu **Uzstādījumi → Izaicinājumu noteikumi** un pievieno jaunu noteikumu.
 2. Piešķir saprotamu nosaukumu, piemēram, “Garās izstādes”.
 3. Aizpildi nosacījumus.
 4. Izvēlies profilu vai norādi tiešo uzvedību.
 5. Pārvieto noteikumu vajadzīgajā vietā.
-6. Saglabā uzstādījumus.
+6. Nospied **Saglabāt**.
 
-Piemērā norādi tipu `exhibition` un vismaz 168 stundu ilgumu. Trīs dienu izstādei tas neatbildīs.
+Piemērā laukā **Tips** ievadi izstādes kartītē parādīto tipu un norādi vismaz 168 stundu ilgumu. Trīs dienu izstādei tas neatbildīs.
 
 Tiešā uzvedība var norādīt automātisko pievienošanos, iesniegšanu, Tikai manuāli, scenāriju, izvēlētos foto, tikai izvēlēto foto izmantošanu, to secību, pievienošanās laikus un foto tagus. Atstāj mantošanu, ja šim noteikumam vērtība nav jānosaka.
 
 Izvēloties noteikumu sarakstā, atveras tā forma. Ar bultām vari to pārvietot. Dzēšanai vajadzīgs otrs apstiprinājums. Saglabā, lai mainītais saraksts paliktu spēkā.
 
-Līdzīgam noteikumam nav jākopē visa uzstādījumu kopa. Pievieno citu noteikumu un atkārto tikai vajadzīgos nosacījumus vai tiešās vērtības. Pārnesamai kopijai izmanto CLI eksportu un importu.
+Līdzīgam noteikumam pievieno citu noteikumu un atkārto vajadzīgos nosacījumus. Izvēlies to pašu profilu, ja abiem jādala balsošanas, Boost vai Turbo izvēles. Noteikumu redaktorā nav noteikumu failu importa vai eksporta pogas.
 
 ## Kā secība maina rezultātu
 
@@ -113,7 +113,7 @@ Plašs automātiskās pievienošanās noteikums var apiet arī vispārīgos tipu
 
 ## Izveido un maini profilus
 
-Atver **Uzstādījumi → Profili**. Izvēlnē redzams profila nosaukums un saglabāto vērtību skaits. Zvaigzne apzīmē iebūvētu nodoma profilu. Angļu saskarnē tie ietver **Just Participate**, **Finish Strong** un **Max Exposure**. Pirms lietošanas apskati to faktiskās vērtības.
+Atver **Uzstādījumi → Profili**. Izvēlnē redzams profila nosaukums un saglabāto vērtību skaits. Zvaigzne apzīmē iebūvētu profilu. Pieejami **Vienkārši piedalīties**, **Spēcīgs finišs** un **Maksimāla redzamība**. Pirms lietošanas apskati to faktiskās vērtības.
 
 Lai izveidotu atsevišķu profilu:
 
@@ -126,7 +126,7 @@ Saglabājot ar citu jaunu nosaukumu, izvēlētais sākotnējais profils nemainā
 
 Esošam profilam saglabāšanas poga saglabā izmaiņas, bet **Atmest izmaiņas** atjauno saglabāto formu. Tās ir pieejamas, kad ir nesaglabātas izmaiņas. Pārejot prom no rediģēšanas, vari atmest izmaiņas vai turpināt rediģēt.
 
-Tikai izaicinājumam paredzēts lauks mantošanas stāvoklī rāda shēmas noklusējumu. Laukiem, kurus profils var tikai ieslēgt, izslēgšana noņem profila vērtību, nevis saglabā `false`.
+Mantots tikai izaicinājumam paredzēts lauks rāda lietotnes iebūvēto izvēli. Profils var ieslēgt Tikai manuāli. Šīs profila izvēles noņemšana atjauno mantošanu, nevis piespiež izslēgt Tikai manuāli pret cita atbilstoša noteikuma izvēli.
 
 Nosaukumiem apgriež ārējās atstarpes un neņem vērā burtu reģistru. Tukši un rezervēti nosaukumi, kā arī nederīgas vērtības tiek atteiktas. Tukšs profils ir atļauts. Saglabāšanu var atteikt arī konflikts ar zināmiem manuālajiem izaicinājumu uzstādījumiem.
 
@@ -134,24 +134,20 @@ Nosaukumiem apgriež ārējās atstarpes un neņem vērā burtu reģistru. Tukš
 
 Piešķirot profilu ar noteikumu, tas paliek mantots. Profila maiņa var ietekmēt visus atbilstošos izaicinājumus.
 
-Piemērojot profilu vienam izaicinājumam ar profila darbību vai CLI, tā izvēlētās vērtības tiek uzstādītas šim izaicinājumam. Uztver to kā apzinātu izaicinājuma maiņu, nevis automātiski pieņem, ka tā darbojas kā noteikumu mantošana.
+Atver izaicinājuma kartītes zobratu un atrodi **Profili**.
 
-Profilu sadaļā nav dzēšanas pogas. Dzēšanu atbalsta CLI. Profila dzēšana noņem tā piešķīrumus noteikumos, bet saglabā šo noteikumu tagus un tiešās vērtības.
+1. Izvēlies saglabāto profilu.
+2. Nospied **Piemērot**.
+3. Pārskati zemāk parādītās vērtības.
+4. Nospied **Saglabāt**, lai saglabātu izaicinājuma izmaiņas.
 
-Izmanto savu izaicinājuma identifikatoru un profila nosaukumu:
+Šādi profils uzstāda vērtības konkrētajam izaicinājumam. Tas atšķiras no profila mantošanas ar atkārtota izaicinājuma noteikumu.
 
-```text
-gurucli list-profiles
-gurucli save-profile "Late exhibitions" --challenge=<id>
-gurucli apply-profile "Late exhibitions" --challenge=<id>
-gurucli delete-profile "Late exhibitions"
-gurucli title-profile --challenge=<id>
-gurucli list-title-rules
-gurucli export-title-rules rules.json
-gurucli import-title-rules rules.json --yes
-```
+Lai paturētu izaicinājuma pašreizējās izvēles atkārtotai lietošanai, ievadi profila nosaukumu un nospied **Saglabāt pašreizējos kā profilu**. Esoša profila aizstāšanai pārbaudi apstiprinājumu.
 
-`list-profiles`, `title-profile` un `list-title-rules` nolasa konfigurāciju. Saglabāšana, piemērošana, dzēšana un imports to maina. Eksports raksta vietējo failu. Pirms importa atļaušanas apskati noteikumus: plaši noteikumi var ieslēgt tēriņus.
+Kopējā cilnē Profili nav dzēšanas pogas. Izaicinājuma uzstādījumu profilu vadīklās tā ir: izvēlies profilu, nospied **Dzēst** un apstiprini ar **Apstiprināt dzēšanu?**. Dzēšana noņem profila piešķīrumus noteikumos, bet saglabā šo noteikumu tagus un tiešās vērtības.
+
+Piemēram, piemēro vienam izaicinājumam profilu “Nosaukuma redzamība”, pārbaudi Redzamību un saglabā. Ja izvēlei jādarbojas katrā nākamajā atkārtojumā, piešķir profilu atbilstošā noteikumā. Pirms saglabāšanas pārskati plašus noteikumus: tie var ieslēgt automātisku iesniegšanu vai tēriņus.
 
 ## Saistītās lapas
 

@@ -6,48 +6,54 @@
 
 Projekts ir neatkarīgs. Tas nav saistīts ar GuruShots, un GuruShots to neatbalsta un nesponsorē. Automatizācija var izraisīt konta ierobežošanu vai darbības apturēšanu. Darbini vienu balsošanas instanci.
 
+## Foto un pievienošanās vadīklu atvēršana
+
+Atver zobratu **Uzstādījumi → Foto**. Foto izvēlei un iesniegšanai atrodi **Automātiskā iesniegšana**, bet pievienošanai — **Automātiskā pievienošanās**. Maini tālāk aprakstītās vadīklas un nospied **Saglabāt**. Vienam jau pievienotam izaicinājumam izmanto tā paša uzstādījumus. Lai sāktu automātiskos ciklus, galvenajā ekrānā nospied **Sākt automātisko balsošanu**.
+
 ## Tvērums, vērtības un mantošana
 
-Ja nav norādes “kopējs”, katram uzstādījumam ir kopējais noklusējums un iespēja norādīt vērtību noteikumā, profilā vai konkrētam izaicinājumam. Jau pievienotam izaicinājumam visaugstākā prioritāte ir aktīvās scenārija fāzes vērtībām. Tālāk seko paša izaicinājuma vērtības, atbilstošie noteikumi un profils, tad kopējie un shēmas noklusējumi.
+Ja nav norādes “kopējs”, katram uzstādījumam ir kopējais noklusējums un iespēja norādīt vērtību noteikumā, profilā vai konkrētam izaicinājumam. Jau pievienotam izaicinājumam visaugstākā prioritāte ir aktīvās scenārija fāzes vērtībām. Tālāk seko paša izaicinājuma vērtības, atbilstošie noteikumi un profils, tad kopējie un iebūvētie noklusējumi.
 
-Pirms pievienošanās lietotne nosaka pievienošanās slēdzi, atlases filtrus, laikus un viena izaicinājuma monētu limitu no piemērojamajiem noteikumiem un profiliem, tad kopējiem noklusējumiem. Šiem laukiem tā neizmanto konkrētajam identifikatoram saglabātas vērtības. Discover saglabātie izvēlēto foto uzstādījumi un Tikai manuāli joprojām darbojas. Piemēram, vienam nosaukumam izveido noteikumu ar 75 % pievienošanās laiku.
+Pirms pievienošanās lietotne nosaka pievienošanās slēdzi, atlases filtrus, laikus un viena izaicinājuma monētu limitu no piemērojamajiem noteikumiem un profiliem, tad kopējiem noklusējumiem. Šiem laukiem tā neizmanto atsevišķi saglabātās vērtības izaicinājumam, kuram vēl neesi pievienojies. Atklāto izaicinājumu skatā saglabātā foto izvēle un **Tikai manuāli** joprojām darbojas. Piemēram, vienam nosaukumam izveido noteikumu ar 75 % pievienošanās laiku.
 
 Scenārija foto saraksts neizvēlas pirmo foto pirms pievienošanās. Tam izmanto atklāto izaicinājumu sarakstā saglabāto izvēli, piemērojamos noteikumus un kopējos noklusējumus.
 
-Slēdži pieņem ieslēgts/izslēgts (`true`/`false`). Tukšs saraksts noņem attiecīgo priekšroku vai ierosinātāju. Augstākā saglabātā slānī skaidri tukša vērtība var apturēt mantošanu. Taču foto izvēles notīrīšana atklāto izaicinājumu logā noņem tā paša sarakstu un atjauno mantošanu.
+Slēdžus ieslēdz vai izslēdz. Noņem nevajadzīgās laika rindas, lai apturētu šos sākumus. Izaicinājuma paša tukša izvēle var apturēt mantotu priekšroku. Foto izvēles notīrīšana atklāto izaicinājumu logā savukārt atjauno mantoto sarakstu.
 
-Pilnajā shēmā ir 107 atslēgas: 103 grupēti uzstādījumi un četras negrupētas iekšējas vērtības. Šī lapa aptver foto, pievienošanos un kopējo gaidāmo izaicinājumu logu.
+Lapas beigās aprakstīto kopējo gaidāmo izaicinājumu periodu meklē **Uzstādījumi → Pamata → Vispārīgi**.
 
 ## Iesniegšanas slēdži un laiki
 
-| Nosaukums un atslēga | Noklusējums un robežas | Nozīme un piemērs |
+| Uzstādījums | Noklusējums un robežas | Nozīme un piemērs |
 |---|---|---|
-| Automātiski iesniegt trūkstošos foto — `autoSubmit` | Izslēgts; slēdzis | Ieslēdz parasto plānoto iesniegšanu brīvajās vietās. Izmanto izaicinājumam, kurā vēlāk jāpapildina iesniegumi. |
-| Automātiskās iesniegšanas grafiks — `autoSubmitSchedule` | Divi iesniegumi pie 1 800 sekundēm līdz beigām, trīs pie 1 200, četri pie 600. Līdz trim rindām ar atšķirīgiem veseliem skaitļiem 2–4 un veselu sekunžu nobīdi 0–2 592 000 jeb 30 dienas. | Rinda nozīmē “sasniegt vismaz šo skaitu, kad atlicis tik daudz laika vai mazāk”. Tukšs saraksts izslēdz relatīvos ierosinātājus. Nulle nozīmē pašu beigu brīdi, tādēļ uz to nevar paļauties iesniegšanai pirms slēgšanas. |
-| Automātiskās iesniegšanas pulksteņa laiki — `autoSubmitTime` | Tukšs; līdz sešiem `HH:MM` laikiem | Ikdienas logi lietotnes laika joslā. Piemēram, 07:00 ierosina rīta iesniegšanu papildus relatīvajam grafikam. |
-| Automātiskās iesniegšanas pulksteņa logs (minūtes) — `autoSubmitWindowMinutes` | 60; vesels skaitlis 5–720 minūtes | Katra pulksteņa loga ilgums. Pie 07:00 un 60 cikli šajā stundā var pievienot foto. Vajag ieslēgtu automātisko iesniegšanu un vismaz vienu pulksteņa laiku. |
-| Ārkārtas iesniegšana — `emergencySubmit` | 300 sekundes; jebkurš galīgs nenegatīvs sekunžu skaits. Shēmā nav noteikta maksimuma. | Beigu logs ārkārtas iesniegšanai un Boost/Turbo izņēmumiem. `0` izslēdz abus. Piemēram, 300 ir pēdējās piecas minūtes. |
+| Automātiski iesniegt trūkstošos foto | Izslēgts; slēdzis | Ieslēdz parasto plānoto iesniegšanu brīvajās vietās. Izmanto izaicinājumam, kurā vēlāk jāpapildina iesniegumi. |
+| Automātiskās iesniegšanas grafiks | Foto 2: 0 stundas 30 minūtes; Foto 3: 0 stundas 20 minūtes; Foto 4: 0 stundas 10 minūtes. Katrai rindai atļautas līdz 720 stundām, minūtes 0–59 un kopējais ilgums ne vairāk par 720 stundām. | Ievadi, cik ilgi pirms beigām lietotnei jāsasniedz vismaz šāds foto skaits. Abi lauki uz nulles noņem rindas paša sākumu. Piemēram, Foto 3 ar 0 stundām 20 minūtēm pieprasa vismaz trīs foto pēdējās 20 minūtēs. |
+| Automātiskās iesniegšanas pulksteņa laiki | Nav laiku; līdz sešiem dažādiem ikdienas laikiem no 00:00 līdz 23:59. | Katram laikam izmanto **Pievienot laiku**, piemēram, 07:00 un 19:00. Tie izmanto lietotnes laika joslu. Visu rindu noņemšana aptur pulksteņa sākumus. |
+| Automātiskās iesniegšanas pulksteņa logs (minūtes) | 60; vesels skaitlis 5–720 minūtes | Katra pulksteņa loga ilgums. Pie 07:00 un 60 cikli šajā stundā var pievienot foto. Vajag ieslēgtu automātisko iesniegšanu un vismaz vienu pulksteņa laiku. |
+| Ārkārtas iesniegšana | 0 stundas un 5 minūtes; veselas stundas un minūtes, minūtes 0–59. Stundu maksimums nav parādīts. | Izmanto noslēguma intervālu ārkārtas iesniegšanai un Boost/Turbo izņēmumiem. Izvēlies 0 stundas un 0 minūtes, lai izslēgtu abus. Piemēram, 0 stundas un 5 minūtes nozīmē pēdējās piecas minūtes. |
 
-Noklusējums ir tukšs saraksts. Atļauti līdz sešiem atšķirīgiem laikiem formātā `HH:MM` no `00:00` līdz `23:59`. Laikus nedrīkst atkārtot. Piemēram, `["07:00","19:00"]` ir derīgs saraksts, bet `["07:00","07:00"]` nav derīgs. Tukšs saraksts izslēdz pulksteņa ierosinātājus.
+Katru pulksteņa laiku pievieno atsevišķā rindā. Nepievieno 07:00 divreiz; atkārtotus laikus nepieņem. Rīta un vakara logam pievieno vienu rindu 07:00 un otru 19:00.
 
-Lietotnes grafika redaktorā foto laiks 0 stundas un 0 minūtes noņem šī foto relatīvā grafika rindu. Tā var atstāt vēlākas vietas iesniegšanu bez šī grafika. Tas atšķiras no komandrindā norādītas rindas ar nulli sekunžu: tā norāda izaicinājuma beigu brīdi un negarantē iesniegšanu pirms slēgšanas. Citi pulksteņa logi un ārkārtas iesniegšana joprojām var pieprasīt foto.
+Foto grafika laiks 0 stundas un 0 minūtes noņem rindas paša sākumu. Vēlāka rinda joprojām var pieprasīt tik daudz iesniegumu, ka aizpildās arī šī vieta. Foto var pieprasīt arī pulksteņa logi un ārkārtas iesniegšana.
 
 Parastā iesniegšana pievieno ne vairāk kā vienu foto ciklā. Pulksteņa logs tiecas aizņemt visas atļautās vietas. Relatīvais un pulksteņa grafiks papildina viens otru: darbojas lielākais pašlaik pieprasītais iesniegumu skaits.
 
-Mazākiem izaicinājumiem noklusējuma grafiks nobīdās. Divu foto izaicinājumā otrais izmanto pēdējo 600 sekunžu robežu. Trīs foto izaicinājumā otrais un trešais izmanto pēdējās divas robežas. Nokavētu mērķi lietotne panāk pa vienam foto ciklā.
+Mazākiem izaicinājumiem noklusējuma grafiks nobīdās. Divu foto izaicinājumā otrais izmanto pēdējo 10 minūšu robežu. Trīs foto izaicinājumā otrais un trešais izmanto pēdējās divas robežas. Nokavētu mērķi lietotne panāk pa vienam foto ciklā.
 
 Tukšs relatīvais grafiks neizslēdz pulksteņa logus vai ārkārtas iesniegšanu. Automātiskās iesniegšanas izslēgšana neizslēdz manuālās pogas, tiešas scenāriju darbības, jauna foto Boost/Turbo ceļus vai ārkārtas iesniegšanu.
 
-Ārkārtas iesniegšanas logu izvēlies ne garāku par pēdējo minūšu balsošanas logu, lai visā ārkārtas periodā būtu paredzētas biežākas pārbaudes. Pēdējais brīdis tiek ievadīts minūtēs, bet `emergencySubmit` glabā sekundes. Aizvērta lietotne termiņā nedarbosies.
+Izvēlies **Ārkārtas iesniegšanu**, kas nav garāka par **Pēdējās minūtes slieksni**, lai visā logā būtu biežākas pārbaudes. Piemēram, 0 stundas un 5 minūtes ietilpst 10 minūšu noslēgumā. Aizvērta lietotne termiņā nedarbojas.
 
 ## Foto tagi un atkāpes
 
-| Nosaukums un atslēga | Noklusējums un robežas | Nozīme un piemērs |
+Atver **Uzstādījumi → Foto → Automātiskā iesniegšana** vai izaicinājuma paša uzstādījumus. Attiecīgajā laukā ievadi tagus ar komatiem. Ja vajag, maini atkāpes slēdzi un nospied **Saglabāt**.
+
+| Uzstādījums | Noklusējums un robežas | Nozīme un piemērs |
 |---|---|---|
-| Obligātie tagi — `mustIncludeTags` | Tukšs; līdz 50 netukšiem tekstiem, katrs 1–50 rakstzīmes | Prasa visu tagu atbilstību. Norādi `bird` un `water`, ja abiem jābūt foto tagos. |
-| Vēlamie tagi — `shouldIncludeTags` | Tukšs; tās pašas robežas | Priekšroka bez obligātas prasības. Pievieno `sunset`, ja tas ir vēlams, bet citi foto nav jāizslēdz. |
-| Iesniegt arī bez tagu sakritības — `submitWithoutTagMatch` | Ieslēgts; slēdzis | Atļauj atkāpi, ja nekas neiztur obligātos tagus. Izslēdz, ja tā vietā jāatstāj tukša vieta. Ārkārtas iesniegšana var apiet obligātos filtrus. |
-| Ignorēt šos vārdus izaicinājumu nosaukumos — `ignoreTitleWords` | Pilnais saraksts zemāk; tās pašas tagu saraksta robežas | Pirms tēmas noteikšanas noņem raksturojošus vārdus. Izņem vārdu, ja tas pats ir tēma. |
+| Obligātie tagi | Tukšs; līdz 50 netukšiem tekstiem, katrs 1–50 rakstzīmes | Prasa visu tagu atbilstību. Norādi `bird` un `water`, ja abiem jābūt foto tagos. |
+| Vēlamie tagi | Tukšs; tās pašas robežas | Priekšroka bez obligātas prasības. Pievieno `sunset`, ja tas ir vēlams, bet citi foto nav jāizslēdz. |
+| Iesniegt arī bez tagu sakritības | Ieslēgts; slēdzis | Atļauj atkāpi, ja nekas neiztur obligātos tagus. Izslēdz, ja tā vietā jāatstāj tukša vieta. Ārkārtas iesniegšana var apiet obligātos filtrus. |
+| Ignorēt šos vārdus izaicinājumu nosaukumos | Pilnais saraksts zemāk; tās pašas tagu saraksta robežas | Pirms tēmas noteikšanas noņem raksturojošus vārdus. Izņem vārdu, ja tas pats ir tēma. |
 
 Pilnais noklusējuma ignorējamo vārdu saraksts:
 
@@ -59,34 +65,34 @@ Noteikumu obligātie un vēlamie tagi var tikt pievienoti faktiskajiem sarakstie
 
 ## Izvēlētie foto un tēmas aizsardzība
 
-| Nosaukums un atslēga | Noklusējums un robežas | Nozīme un piemērs |
+| Uzstādījums | Noklusējums un robežas | Nozīme un piemērs |
 |---|---|---|
-| Izvēlētie foto — `chosenPhotos` | Tukšs; līdz 20 atšķirīgiem identifikatoriem. Katrā 1–64 burti, cipari, `_` vai `-`. | Dod priekšroku izvēlētajiem foto. Izmanto izvēles logu, nevis izdomā identifikatorus. Ainavu saraksts var kalpot atkārtotiem ainavu izaicinājumiem, ja foto ir pieejami. |
-| Iesniegt tikai izvēlētos foto — `chosenPhotosOnly` | Izslēgts; slēdzis | Ja darbojas izvēlēto saraksts, parastā automātiskā pievienošanās un iesniegšana izmanto tikai derīgus foto no tā. Ieslēdz, ja nevēlies parastu automātisku aizvietošanu ar citu bibliotēkas foto. |
-| Izmantot izvēlētos foto tādā secībā, kādā tos izvēlējos — `chosenPhotosInOrder` | Izslēgts; slēdzis | Izmanto pirmo derīgo foto saglabātajā secībā, nevis vērtē izvēlētos savā starpā. Noder plānotai iesniegumu secībai. Bez saraksta neko nemaina. |
-| Saudzēt automātiski iesniegtos foto bez skaidras atbilstības — `protectUncertainAutoSubmits` | Ieslēgts; slēdzis | Ierobežo daļu automātisko Boost/Turbo darbību foto bez skaidriem tēmas pierādījumiem. Atstāj ieslēgtu, ja nevēlies parastajā automatizācijā izmantot šīs iespējas neskaidram saturam. |
+| Izvēlētie foto | Nav izvēlētu foto; līdz 20 dažādiem foto. | Nospied **Izvēlēties foto**, atlasi vajadzīgos bibliotēkas foto, apstiprini izvēli un saglabā uzstādījumus. Piemēram, sagatavo ainavu foto ainavu izaicinājumam. Pieejamība joprojām ir svarīga. |
+| Iesniegt tikai izvēlētos foto | Izslēgts; slēdzis | Ja darbojas izvēlēto saraksts, parastā automātiskā pievienošanās un iesniegšana izmanto tikai derīgus foto no tā. Ieslēdz, ja nevēlies parastu automātisku aizvietošanu ar citu bibliotēkas foto. |
+| Izmantot izvēlētos foto tādā secībā, kādā tos izvēlējos | Izslēgts; slēdzis | Izmanto pirmo derīgo foto saglabātajā secībā, nevis vērtē izvēlētos savā starpā. Noder plānotai iesniegumu secībai. Bez saraksta neko nemaina. |
+| Saudzēt automātiski iesniegtos foto bez skaidras atbilstības | Ieslēgts; slēdzis | Dažos gadījumos neizmanto Boost vai Turbo automātiski iesniegtiem foto, kas varētu neatbilst izaicinājuma tēmai. Atstāj ieslēgtu, ja vēlies šo aizsardzību. Tālāk norādītie izņēmumi joprojām darbojas. |
 
-Izvēlētajiem foto joprojām jāatbilst dalības prasībām. Šī atkāpe darbojas tikai tad, ja ieslēgta iesniegšana bez tagu sakritības. Ja atļauti tikai izvēlētie foto, obligāto tagu atkāpi vērtē tikai šajā sarakstā. Citādi to vērtē visā pieejamo kandidātu kopā. Ja cits kandidāts atbilst visiem obligātajiem tagiem, neatbilstošs izvēlētais foto atkāpi nesaņem.
+Izvēlētajiem foto joprojām jāatbilst izaicinājuma dalības prasībām. Lai lietotne drīkstētu iesniegt foto bez visiem obligātajiem tagiem, jābūt ieslēgtam **Iesniegt arī bez tagu sakritības**. Ja ieslēgts **Iesniegt tikai izvēlētos foto**, lietotne meklē visu obligāto tagu sakritību tikai izvēlētajā sarakstā. Citādi tā apsver iesniegšanai arī citus foto. Ja foto ārpus izvēlētā saraksta atbilst visiem obligātajiem tagiem, lietotne neatceļ šīs prasības neatbilstošam izvēlētajam foto.
 
 Lietotne izņem iesniegtos foto tikai no paša izaicinājuma izvēlēto foto saraksta, ja nav ieslēgta iesniegšana tikai no šī saraksta. Kad paša izaicinājuma saraksts iztukšojas, lietotne to noņem un var atsākties mantošana. Mantotos sarakstus lietotne nemaina. Ja atļauti tikai izvēlētie foto, saraksts paliek un jau iesniegtos foto izlaiž. Saraksts nerezervē vienu foto vairākiem izaicinājumiem.
 
-Manuālā pievienošanās, +1/+N, ārkārtas iesniegšana, daži manuālie ieteikumi un jau apmaksātas pievienošanās atkārtota iesniegšana ir izņēmumi. Automātiskā apmaiņa un scenārija labākā foto apmaiņa ierobežojumu ievēro. Pirms paļaujies uz tukšām vietām, izlasi foto ceļvedi.
+**Iesniegt tikai izvēlētos foto** ierobežo atlasi tikai tad, ja ir piemērojams izvēlēto foto saraksts. Manuālā pievienošanās, foto pievienošanas pogas, ārkārtas iesniegšana, manuālie ieteikumi un jau apmaksātas pievienošanās atkārtota iesniegšana var izmantot citus foto. **Tikai manuāli** joprojām aptur automātisku atkopšanas iesniegšanu. Automātiskā apmaiņa un scenārija labākā pieejamā foto atlase ievēro izvēlēto foto ierobežojumu; scenārijs ar tieši norādītu atcerētu foto izmanto to. Pirms paļaujies uz tukšām vietām, izlasi foto ceļvedi.
 
-Tēmas aizsardzība nav neskaidra tīkla iesnieguma aizsardzība. Bez pieņemtiem vizuāliem pierādījumiem neskaidrību var noteikt arī semantiskie dati un tēmas tagi. Izvēlētie un manuālie foto ir izņēmumi.
+Šī aizsardzība attiecas uz foto atbilstību izaicinājuma tēmai. Attēla pārbaude bez atbildes neapstiprina atbilstību: lietotne var salīdzināt arī foto aprakstošo vārdu nozīmi un tēmas tagus ar izaicinājuma tēmu. Tāpēc tā var uzskatīt foto par iespējami neatbilstošu arī bez attēla pārbaudes, tostarp lite būvē. Paša izvēlētie un manuāli iesniegtie foto ir izņēmumi. Ja nav apstiprinājuma par pašu iesniegšanu, pirms atkārtota mēģinājuma pārbaudi izaicinājumu; šis uzstādījums nepasaka, vai iesniegšana izdevās.
 
-Boost aizsardzība pieļauj piespraustu mērķi, mērķi Turbo rezervācijas atbrīvošanas brīdī, Boost ar savu aktīvu termiņu un izaicinājuma ārkārtas logu. Turbo aizsardzība pieļauj piespraustu mērķi un ārkārtas logu. Šie izņēmumi negarantē darbības izpildi.
+Boost gadījumā šī aizsardzība neaptur foto, kas piesprausts Boost, foto, ko izvēlas, kad Turbo vairs to nerezervē, pieejamu Boost ar savu derīguma termiņu vai darbību izaicinājuma ārkārtas iesniegšanas logā. Turbo gadījumā izņēmums ir Turbo piesprausts foto vai darbība šajā ārkārtas logā. Šie izņēmumi negarantē darbības izpildi.
 
 ## Automātiskā pievienošanās un atlases filtri
 
-| Nosaukums un atslēga | Noklusējums un vērtības | Nozīme un piemērs |
+| Uzstādījums | Noklusējums un vērtības | Nozīme un piemērs |
 |---|---|---|
-| Automātiski pievienoties izaicinājumiem — `autoJoin` | Izslēgts; slēdzis | Automātiskajos ciklos atrod un pievieno atbilstošus atvērtus izaicinājumus. Sāc ar šauru noteikumu. |
-| Tikai šiem tipiem — `autoJoinTypes` | Tukšs teksts; tipi ar komatiem | Tukšs nozīmē visus. `flash,exhibition` parasto atlasi ierobežo ar šiem tipiem. |
-| Nekad nepievienoties šiem tipiem — `autoJoinExcludeTypes` | Tukšs teksts; tipi ar komatiem | Izslēdz tipus. `flash` izslēdz Flash arī bez iekļaujoša saraksta. |
-| Tikai izaicinājumi ar tagiem — `autoJoinChallengeTags` | Tukšs teksts; izaicinājumu tagi ar komatiem | Iekļauj izaicinājumus ar atbilstošu tagu. Izmanto vēlamajai izstādei redzamo tagu. Tukšs neprasa tagu. |
-| Nekad izaicinājumi ar tagiem — `autoJoinExcludeChallengeTags` | Tukšs teksts; izaicinājumu tagi ar komatiem | Izslēdz atbilstošus tagus. Norādi nevēlamajai grupai redzamo tagu. Tukšs neko neizslēdz. |
+| Automātiski pievienoties izaicinājumiem | Izslēgts; slēdzis | Automātiskajos ciklos atrod un pievieno atbilstošus atvērtus izaicinājumus. Sāc ar šauru noteikumu. |
+| Tikai šiem tipiem | Tukšs teksts; tipi ar komatiem | Tukšs nozīmē visus. `flash,exhibition` parasto atlasi ierobežo ar šiem tipiem. |
+| Nekad nepievienoties šiem tipiem | Tukšs teksts; tipi ar komatiem | Izslēdz tipus. `flash` izslēdz Flash arī bez iekļaujoša saraksta. |
+| Tikai izaicinājumi ar tagiem | Tukšs teksts; izaicinājumu tagi ar komatiem | Iekļauj izaicinājumus ar atbilstošu tagu. Izmanto vēlamajai izstādei redzamo tagu. Tukšs neprasa tagu. |
+| Nekad izaicinājumi ar tagiem | Tukšs teksts; izaicinājumu tagi ar komatiem | Izslēdz atbilstošus tagus. Norādi nevēlamajai grupai redzamo tagu. Tukšs neko neizslēdz. |
 
-Četriem teksta sarakstiem nav skaitlisku mērvienību vai fiksēta shēmas garuma limita. Ārējās atstarpes noņem, un burtu reģistru neņem vērā. Izmanto faktiskos GuruShots tipus un tagus.
+Attiecīgajos teksta laukos ievadi faktiskos izaicinājumu tipus vai tagus ar komatiem. Burtu reģistrs un atstarpes ap ierakstu sakritību nemaina. Šiem laukiem nav parādīts rakstzīmju limits. Nospied **Saglabāt**.
 
 Apzināta noteikuma atļauja var apiet gan iekļaujošos, gan izslēdzošos tipu un tagu sarakstus. Profila piešķiršana tikai pēc tipa, foto skaita vai ilguma pati par sevi šādu atkāpi nedod. Laika, monētu un atbilstības pārbaudes paliek spēkā.
 
@@ -94,13 +100,13 @@ Tikai manuāli aptur automātisko pievienošanos. Gaidāmam izaicinājumam autom
 
 ## Pievienošanās laiki
 
-Arī pagājušā laika procenti var būt daļskaitļi, piemēram, 75,5 %.
+Atver **Uzstādījumi → Foto → Automātiskā pievienošanās**. Abām ilguma vadīklām izmanto veselas stundas un minūtes, bet pagājušajam laikam — veselus procentus. Nospied **Saglabāt**.
 
-| Nosaukums un atslēga | Noklusējums un robežas | Nozīme un piemērs |
+| Uzstādījums | Noklusējums un robežas | Nozīme un piemērs |
 |---|---|---|
-| Pievienoties pēc stundām no sākuma — `autoJoinAfterHoursFromStart` | 0; 0–720 stundas, atļautas daļas | Gaida pēc sākuma. `6` nozīmē sešas stundas. `0` izslēdz šo nosacījumu. |
-| Pievienoties pēc % no izaicinājuma — `autoJoinAfterPercentElapsed` | 0; 0–99 % | Gaida attiecīgo ilguma daļu. `75` nozīmē pēdējo ceturtdaļu. `0` izslēdz šo nosacījumu. |
-| Pievienoties tikai tuvu beigām — `autoJoinWithinHoursOfEnd` | 0; 0–720 stundas, atļautas daļas | Pievienojas, kad atlicis tik daudz laika vai mazāk. 2,5 stundas nozīmē divas stundas un trīsdesmit minūtes. `0` izslēdz šo nosacījumu. |
+| Pievienoties pēc stundām no sākuma | 0 stundas un 0 minūtes; līdz 720 stundām, minūtes 0–59, kopā ne vairāk par 720 stundām. | Ievadi gaidīšanu pēc sākuma, piemēram, 6 stundas un 0 minūtes. Abi lauki uz nulles noņem šo nosacījumu. |
+| Pievienoties pēc % no izaicinājuma | 0; 0–99 % | Gaida attiecīgo ilguma daļu. `75` nozīmē pēdējo ceturtdaļu. `0` izslēdz šo nosacījumu. |
+| Pievienoties tikai tuvu beigām | 0 stundas un 0 minūtes; līdz 720 stundām, minūtes 0–59, kopā ne vairāk par 720 stundām. | Ievadi intervālu pirms beigām, piemēram, 2 stundas un 30 minūtes. Abi lauki uz nulles noņem šo nosacījumu. |
 
 Darbojas tikai pirmais pozitīvais nosacījums: pēc sākuma, pagājušie procenti, tad pirms beigām. Visas nulles ļauj pievienoties, tiklīdz pārējais atbilst.
 
@@ -110,15 +116,15 @@ Dažāda ilguma izaicinājumiem 75 % bieži ir vieglāk saprast nekā vienu fiks
 
 ## Monētu limiti un gaidāmo izaicinājumu logs
 
-| Nosaukums un atslēga | Noklusējums un robežas | Tvērums, nozīme un piemērs |
+| Uzstādījums | Noklusējums un robežas | Tvērums, nozīme un piemērs |
 |---|---|---|
-| Maks. monētu par izaicinājumu — `autoJoinMaxCoins` | 0; vesels skaitlis 0–1 000 000 monētu | Atsevišķi piemērojams izaicinājumam. `0` atļauj tikai bezmaksas pievienošanos. `20` atļauj cenu līdz 20, ievērojot cikla budžetu un atlikumu. |
-| Monētu budžets ciklā — `autoJoinCycleCoinBudget` | 0; vesels skaitlis 0–1 000 000 monētu | Kopējs. `0` izslēdz maksas automātisko pievienošanos. `40` ierobežo vienu pievienošanās ciklu ar 40 monētām. |
-| Cik stundas uz priekšu rādīt gaidāmos izaicinājumus — `discoverUpcomingHours` | 24; vesels skaitlis 0–168 stundas | Kopējs. Nosaka, cik tālu uz priekšu rādīt vēl nesāktos izaicinājumus. `0` rāda tikai atvērtos. |
+| Maks. monētu par izaicinājumu | 0; vesels skaitlis 0–1 000 000 monētu | Atsevišķi piemērojams izaicinājumam. `0` atļauj tikai bezmaksas pievienošanos. `20` atļauj cenu līdz 20, ievērojot cikla budžetu un atlikumu. |
+| Monētu budžets ciklā | 0; vesels skaitlis 0–1 000 000 monētu | Kopējs. `0` izslēdz maksas automātisko pievienošanos. `40` ierobežo vienu pievienošanās ciklu ar 40 monētām. |
+| Cik stundas uz priekšu rādīt gaidāmos izaicinājumus | 24; veselas stundas 0–168; kopējs. | Atver **Uzstādījumi → Pamata → Vispārīgi**. Piemēram, izvēlies 48, lai rādītu divu dienu laikā sākošos izaicinājumus. Nulle rāda tikai atvērtos. Saglabā un atver izaicinājumu atrašanas skatu. |
 
 Maksas automatizācijai abiem monētu limitiem jābūt virs nulles. Cikla budžets nav visu turpmāko tēriņu limits. Manuāli apstiprināta pievienošanās izmanto savu apstiprināto cenu.
 
-Pirms jaunas maksas atbloķēšanas lietotne izvēlas foto un pārbauda faktisko cenu. Neskaidrs maksājums saglabā maksājuma atmiņu. **I wasn’t charged** to noņem un var atļaut maksāt vēlreiz, tādēļ vispirms pārbaudi GuruShots.
+Pirms jaunas maksas pievienošanās lietotne izvēlas foto un pārbauda cenu. Neskaidru maksājumu atceras un ieskaita cikla budžetā tāpat kā apstiprinātu. Atklāto izaicinājumu skatā **Mēģināt iesniegt vēlreiz** atkārto foto iesniegšanu bez jaunas samaksas, kamēr maksājuma ieraksts paliek. **Monētas netika ieturētas** izmanto tikai pēc pārbaudes GuruShots, kas apstiprina, ka samaksas nebija: ieraksta noņemšana var atļaut jaunu maksājumu. Nenolasāma maksājuma informācija aptur jaunu automātisku maksājumu.
 
 ## Divi praktiski varianti
 

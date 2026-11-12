@@ -8,6 +8,8 @@ This guide follows the current development version. See [version coverage](Home#
 
 ## Two different Boost clocks
 
+Open the top-bar cog **Settings → Core → Boost** to set the default Boost behavior. For one challenge, open its card’s cog and find Boost. Click **Save** after changing the options. Start with the two time fields below, because they count from different events.
+
 A **timer-based Boost** has its own expiry. **Boost Time** counts back from that expiry, not from challenge close. The default is 1 hour.
 
 If the Boost expires at 16:00 and Boost Time is 1 hour, ordinary automatic application becomes due at 15:00. The challenge might close much later.
@@ -22,7 +24,7 @@ A zero value disables the corresponding ordinary timing route. The clocks are in
 
 **Auto-Apply Boost** is on by default. It uses a Boost that is already available; it does not itself authorize spending a key.
 
-Automatic key use is a separate, opt-in currency feature. Manual **Unlock Boost** spends a key and unlocks the Boost without applying it. Automatic currency reserves constrain automatic spending, but do not constrain an explicit manual spend.
+Automatic key use is a separate, opt-in currency feature. The card’s **Unlock** action spends a key and unlocks Boost without applying it. Automatic currency reserves constrain automatic spending, but do not constrain an explicit manual spend.
 
 If you want to avoid automatic key spending, leave **Auto-Use a Key** off. Review scenario actions too: a scenario can contain its own unlock action.
 
@@ -40,10 +42,12 @@ For example, with three entries, Boost Entry 2 and Turbo already on entry 2, the
 
 A Boost pin identifies a photo rather than its current position. It changes the target, not the application time.
 
-1. Open the challenge's photo controls.
-2. Pin the intended photo for Boost.
-3. Check that a different photo is reserved for Turbo.
+1. Open the challenge card so its submitted photos and their actions are visible.
+2. Click **Pin for Boost** beside the intended photo.
+3. Check that the button changes to **Pinned for Boost** and that Turbo is assigned to a different photo.
 4. Review the upcoming actions before starting automation.
+
+Click **Pinned for Boost** again to clear that pin. You can also pin a chosen photo in **Choose photos** and save it with **Use these photos**. A pin selects a future target; it does not apply Boost immediately.
 
 A usable Boost pin takes priority over the slot and fresh-photo options. If its photo is missing, Boost waits. If that photo already carries Turbo, Boost does not switch to another photo, including during Emergency Submit.
 
@@ -99,15 +103,17 @@ See [Voting and timing](EN-Voting-and-Timing) for complete priority examples.
 
 **Protect uncertain auto-submitted photos** is on by default. It concerns whether an automatically selected photo appears to match the challenge subject. It does not describe an uncertain network submission.
 
-A submitted photo can receive an uncertainty record when the visual check does not confirm the subject. When visual evidence is absent, the recorder also checks semantic and subject-tag evidence. Missing model evidence therefore does not guarantee that no uncertainty is recorded.
+The app can treat an automatically submitted photo as possibly off-topic when the image check does not confirm the subject. If that check provides no answer, the app also compares the meaning of the words describing the photo and its subject tags with the challenge theme. A photo can therefore still be treated as possibly off-topic when the image check is unavailable.
 
 Manually submitted photos and user-chosen photos are exempt.
 
 For Boost, the guard can skip an unpinned key-unlocked target outside the emergency window. It does not skip the target through this guard when it is pinned, taken at a reservation's release, timer-available or inside the challenge's emergency window.
 
-The protection is not a universal ban on Boosting doubtful photos. A pin is an explicit target choice, and deadline exceptions can still use the resource. Full and lite builds can both encounter subject uncertainty through the evidence available to them.
+The protection does not prevent every Boost on a possibly off-topic photo. A pin is an explicit target choice, and deadline exceptions can still use Boost. Both full and lite builds can treat a photo as possibly off-topic based on the checks available.
 
 ## Missions and emergencies
+
+Open **Settings → Application Settings → Missions** for **Use Boosts for Missions**. **Emergency Submit** is under **Entries → Auto-Submit**. Click **Save** after changing either. A challenge card’s cog lets you change its emergency duration without changing every challenge.
 
 **Use Boosts for Missions**, default off, can bring an already available Boost forward for an active mission. It does not spend a new key. Auto-Apply Boost must be on, and the timing setting for that Boost's kind must be positive.
 
@@ -127,22 +133,19 @@ Turning Boost Before Sleep off leaves that challenge's Boost at its normal time.
 
 These features do not keep a sleeping computer voting.
 
-## Manual and CLI actions
+## Apply Boost yourself
 
-A manual application asks to use Boost now rather than waiting for automatic timing. Confirm that the intended photo is present and has no Turbo.
+Open the challenge card and find the intended submitted photo. When Boost is available, that photo’s **🚀 Boost** button applies it now without waiting for automatic timing. The button is not offered on a photo already carrying Boost or Turbo.
 
-CLI syntax:
+1. Check the photo and the challenge’s available Boost.
+2. Click **🚀 Boost** beside that photo.
+3. Read the result on the card before trying again.
 
-```text
-gurucli deadlines --challenge=<challenge-id>
-gurucli pin --challenge=<challenge-id>
-gurucli pin --challenge=<challenge-id> --boost=<photo-id>
-gurucli pin --challenge=<challenge-id> --boost=none
-gurucli boost --challenge=<challenge-id> --image=<photo-id>
-gurucli unlock-boost --challenge=<challenge-id>
-```
+If Boost first needs a key, use **Unlock** on the card and review the spending confirmation. Unlocking spends a key but does not apply Boost. After a successful unlock, choose the intended photo’s Boost button.
 
-Replace the placeholders before use. `deadlines` previews and `pin` without target flags lists pins; neither applies Boost. Setting a pin changes a future target. `boost` applies the available Boost. `unlock-boost` spends a key after its confirmation flow and does not apply Boost. Omitting `--image` from `boost` uses the configured entry selection.
+For example, to Boost the second photo immediately, use the button beside that photo. To reserve it for a later automatic action instead, use **Pin for Boost**. Inspecting upcoming actions and setting a pin do not apply Boost.
+
+If a request has no confirmed result, check the challenge before pressing Boost again.
 
 ## Related pages
 

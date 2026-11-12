@@ -8,11 +8,11 @@ This page covers **1.15.8-beta.0**. Stable **1.15.7** can differ. The independen
 
 ## Inspect balances before spending
 
-Open **Bankroll** to inspect resources. In the CLI, both `gurucli bankroll` and its alias `gurucli coins` display all four balances: keys, swaps, fills and coins.
+On the main screen, inspect the currency balances for keys, swaps, fills and coins before spending. The spending confirmation also lets you review the relevant balance when it is available.
 
 An unreadable balance is not a balance of zero or permission to spend. Automatic spending refuses when it cannot establish the needed balance.
 
-Automatic key, swap and exposure-fill rules are off by default. Mission fills and scenario actions are separate possible spending routes. Paid joining has separate coin caps.
+Automatic key, swap and exposure-fill rules are off by default. Open **Settings → Core → Keys, Swaps & Fills** to review their switches, conditions, limits and reserves, then click **Save**. Mission fills and scenario actions are separate possible spending routes. Paid joining has separate coin caps.
 
 ## Unlock Boost with a key
 
@@ -73,7 +73,7 @@ For each automatic currency action, all nonzero timing conditions must hold:
 
 This differs from join timing, where only one alternative wins.
 
-The global reserves for keys, swaps and fills default to 0. Automatic spending, including scenario spending and mission fills, keeps the corresponding balance at or above the reserve. Manual card and CLI spending can bypass these automatic reserves.
+The global reserves for keys, swaps and fills default to 0. Automatic spending, including scenario spending and mission fills, keeps the corresponding balance at or above the reserve. Manual spending from the card can bypass these automatic reserves.
 
 An automatic count limit is not an account-wide budget. Swap and fill limits belong to a challenge or scenario, while reserves protect the account’s remaining resources.
 
@@ -87,29 +87,33 @@ An automatic spend with no usable answer can still have happened. Such a spend r
 
 Check GuruShots before repeating an unclear manual action. An error message is not proof that the server did nothing.
 
-## CLI actions
+## Spend from the challenge card
 
-The following are spending commands. Replace placeholders before use.
+Open the challenge card so the photo actions are visible. Controls appear only when the challenge offers the action and the app has the information needed to offer it.
 
-```text
-gurucli unlock-boost --challenge=<id> --yes
-gurucli swap --challenge=<id> --image=<entered-photo-id> --to=<replacement-photo-id> --yes
-gurucli swap-back --challenge=<id> --image=<current-photo-id> --yes
-gurucli fill-exposure --challenge=<id> --yes
-```
+### Unlock or fill exposure
 
-For `swap-back`, supply the current replacement photo’s ID. Without `--image`, the command lists recorded restoration offers.
+1. For a key, click **Unlock**. For a fill, click **Fill exposure**.
+2. Read the confirmation, including the resource being spent and the available balance.
+3. Confirm only if you want that spend now.
+4. Check the updated challenge before repeating an action with an uncertain result.
 
-Without `--to`, swap can choose a replacement automatically. `--image` identifies the entry being removed. Review the normal command response before using `--yes`.
+Unlock spends a key without applying Boost. Fill exposure spends a fill and raises exposure to 100%; it does not submit a photo.
 
-Applying powers uses:
+### Choose a replacement photo
 
-```text
-gurucli boost --challenge=<id> --image=<photo-id>
-gurucli turbo --challenge=<id> --image=<photo-id>
-```
+1. Click **Swap** beside the photo to replace.
+2. Inspect the proposed replacement. Use **Choose another photo…** to open the library chooser when you want a different one.
+3. In the chooser, load or search your photos, select one, and click **Use this photo**.
+4. Review the current and replacement photos and the resource warning, then confirm the swap.
 
-Those commands use the available Boost or won Turbo. They do not authorize a key unlock or a paid join. For coin spending and payment recovery, use the joining guide.
+For example, replacing the third entry means opening Swap beside the third photo, not changing the automatic slot setting. Choosing a replacement is not yet the spend; the confirmation authorizes it.
+
+### Restore a recorded original
+
+If **Swap back** is offered beside the current replacement photo, click it to review the original and the cost. Confirm only after checking both photos. This uses another swap. The offer does not guarantee that the original is still eligible.
+
+To use an available Boost or won Turbo, use **🚀 Boost** or **⚡ Turbo** beside the intended photo. Those actions use the challenge’s power; they do not unlock it with a key or pay for joining. For coin payments and their recovery, see [Joining challenges](EN-Joining-Challenges).
 
 ## Related pages
 

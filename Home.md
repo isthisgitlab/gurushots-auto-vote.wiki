@@ -4,7 +4,9 @@
 
 ## English
 
-GuruShots Auto Voter helps you manage voting, photo submissions and challenge actions. Start with one active voting instance. A paired phone controls that instance; it is not another voter.
+This guide explains the screens, buttons and settings in GuruShots Auto Voter. Use it to manage voting, photo submissions and challenge actions. Keep one active voter for your account. A paired phone controls that voter; it does not vote separately.
+
+Each topic has a language link beside Home. Click Latviski to read the same topic in Latvian, or English to return to English.
 
 This is an independent, unofficial project. It is not affiliated with, endorsed by or sponsored by GuruShots. Automation may violate GuruShots terms and may lead to account restrictions or suspension. The app does not guarantee account safety, successful actions, eligibility, rankings or prizes.
 
@@ -32,7 +34,6 @@ This is an independent, unofficial project. It is not affiliated with, endorsed 
 | [Scenarios](EN-Scenarios) | Multi-phase plans, conditions, actions and progress |
 | [Remote access](EN-Remote-Access) | Pairing a phone and protecting its control key |
 | [Desktop, Android and web](EN-Desktop-Android-and-Web) | Platform differences, background work and updates |
-| [CLI](EN-CLI) | Every command and its supported arguments |
 | [Examples](EN-Examples) | Practical setups with settings and expected behavior |
 | [Troubleshooting and data](EN-Troubleshooting-and-Data) | Symptoms, recovery, privacy and data removal |
 | [Application settings](EN-Settings-Application) | Language, appearance, session, network and app preferences |
@@ -45,7 +46,9 @@ For a reference-first path, open the relevant settings page, then read the linke
 
 ## Latviski
 
-GuruShots Auto Voter palīdz pārvaldīt balsošanu, foto iesniegšanu un darbības izaicinājumos. Izmantojiet tikai vienu aktīvu balsošanas instanci. Pārī savienots tālrunis vada šo instanci, nevis balso atsevišķi.
+Šī pamācība izskaidro GuruShots Auto Voter logus, pogas un uzstādījumus. Tā palīdz pārvaldīt balsošanu, foto iesniegšanu un darbības izaicinājumos. Kontam izmantojiet vienu aktīvu balsotāju. Pārī savienots tālrunis to vada, nevis balso atsevišķi.
+
+Katrā tēmas lapā blakus Home ir valodas saite. Nospiediet English, lai lasītu to pašu tēmu angliski, vai Latviski, lai atgrieztos latviešu valodā.
 
 Šis ir neatkarīgs, neoficiāls projekts. Tas nav saistīts ar GuruShots, un GuruShots to nav apstiprinājis un nesponsorē. Automatizācija var pārkāpt GuruShots lietošanas noteikumus un izraisīt konta ierobežošanu vai apturēšanu. Lietotne negarantē konta drošību, darbību izdošanos, dalības iespējas, vietu vērtējumā vai balvas.
 
@@ -73,7 +76,6 @@ GuruShots Auto Voter palīdz pārvaldīt balsošanu, foto iesniegšanu un darbī
 | [Scenāriji](LV-Scenarios) | Posmi, nosacījumi, darbības un saglabātais progress |
 | [Attālā piekļuve](LV-Remote-Access) | Tālruņa savienošana un vadības atslēgas aizsardzība |
 | [Dators, Android un tīmeklis](LV-Desktop-Android-and-Web) | Platformu atšķirības, darbība fonā un atjauninājumi |
-| [Komandrinda](LV-CLI) | Visas komandas un to argumenti |
 | [Piemēri](LV-Examples) | Praktiski risinājumi ar uzstādījumiem un gaidāmo darbību |
 | [Problēmas un dati](LV-Troubleshooting-and-Data) | Kļūmes, atkopšana, privātums un datu dzēšana |
 | [Lietotnes uzstādījumi](LV-Settings-Application) | Valoda, izskats, sesija, tīkls un lietotnes darbība |

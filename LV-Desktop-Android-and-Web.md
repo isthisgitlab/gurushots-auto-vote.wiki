@@ -9,9 +9,8 @@ Izvēlieties platformu, kura būs pieejama vajadzīgajā darbību laikā. Kopīg
 | Platforma | Kam jādarbojas | Būtiskie ierobežojumi |
 | --- | --- | --- |
 | Datora lietotne | Atvērts lietotnes logs, nomodā esošs dators un tīkls | Miegs un loga aizvēršana pārtrauc balsošanu; dators nodrošina attālo piekļuvi |
-| Komandrinda | `start` process, nomodā esošs dators un tīkls | Nav Windows lejupielādes; vienreizējas komandas beidz darbu |
 | Android | Ieslēgts priekšplāna balsošanas pakalpojums un tīkls | Darbu fonā ietekmē akumulatora politika, precīzu modinājumu atļauja un ražotāja ierobežojumi |
-| Tīmekļa saskarne no pirmkoda | Vietējais serveris un pārlūka cilne | Cilnes aizvēršana aptur balsošanu; nav datora savienošanas pakalpojuma un atjauninājumu uzstādīšanas |
+| Balsošanas saskarne pārlūkā | Pārlūka cilne un pakalpojums, kas nodrošina lapu | Balsošanas cilnes aizvēršana aptur tās balsošanu; tā nenodrošina datora savienošanu pārī un neuzstāda atjauninājumus |
 | Pārī savienots tālrunis | Datora lietotne | Vada datoru, nevis patstāvīgi balso |
 
 Nevienā platformā nav garantēta nepārtraukta pieejamība, precīzs darbības laiks vai veiksmīgi tīkla pieprasījumi.
@@ -20,7 +19,7 @@ Nevienā platformā nav garantēta nepārtraukta pieejamība, precīzs darbības
 
 Datora lietotnei vajadzīgs atvērts logs. Nepaļaujieties, ka pēc loga aizvēršanas fonā palikušais process turpinās balsot.
 
-`boostOnSleep` pēc noklusējuma ir ieslēgts. Datoram sākot iemigt, lietotne var mēģināt izmantot Boost, kas paredzēts tuvāko 30 minūšu laikā. Tā ievēro kopīgos Boost noteikumus. Aizvēršanas brīdinājums pievērš uzmanību tiem pašiem drīzumā paredzētajiem Boost.
+Atveriet Uzstādījumi → Pamata → Boost un atrodiet Boost pirms miega. Pēc noklusējuma tas ir ieslēgts; pēc maiņas nospiediet Saglabāt. Datoram sākot iemigt, lietotne var mēģināt izmantot Boost, kas paredzēts tuvāko 30 minūšu laikā, ievērojot parastos Boost noteikumus. Aizvēršanas brīdinājums pievērš uzmanību tiem pašiem drīzumā paredzētajiem Boost.
 
 Tie ir mēģinājumi rīkoties laikus. Tīkls var pazust, pirms saņemts apstiprinājums. Šīs iespējas neturpina balsošanu miega laikā un neaptver visus vēlākos termiņus. Ja darbam jāturpinās, atstājiet datoru nomodā.
 
@@ -39,19 +38,17 @@ Pēc atļauju maiņas:
 
 Ja cikli apstājas, pārbaudiet gan Android akumulatora uzstādījumus, gan ražotāja akumulatora pārvaldnieku.
 
-Android fona pakalpojums bez redzamas saskarnes izlaiž Snap Turbo spēles. Pilnā modeļa pieejamība atvērtā lietotnē nenozīmē, ka visas Turbo spēles ir pieejamas arī fonā.
+Android balsošana fonā izlaiž Snap Turbo spēles. Pilnā modeļa pieejamība atvērtā lietotnē nenozīmē, ka visas Turbo spēles ir pieejamas arī fonā.
 
 Datora vadības režīms aptur Android paša balsotāju. Atvienošanās to neieslēdz no jauna.
 
 ## Pilnās un lite būves
 
-Pilnajās būvēs ir vietējais attēlu modelis un tā izpildvide. Lite būvēs to nav. Foto atlase turpina izmantot citus vērtēšanas datus, bet vizuālā pārbaude nav pieejama.
+Pilnajā versijā foto attēlu pārbaude notiek pašā ierīcē. Lite versijā šīs pārbaudes nav. Lietotne joprojām var izvēlēties foto pēc tagiem un citiem vērtēšanas datiem, bet nevar tos pārbaudīt vizuāli.
 
-`snapYesWithoutModel` pēc noklusējuma ir izslēgts. Ieslēdzot šo iespēju, atbalstītā Snap darbība bez modeļa atbild Yes un vērtējamiem video piešķir augstāko vērtējumu. Tas nenodrošina attēlu izpratni un negarantē uzvaru.
+Atveriet Uzstādījumi → Pamata → Turbo un atrodiet Spēlēt Snap bez vizuālā modeļa. Pēc noklusējuma tā ir izslēgta. Ja ieslēdzat to un nospiežat Saglabāt, atbalstītās Snap spēles bez modeļa uz foto jautājumiem atbild Jā un vērtējamiem video piešķir augstāko vērtējumu. Tas nenodrošina attēlu izpratni un negarantē uzvaru.
 
-Pilnā komandrindas būve vajadzības brīdī izpako modeļa izpildvidi lietotnes datu mapē. Brīvajai vietai jābūt lielākai par lejupielādētā faila izmēru. Ja izpakošana neizdodas, pārbaudiet vietu diskā un atļaujas.
-
-Modelis var atteikties vērtēt. Arī bez vizuāliem pierādījumiem lietotne var atzīmēt neskaidru atbilstību tēmai, izmantojot semantisko un tēmas birku informāciju.
+Modelis var nespēt novērtēt foto. Arī bez vizuāla rezultāta lietotne var atzīmēt vāju atbilstību tēmai pēc foto birkām un teksta sakritības. Lite nenozīmē, ka katrs automātiski izvēlētais foto tiks uzskatīts par skaidri atbilstošu tēmai.
 
 ## Atjauninājumi
 
@@ -61,34 +58,14 @@ Datora atjauninājuma logs var piedāvāt izlaist versiju, atgādināt vēlāk, 
 
 Android piedāvā APK atjauninājumus un salīdzina lejupielādēto failu ar publicēto kontrolsummu. Ja pārbaudi vai uzstādīšanu nevar pabeigt, izmantojiet lietotnes piedāvāto laidiena lapu. Uzstādīšanai joprojām vajadzīgs Android sistēmas apstiprinājums. Lite lietotnes izmanto lite atjauninājumu failus.
 
-Tīmekļa saskarne atver laidiena informāciju, nevis uzstāda atjauninājumu. Komanda `check-updates` ziņo par jaunākiem laidieniem, bet neaizstāj izpildfailu.
+Pārlūka saskarne atver laidiena informāciju, nevis uzstāda atjauninājumu. Datorā izmantojiet atjauninājuma loga pogas Lejupielādēt atjauninājumu un Restartēt tagad, kad tās tiek piedāvātas. Pirms turpināšanas saglabājiet darbu un pārskatiet pārstartēšanu.
 
-## Papildu iespēja: tīmekļa saskarne no pirmkoda
+## Lietošana pārlūkā
 
-Šī iespēja paredzēta lietotājam, kuram jau ir pirmkoda kopija, nvm un repozitorijā norādītā pnpm versija. Ikdienas datora lietošanai tā nav vajadzīga.
+Tālruņa vadībai datorā atveriet Uzstādījumi → Lietotnes uzstādījumi → Attālinātā piekļuve un sekojiet lapai [Attālā piekļuve](LV-Remote-Access). Neizpaudiet savienošanas saiti. Tālruņa vadības lapas aizvēršana neaptur datora balsotāju.
 
-Pirmkoda mapē uzstādiet atkarības:
+Balsošanas saskarne pārlūkā atšķiras no pārī savienotas vadības lapas. Ja jau izmantojat šādu saskarni, atstājiet tās balsošanas cilni atvērtu un lapu nodrošinošo pakalpojumu ieslēgtu. Datora lietotnē nav pogas atsevišķa pārlūka balsošanas pakalpojuma uzstādīšanai vai sākšanai. Ja tāds jums nav pieejams, izmantojiet datora vai Android lietotni.
 
-```sh
-source ~/.nvm/nvm.sh && nvm use && pnpm install
-```
+Neieslēdziet patstāvīgu balsošanu abās vietās. Privātu pārlūka piekļuves saiti aizsargājiet tāpat kā piekļuves datus. Ja ekrānā redzams Testa režīms, darbības ir simulētas un neapliecina darbības jūsu GuruShots kontā.
 
-Palaidiet tīmekļa saskarni:
-
-```sh
-source ~/.nvm/nvm.sh && nvm use && pnpm web
-```
-
-Citam portam izmantojiet:
-
-```sh
-source ~/.nvm/nvm.sh && nvm use && pnpm web --port=5000
-```
-
-Ports `0` ļauj izvēlēties jebkuru brīvu portu. Atveriet servera parādīto adresi. Tajā ir konkrētās palaišanas piekļuves pilnvara; neizpaudiet adresi un nenoņemiet tās fragmentu.
-
-Atstājiet atvērtu serveri un pārlūka cilni. Tīmekļa saskarne izmanto tos pašus izstrādes kopijas uzstādījumus un pieteikšanos kā no pirmkoda palaistā datora lietotne un komandrinda. Pirms cita balsotāja sākšanas apturiet iepriekšējo. Izstrādes dati glabājas atsevišķā `gurushots-auto-vote-dev` mapē.
-
-Pirmkoda būvēs pēc noklusējuma var būt ieslēgts simulācijas režīms. Tas imitē API un neapliecina darbības īstajā kontā. Pirms sākšanas pārbaudiet redzamo režīmu.
-
-Saistītās lapas: [Darba sākšana](LV-Getting-Started) · [Attālā piekļuve](LV-Remote-Access) · [Komandrinda](LV-CLI) · [Problēmas un dati](LV-Troubleshooting-and-Data)
+Saistītās lapas: [Darba sākšana](LV-Getting-Started) · [Attālā piekļuve](LV-Remote-Access) · [Problēmas un dati](LV-Troubleshooting-and-Data)

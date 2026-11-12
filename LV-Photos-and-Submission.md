@@ -8,7 +8,7 @@ Ceļvedis attiecas uz **1.15.8-beta.0**. Stabilajā **1.15.7** versijā darbība
 
 ## Iesniedz foto pats
 
-Ja izaicinājumā ir brīvas iesniegumu vietas, kartītē ir pogas **+1**, **+N** un foto izvēles poga **Pick photos…** angļu saskarnē.
+Ja izaicinājumā ir brīvas iesniegumu vietas, kartītē ir pogas **+1**, **+N** un **Izvēlēties foto…**.
 
 - **+1** izvēlas un iesniedz vienu foto.
 - **+N** uzreiz izvēlas foto visām atlikušajām vietām. Automātiskās iesniegšanas intervāli netiek ievēroti.
@@ -18,12 +18,12 @@ Ja izaicinājumā ir brīvas iesniegumu vietas, kartītē ir pogas **+1**, **+N*
 
 Lai izvēlētos foto:
 
-1. Atver foto izvēles logu izaicinājuma kartītē.
-2. Ielādē foto, meklē pēc taga vai nospied **Auto**.
+1. Izaicinājuma kartītē nospied **Izvēlēties foto…**.
+2. Nospied **Ielādēt foto**, meklē pēc taga vai izvēlies **Automātiski**.
 3. Atzīmē vajadzīgos foto.
-4. Pārbaudi brīvo vietu skaitu un apstiprini iesniegšanu.
+4. Pārbaudi brīvo vietu skaitu un nospied **Iesniegt**.
 
-**Auto** parāda līdz pieciem ieteikumiem. Foto vēl netiek iesniegti. Vari atlasīt atsevišķus ieteikumus vai pievienot ieteiktos foto brīvajām vietām. Ja palikusi viena vieta, ieteikumu pievienošana aizstāj atlasi ar pirmo ieteikumu. Ieteikumi izmanto foto vērtēšanas noteikumus, taču neatkārto precīzu nākamo plānoto iesniegšanu.
+**Automātiski** parāda līdz pieciem ieteikumiem. Foto vēl netiek iesniegti. Vari atlasīt atsevišķus ieteikumus vai pievienot ieteiktos foto brīvajām vietām. Ja palikusi viena vieta, ieteikumu pievienošana aizstāj atlasi ar pirmo ieteikumu. Ieteikumi izmanto foto vērtēšanas noteikumus, taču neatkārto precīzu nākamo plānoto iesniegšanu.
 
 ## Meklēšana, kārtošana un atsvaidzināšana
 
@@ -50,10 +50,12 @@ Parasti lietotne novērtē izvēlētos foto savā starpā. Atlikušajām vietām
 
 Lai sagatavotu sarakstu:
 
-1. Atver izaicinājuma uzstādījumus vai foto izvēli atklāto izaicinājumu sarakstā.
-2. Atzīmē foto vēlamajā secībā.
-3. Ieslēdz **Iesniegt tikai izvēlētos foto**, ja automātiskajai atlasei jāpaliek šajā sarakstā.
-4. Saglabā izvēli.
+1. Atver izaicinājuma kartītes zobratu, atrodi **Izvēlētie foto** un nospied **Izvēlēties foto**. Vēl nepievienotam izaicinājumam to pašu pogu atrodi sadaļā **Atrast izaicinājumus**.
+2. Atzīmē foto vēlamajā secībā un nospied **Izmantot šos foto**.
+3. Izaicinājuma uzstādījumos ieslēdz **Iesniegt tikai izvēlētos foto**, ja parastajai automātiskajai atlasei jāpaliek šajā sarakstā.
+4. Uzstādījumu logā nospied **Saglabāt**.
+
+Kopējiem noklusējumiem atver **Uzstādījumi → Foto → Automātiskā iesniegšana**. Izvēlēto saraksts sagatavo turpmāko atlasi. Ja foto jāiesniedz tagad, izmanto kartītes pogu Izvēlēties foto….
 
 Noņemot atzīmi un izvēloties foto vēlreiz, tas nonāk saraksta beigās. Numuri rāda saglabājamo secību.
 
@@ -68,7 +70,7 @@ Ja darbojas izvēlēto foto saraksts un ir ieslēgts **Iesniegt tikai izvēlēto
 - manuālā pievienošanās un pogas **+1** un **+N** var izvēlēties citu foto;
 - **Ārkārtas iesniegšana** ierobežojumu neievēro;
 - jau apmaksāta pievienošanās var atkārtoti mēģināt iesniegt automātiski izvēlētu foto, ja to neaizliedz režīms Tikai manuāli;
-- manuālās apmaiņas ieteikumi un foto izvēles loga **Auto** var piedāvāt citus foto;
+- manuālās apmaiņas ieteikumi un foto izvēles loga **Automātiski** var piedāvāt citus foto;
 - automātiskā apmaiņa un scenārija apmaiņa ar labākā foto atlasi ievēro šo ierobežojumu.
 
 Scenārija darbības, kas norāda atcerētu foto, izmanto šo foto tieši. Uzstādījums **Iesniegt tikai izvēlētos foto** šo izvēli neierobežo.
@@ -81,27 +83,27 @@ Saraksts nerezervē vienu foto vairākiem izaicinājumiem.
 
 Lietotne meklē GuruShots foto tagu rādītājā, izmantojot tavus tagus vai izaicinājuma tēmas vārdus. Tā mēģina arī pēc nozīmes tuvus bibliotēkas tagus. Ja piemērotu rezultātu nav, tā var meklēt visā izmantojamajā bibliotēkā.
 
-Vērtēšana ņem vērā atbilstību tēmai. Ja semantiskie dati nav pieejami, tā izmanto vārdus un foto aprakstošās atzīmes. Kandidātu salīdzināšanā palīdz arī popularitātes dati. Pievienošanās laikā priekšroka ir GuruShots ieteiktajiem foto.
+Lietotne salīdzina izaicinājuma tēmas nozīmi ar foto aprakstošajiem vārdiem. Ja tā nevar salīdzināt nozīmi, tā meklē sakrītošus vārdus un foto aprakstošās atzīmes. Foto secību palīdz noteikt arī to popularitāte. Pievienošanās laikā priekšroka ir GuruShots ieteiktajiem foto.
 
 **Obligātie tagi** prasa visu norādīto tagu atbilstību. **Vēlamie tagi** dod priekšroku, bet neprasa sakritību. **Iesniegt arī bez tagu sakritības** atļauj atkāpi, ja neviens foto neiztur obligāto tagu filtru.
 
-Izvēlētajiem foto joprojām jāatbilst dalības prasībām. Šī atkāpe darbojas tikai tad, ja ieslēgta iesniegšana bez tagu sakritības. Ja atļauti tikai izvēlētie foto, obligāto tagu atkāpi vērtē tikai šajā sarakstā. Citādi to vērtē visā pieejamo kandidātu kopā. Ja cits kandidāts atbilst visiem obligātajiem tagiem, neatbilstošs izvēlētais foto atkāpi nesaņem.
+Izvēlētajiem foto joprojām jāatbilst dalības prasībām. Iesniegšanai bez visiem obligātajiem tagiem jābūt ieslēgtai iespējai **Iesniegt arī bez tagu sakritības**. Ja atļauti tikai izvēlētie foto, lietotne meklē foto ar visiem obligātajiem tagiem tikai šajā sarakstā. Citādi tā pārbauda visus atlasei pieejamos foto. Ja foto ārpus izvēlētā saraksta atbilst visiem obligātajiem tagiem, lietotne neatvieglo šīs prasības izvēlētam foto, kurš tiem neatbilst.
 
 Lietotne lasa nosaukumu kopā ar aprakstu. Tādus raksturojošus vārdus kā “epic” var izņemt ar uzstādījumu **Ignorēt šos vārdus izaicinājumu nosaukumos**. Izņem vārdu no ignorējamo saraksta, ja tas tiešām apzīmē tēmu.
 
-Brīvā tēmā lietotne izlaiž tematisko meklēšanu, semantisko vērtēšanu un attēlu pārbaudi. Popularitāte un tavi tagi joprojām ietekmē atlasi. Arī aprakstā norādīti aizliegumi un izaicinājumi par noteiktu burtu ietekmē izvēli. Ja nekas neatbilst, šie filtri var tikt atviegloti, ja to atļauj iesniegšana bez tagu sakritības.
+Brīvā tēmā lietotne nemeklē konkrētu tēmu, nesalīdzina foto ar tēmas nozīmi un nepārbauda attēlus. Popularitāte un tavi tagi joprojām ietekmē atlasi. Arī aprakstā norādīti aizliegumi un izaicinājumi par noteiktu burtu ietekmē izvēli. Šos ierobežojumus var atvieglot, ja neviens foto neatbilst un to atļauj iesniegšana bez tagu sakritības.
 
 Automātiskā apmaiņa neatgriež foto, kas jau izņemts no šī izaicinājuma. Parastā iesniegšana var izmantot šādu foto, ja tas ir izvēlēto sarakstā un pašlaik drīkst piedalīties.
 
 ## Vietējā attēlu pārbaude un neskaidra atbilstība tēmai
 
-Pilnajā būvē vietējais attēlu modelis var pārbaudīt līdz 12 vadošajiem kandidātiem. Tas var mainīt secību pēc tēmas pierādījumiem, atbilstības un popularitātes. Tas negarantē, ka foto izpilda izaicinājuma prasības.
+Pilnajā būvē lietotne tavā ierīcē var pārbaudīt attēlus līdz 12 foto, kuri atlasē novērtēti visaugstāk. Tā var mainīt to secību atkarībā no tā, kas redzams attēlā, cik labi foto atbilst tēmai un cik tas ir populārs. Šī pārbaude negarantē, ka foto izpilda izaicinājuma prasības.
 
-Modelis var atturēties no vērtējuma, ja nav pietiekami pārliecinošas atbilstības. Arī trūkstoši modeļa faili, kļūda vai atcelšana var atstāt iepriekšējo secību. Lite būvē nav komplektā iekļautās vietējās attēlu pārbaudes.
+Attēlu pārbaude var atstāt secību nemainītu, ja nevar pārliecinoši noteikt foto atbilstību tēmai. Arī trūkstoši faili, kļūda vai atcelšana var atstāt iepriekšējo secību. Lite būvē šī attēlu pārbaude nav iekļauta.
 
-Vizuāla vērtējuma trūkums nav apstiprināta atbilstība tēmai. Pēc automātiskas iesniegšanas lietotne var izmantot arī semantiskos un tēmas tagu pierādījumus, lai atzīmētu neskaidrību. Modeļa atturēšanās negarantē, ka neskaidrība netiks atzīmēta.
+Ja attēla pārbaude nesniedz atbildi, tas neapstiprina foto atbilstību tēmai. Pēc automātiskas iesniegšanas lietotne var salīdzināt arī foto aprakstošo vārdu nozīmi un tēmas tagus ar izaicinājuma tēmu. Tāpēc tā var uzskatīt foto par iespējami neatbilstošu arī tad, ja attēla pārbaude nesniedz atbildi.
 
-Šāda atzīmēšana neattiecas uz lietotāja izvēlētajiem un manuāli iesniegtajiem foto. Tā neattiecas arī uz brīvām tēmām.
+Šīs aizsardzības vajadzībām lietotne neuzskata lietotāja izvēlētos vai manuāli iesniegtos foto par iespējami neatbilstošiem tēmai. Šo pārbaudi nepiemēro arī brīvām tēmām.
 
 **Saudzēt automātiski iesniegtos foto bez skaidras atbilstības** pēc noklusējuma ir ieslēgts. Tas ierobežo daļu automātisko Boost un Turbo darbību:
 
@@ -112,6 +114,8 @@ Vizuāla vērtējuma trūkums nav apstiprināta atbilstība tēmai. Pēc automā
 
 ## Automātiskā un ārkārtas iesniegšana
 
+Atver **Uzstādījumi → Foto → Automātiskā iesniegšana**. Ieslēdz **Automātiski iesniegt trūkstošos foto**, pielāgo **Automātiskās iesniegšanas grafiku** vai **Automātiskās iesniegšanas pulksteņa laikus** un nospied **Saglabāt**. Vienam izaicinājumam izmanto tā kartītes zobratu. Atsevišķi pārbaudi **Ārkārtas iesniegšanu**, jo tā var darboties arī ar izslēgtu parasto iesniegšanu.
+
 Parastā automātiskā iesniegšana pievieno ne vairāk kā vienu foto ciklā. Četru foto izaicinājumam noklusējuma grafiks paredz divus foto 30 minūtes pirms beigām, trīs foto 20 minūtes pirms beigām un četrus foto 10 minūtes pirms beigām.
 
 Ja atļauts mazāk iesniegumu, grafiks nobīdās uz beigām. Divu foto izaicinājumā otrais foto izmanto pēdējo laiku: 10 minūtes pirms beigām. Ja lietotne sāk darbu novēloti, tā panāk grafiku pa vienam foto ciklā.
@@ -120,7 +124,7 @@ Iesniegšanu var ierosināt arī pulksteņa laika logi. Logs paredz visas atļau
 
 Ārkārtas iesniegšana pēc noklusējuma darbojas pēdējās piecās minūtēs. Tā var iesniegt atlikušos foto, neievērojot parasto gaidīšanu, obligātos tagus vai izvēlēto foto ierobežojumu. Šajā logā lietotne var izmantot arī pieejamu Boost un iegūtu Turbo, pat ja to parastā automātiskā izmantošana ir izslēgta. Piespraustie mērķi joprojām ir saistoši.
 
-**Balsot pēc jauna iesnieguma** var ierosināt balsošanu pēc jauna foto konstatēšanas. Tas ievēro bloķējošos noteikumus un nepārsniedz uzvarējušā balsošanas noteikuma mērķi.
+**Balsot par jaunu foto** var ierosināt balsošanu pēc jauna foto konstatēšanas. Tas ievēro bloķējošos noteikumus un nepārsniedz uzvarējušā balsošanas noteikuma mērķi.
 
 Piemēram, ja parastais slieksnis ir 60 % un mērķis 80 %, jauns foto pie 70 % var ierosināt balsošanu līdz 80 %. Tas neprasa balsot pāri 80 %. Balsošanas pauze atliek šo pieprasījumu.
 

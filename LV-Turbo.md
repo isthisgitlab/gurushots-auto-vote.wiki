@@ -8,6 +8,8 @@ Turbo izmantošanai ir divi posmi: vispirms spēlē jāiegūst Turbo, pēc tam t
 
 ## Iegūt tagad, izmantot vēlāk
 
+Atveriet augšējās joslas zobratu **Uzstādījumi → Pamata → Turbo**. Pārbaudiet **Automātiski iegūt Turbo**, **Automātiski izmantot Turbo** un **Turbo izmantošanas laiku**, tad nospiediet **Saglabāt**. Citādai izvēlei vienā izaicinājumā izmantojiet tā kartītes zobratu. Tālāk redzamais piemērs paskaidro, kāpēc iegūšanai un izmantošanai ir atsevišķi slēdži.
+
 **Automātiski iegūt Turbo** pēc noklusējuma ir ieslēgts. Ja atpazītā spēle ir pieejama, lietotne var to spēlēt, negaidot izmantošanas laiku. Tā var arī turpināt jau sāktu spēli vai sākt to pēc atvēršanās atpakaļskaitījuma beigām.
 
 **Automātiski izmantot Turbo** pēc noklusējuma ir izslēgts. Automātiska iegūšana neieslēdz parasto automātisko izmantošanu.
@@ -30,9 +32,11 @@ Bez izmantojama modeļa automātiskā Snap spēle pēc noklusējuma gaida. **Sp�
 
 Automātiskā apstrāde vienā ciklā parasti spēlē ne vairāk kā vienu Snap spēli, kurā sāktas atbildes. Pārējās Snap spēles gaida nākamos ciklus. Dažas nepieejamas vai neveiksmīgas spēles var atlikt vai atstāt mierā, nevis uzreiz mēģināt vēlreiz.
 
-Android fona pakalpojums bez redzama loga Snap nespēlē, jo tā cikls ir pārāk īss. Ja ir vajadzīgais atbalsts, Snap var darboties atvērtajā Android lietotnē, datorā vai CLI. Snap bez modeļa ieslēgšana neatceļ fona pakalpojuma ierobežojumu.
+Android fona pakalpojums Snap nespēlē, jo tā cikls ir pārāk īss. Ja ir vajadzīgais atbalsts, izmantojiet atvērto Android vai darbvirsmas lietotni. Snap bez modeļa ieslēgšana neliek fona pakalpojumam to spēlēt.
 
 ## Iegūšanas iespējas saglabāšana misijai
+
+Atveriet **Uzstādījumi → Lietotnes uzstādījumi → Misijas**, ieslēdziet **Taupīt Turbo misijām** un nospiediet **Saglabāt**. Pārbaudiet arī **Pamata → Turbo → Automātiski iegūt Turbo**: iespējas saglabāšana pati neieslēdz iegūšanu.
 
 Turbo saglabāšana misijām pēc noklusējuma ir izslēgta. Tā atliek vēl nesāktas pieejamas spēles sākšanu, lai Turbo vēlāk varētu ieskaitīt iegūšanas misijā. Jābūt ieslēgtai automātiskai Turbo iegūšanai.
 
@@ -54,10 +58,12 @@ Piemēram, ja ir divi foto un pirmajam ir Boost, Turbo foto ar vērtību 1 var i
 
 Piespraudiet foto Turbo, ja svarīga ir tā identitāte, nevis vieta sarakstā.
 
-1. Atveriet izaicinājuma foto darbības.
-2. Piespraudiet paredzēto foto Turbo.
-3. Boost izvēlieties citu foto.
+1. Atveriet izaicinājuma kartīti, lai redzētu iesniegtos foto.
+2. Pie vajadzīgā foto nospiediet **Piespraust Turbo**.
+3. Pārbaudiet atzīmi **Piesprausts Turbo** un Boost izvēlieties citu foto.
 4. Pārbaudiet konfliktus gaidāmo darbību sarakstā.
+
+Nospiediet **Piesprausts Turbo** vēlreiz, lai noņemtu piespraudi. Piespraušana rezervē nākotnes mērķi, bet neizmanto iegūto Turbo.
 
 Piespraude maina mērķi, nevis laiku. Derīgai piespraudei ir priekšroka pār abām jauna foto iespējām.
 
@@ -81,7 +87,7 @@ Atšķirībā no Boost, Turbo nav jauna foto vecuma gaidīšanas uzstādījuma.
 
 **Saudzēt automātiski iesniegtos foto bez skaidras atbilstības** pēc noklusējuma ir ieslēgts. Tas attiecas uz nepietiekamiem pierādījumiem, ka automātiski iesniegts foto atbilst izaicinājuma tēmai.
 
-Pierādījumi var nākt no vizuālā modeļa vai, ja vizuālu pierādījumu nav, no semantiskās un tēmas tagu pārbaudes. Tāpēc lite būve pati par sevi nav atbrīvota no neskaidrības atzīmēm. Manuāli iesniegtie un lietotāja izvēlētie foto ir izņēmumi.
+Lietotne pārbauda, vai foto attēlo izaicinājuma tēmu. Ja attēla pārbaude nesniedz atbildi, tā salīdzina arī foto aprakstošo vārdu nozīmi un tēmas tagus ar izaicinājuma tēmu. Tāpēc arī lite būvē lietotne var uzskatīt automātiski iesniegtu foto par iespējami neatbilstošu tēmai. Manuāli iesniegtie un lietotāja izvēlētie foto ir izņēmumi.
 
 Turbo gadījumā automātisku mērķi ar neskaidru atbilstību izlaiž, kamēr aizsardzība ir ieslēgta, izņemot piespraustu mērķi vai izaicinājuma ārkārtas iesniegšanas logu.
 
@@ -99,26 +105,20 @@ Iestatiet ārkārtas iesniegšanu uz nulli, lai atceltu šo izņēmumu. Izmantoj
 
 Balsošanas pauze ietekmē balsošanu, nevis Turbo iegūšanu vai izmantošanu. Arī Tikai Boost režīms nav vispārējs Turbo izslēgšanas slēdzis. Pārskatiet paša Turbo slēdžus un piešķirto scenāriju.
 
-## Manuālās darbības un CLI
+## Iegūstiet un izmantojiet Turbo pats
 
-Spēles darbība iegūst Turbo. Iegūta Turbo izmantošana to piešķir izvēlētajam foto. Tie ir divi atšķirīgi pieprasījumi.
+Atveriet izaicinājuma kartīti. **Iegūt Turbo** spēlē vai turpina piedāvāto spēli. Tā nav jau iegūta Turbo izmantošana. Iegūšanas poga parādās tikai tad, ja darbība ir pieejama.
 
-CLI komandu pieraksts:
+1. Lai iegūtu Turbo, nospiediet **Iegūt Turbo** un sagaidiet rezultātu.
+2. Kad izaicinājumā ir iegūts Turbo, atrodiet foto, kuram to izmantot.
+3. Pie šī foto nospiediet **⚡ Turbo**.
+4. Pirms neskaidras darbības atkārtošanas pārbaudiet atjaunoto kartīti.
 
-```text
-gurucli challenges --challenge=<challenge-id>
-gurucli turbo --challenge=<challenge-id>
-gurucli turbo --challenge=<challenge-id> --image=<photo-id>
-gurucli pin --challenge=<challenge-id> --turbo=<photo-id>
-gurucli pin --challenge=<challenge-id> --turbo=none
-gurucli deadlines --challenge=<challenge-id>
-```
+Manuālā izmantošana negaida Turbo izmantošanas laiku. Foto ar Boost vai Turbo šī izmantošanas poga netiek piedāvāta.
 
-Pirms izmantošanas aizstājiet vietturus. Izaicinājuma detalizētais skats rāda foto identifikatorus.
+Piemēram, iegūstiet Turbo dienas sākumā un vēlāk pēc savas izvēles izmantojiet pogu pie otrā foto. Ja vēlaties vēlāku automātisku izmantošanu, šim foto nospiediet **Piespraust Turbo** un pārbaudiet automātiskās izmantošanas uzstādījumus.
 
-Bez `--image` komanda `turbo` spēlē vai turpina spēli. Tā nespēlē atkārtoti jau iegūtu Turbo; tā izmantošanai norādiet `--image`. Manuāla izmantošana negaida automātiskās izmantošanas logu.
-
-`pin` maina turpmāko mērķi. `--turbo=none` noņem piespraudi. `deadlines` tikai parāda pašreizējo plānu un neko netērē.
+Gaidāmo darbību saraksts ir priekšskatījums. Tā apskate nespēlē spēli un neizmanto Turbo.
 
 ## Saistītās lapas
 

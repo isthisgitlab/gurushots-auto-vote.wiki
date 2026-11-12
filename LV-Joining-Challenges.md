@@ -8,10 +8,10 @@ Lapa attiecas uz **1.15.8-beta.0**. Stabilajā **1.15.7** versijā darbība var 
 
 ## Pievienojies no atklāto izaicinājumu saraksta
 
-1. Zem izaicinājumu saraksta atver meklēšanas sadaļu **Discover** angļu saskarnē.
+1. Zem izaicinājumu saraksta atver **Atrast izaicinājumus**.
 2. Pārbaudi izaicinājuma tipu, tagus, beigu laiku un cenu.
-3. Izvēlies foto, ja vēlies pats sagatavot pirmo iesniegumu.
-4. Nospied pievienošanās pogu.
+3. Nospied **Izvēlēties foto**, ja vēlies sagatavot pirmo iesniegumu, un saglabā izvēli ar **Izmantot šos foto**.
+4. Nospied **Pievienoties**.
 5. Maksas izaicinājumam pārbaudi un apstiprini monētu cenu.
 
 Foto izvēle vēl nepievieno izaicinājumam. Bezmaksas pievienošanās neprasa monētu apstiprinājumu. Maksas apstiprinājumā redzama cena un paredzamais atlikums.
@@ -22,7 +22,7 @@ GuruShots ieteikuma atzīme norāda, ka pakalpojums ir piedāvājis foto šim iz
 
 ## Sagatavo gaidāmu izaicinājumu
 
-Pēc noklusējuma sarakstā redzami arī izaicinājumi, kas sāksies tuvāko 24 stundu laikā. Uzstādījumā **Cik stundas uz priekšu rādīt gaidāmos izaicinājumus** vari norādīt 0, lai rādītu tikai atvērtos, vai palielināt laiku līdz 168 stundām.
+Atver **Uzstādījumi → Pamata → Vispārīgi** un atrodi **Cik stundas uz priekšu rādīt gaidāmos izaicinājumus**. Noklusējums ir 24 stundas. Norādi 0, lai rādītu tikai atvērtos, vai palielini laiku līdz 168 stundām un nospied **Saglabāt**. Atgriezies sadaļā Atrast izaicinājumus, lai sagatavotu foto gaidāmam izaicinājumam.
 
 Gaidāmam izaicinājumam vari izvēlēties foto. Pievienošanās kļūst pieejama tikai pēc tā atvēršanas. Arī automātiskā pievienošanās gaida atvērto izaicinājumu sarakstu.
 
@@ -36,11 +36,13 @@ Ja sākuma laiks jau pagājis, bet GuruShots vēl nerāda izaicinājumu kā atv�
 
 Sāc ar šauru atlasi:
 
-1. Norādi vajadzīgos izaicinājumu tipus vai izveido konkrētu noteikumu.
-2. Uzstādi pievienošanās laiku.
-3. Atstāj abus monētu limitus uz 0, lai pievienotos tikai bez maksas.
-4. Pārbaudi foto uzstādījumus un ieslēdz automātisko pievienošanos.
-5. Sāc automātisko balsošanu un apskati rezultātus.
+1. Atver zobratu **Uzstādījumi → Foto → Automātiskā pievienošanās**.
+2. Norādi filtrus un pievienošanās laiku. Atstāj **Maks. monētu par izaicinājumu** un **Monētu budžetu ciklā** uz 0, lai pievienotos tikai bez maksas.
+3. Pārbaudi foto izvēli sadaļā **Foto → Automātiskā iesniegšana**.
+4. Ieslēdz **Automātiski pievienoties izaicinājumiem** un nospied **Saglabāt**.
+5. Galvenajā logā nospied **Sākt automātisko balsošanu** un apskati rezultātus.
+
+Vienam atkārtotam nosaukumam izmanto **Uzstādījumi → Izaicinājumu noteikumi**, nevis ieslēdz pievienošanos visiem. Pirms pievienošanās lietotne šīm izvēlēm izmanto atbilstošos noteikumus un profilus, tad kopējos noklusējumus. Konkrētam izaicinājumam atsevišķi saglabātie uzstādījumi šīs pievienošanās izvēles neaizstāj. Tā izvēlētie foto un Tikai manuāli izvēle joprojām darbojas.
 
 Ieslēgtas automātiskās pievienošanās atzīme rāda, ka šī darbība ir sagatavota automātiskās balsošanas laikā. To var ieslēgt noteikums arī tad, ja kopējais slēdzis ir izslēgts.
 
@@ -100,7 +102,7 @@ Pēc apstiprinātas atbloķēšanas foto iesniegšana tomēr var neizdoties. Lie
 
 Izmantojamas atbildes trūkums nepierāda, ka monētas palika kontā. Lietotne saglabā neskaidra maksājuma ierakstu, nevis automātiski maksā vēlreiz.
 
-Pirms darbības **I wasn’t charged** angļu saskarnē pārbaudi GuruShots un atlikumu. Šī darbība aizmirst vietējo maksājuma ierakstu. Tā neatmaksā monētas. Ja maksājums patiesībā notika, ieraksta noņemšana var atļaut vēl vienu maksājumu.
+Pirms darbības **Monētas netika ieturētas** pārbaudi GuruShots un atlikumu. Šī darbība aizmirst vietējo maksājuma ierakstu. Tā neatmaksā monētas. Ja maksājums patiesībā notika, ieraksta noņemšana var atļaut vēl vienu maksājumu.
 
 Kamēr maksājuma ieraksts paliek saglabāts, atkārtota pievienošanās mēģina tikai iesniegt foto un nemaksā vēlreiz. Neskaidrs jauns maksājums samazina atlikušā cikla monētu budžetu tāpat kā apstiprināts maksājums.
 
@@ -108,19 +110,18 @@ Ja maksājumu stāvokli nevar nolasīt, jauni tēriņi tiek atteikti. Atjauno no
 
 Režīms Tikai manuāli aptur automātisko iesniegšanu arī jau apmaksātam izaicinājumam. Vari pats izvēlēties foto un izmantot manuālo pievienošanās vai atkārtotas iesniegšanas darbību.
 
-## CLI darbības
+## Atkārto apmaksāta foto iesniegšanu sarakstā
 
-Aizstāj vietturus ar savā sarakstā redzamajiem identifikatoriem. Leņķiekavas komandā nav jāraksta.
+Atver **Atrast izaicinājumus** un atrodi attiecīgo izaicinājumu.
 
-```text
-gurucli discover
-gurucli list-photos --challenge=<id> --suggest
-gurucli join <id>
-gurucli join <id> --yes --max-coins=20
-gurucli forget-payment <id>
-```
+1. Pirms maksājuma atmiņas mainīšanas pārbaudi GuruShots un savu atlikumu.
+2. Ar **Izvēlēties foto** pārskati foto un saglabā ar **Izmantot šos foto**.
+3. Ja piedāvāta poga **Mēģināt iesniegt vēlreiz**, izmanto to. Saglabāts maksājuma ieraksts ļauj atkārtot iesniegšanu bez jauna maksājuma.
+4. **Monētas netika ieturētas** izmanto tikai tad, ja esi noskaidrojis, ka monētas tiešām netika paņemtas. Pirms aizmiršanas apstiprināšanas izlasi brīdinājumu.
 
-`discover` un `list-photos` tikai nolasa datus. `join` var iesniegt foto un tērēt monētas. `--yes --max-coins=20` atļauj maksas pievienošanos tikai šī limita robežās. `forget-payment` noņem maksājuma atmiņu, tādēļ vispirms veic iepriekš aprakstītās pārbaudes.
+Piemēram, ja atbloķēšana izdevās, bet foto neparādījās, paturi maksājuma ierakstu un atkārto iesniegšanu. Neaizmirsti maksājumu tikai kļūdas novākšanai: tas var atļaut otru maksājumu.
+
+Jaunai maksas pievienošanai apstiprinājums rāda atļauto cenu. Ja faktiskā cena pārsniedz apstiprināto, lietotne atsakās tērēt. Pārskati jauno situāciju, nevis atkārtoti apstiprini.
 
 ## Saistītās lapas
 

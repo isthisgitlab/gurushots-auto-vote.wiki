@@ -8,11 +8,11 @@ Lapa attiecas uz **1.15.8-beta.0**. Stabilajā **1.15.7** versijā darbība var 
 
 ## Pārbaudi atlikumus pirms tēriņiem
 
-Resursu atlikumus apskati sadaļā **Bankroll** angļu saskarnē. CLI komanda `gurucli bankroll` un tās aizstājvārds `gurucli coins` rāda visus četrus atlikumus: atslēgas, apmaiņas, uzpildes un monētas.
+Pirms tēriņiem galvenajā logā apskati atslēgu, apmaiņu, uzpilžu un monētu atlikumus. Arī tēriņa apstiprinājums ļauj pārskatīt attiecīgo atlikumu, ja tas ir pieejams.
 
 Nenolasāms atlikums nenozīmē ne nulli, ne atļauju tērēt. Automātiskā darbība tiek atteikta, ja vajadzīgo atlikumu nevar noteikt.
 
-Automātiskie atslēgu, apmaiņu un redzamības uzpilžu noteikumi pēc noklusējuma ir izslēgti. Misiju uzpildes un scenāriju darbības ir atsevišķi iespējamie tēriņu ceļi. Maksas pievienošanai ir savi monētu limiti.
+Automātiskie atslēgu, apmaiņu un redzamības uzpilžu noteikumi pēc noklusējuma ir izslēgti. Atver **Uzstādījumi → Pamata → Atslēgas, apmaiņas un uzpildes**, pārskati slēdžus, nosacījumus, limitus un rezerves, tad nospied **Saglabāt**. Misiju uzpildes un scenāriju darbības ir atsevišķi iespējamie tēriņu ceļi. Maksas pievienošanai ir savi monētu limiti.
 
 ## Atbloķē Boost ar atslēgu
 
@@ -73,7 +73,7 @@ Katrai automātiskajai valūtas darbībai jāizpildās visiem nenulles laika nos
 
 Tas atšķiras no pievienošanās laikiem, kuros darbojas viena prioritārā alternatīva.
 
-Kopējās atslēgu, apmaiņu un uzpilžu rezerves pēc noklusējuma ir 0. Automātiskie tēriņi, arī scenāriji un misiju uzpildes, neatstāj atlikumu zem rezerves. Manuālās kartītes un CLI darbības var šo automātisko ierobežojumu apiet.
+Kopējās atslēgu, apmaiņu un uzpilžu rezerves pēc noklusējuma ir 0. Automātiskie tēriņi, arī scenāriji un misiju uzpildes, neatstāj atlikumu zem rezerves. Manuālās darbības kartītē var šo automātisko ierobežojumu apiet.
 
 Automātiskā skaita limits nav visa konta budžets. Apmaiņu un uzpilžu limiti attiecas uz izaicinājumu vai scenāriju. Rezerves sargā kontā paliekošos resursus.
 
@@ -87,29 +87,33 @@ Automātisks tēriņš bez izmantojamas atbildes var būt noticis. Tas paliek ie
 
 Pirms neskaidras manuālas darbības atkārtošanas pārbaudi GuruShots. Kļūdas ziņa nepierāda, ka serveris neko neizdarīja.
 
-## CLI darbības
+## Izmanto resursus izaicinājuma kartītē
 
-Šīs komandas tērē resursus. Pirms izmantošanas aizstāj vietturus.
+Atver izaicinājuma kartīti, lai redzētu foto darbības. Pogas parādās tikai tad, ja izaicinājums piedāvā attiecīgo darbību un lietotnei pietiek informācijas tās piedāvāšanai.
 
-```text
-gurucli unlock-boost --challenge=<id> --yes
-gurucli swap --challenge=<id> --image=<entered-photo-id> --to=<replacement-photo-id> --yes
-gurucli swap-back --challenge=<id> --image=<current-photo-id> --yes
-gurucli fill-exposure --challenge=<id> --yes
-```
+### Atbloķē vai uzpildi redzamību
 
-Komandā `swap-back` norādi pašlaik iesniegtā aizvietotāja identifikatoru. Komanda bez `--image` parāda saglabātos foto atgriešanas piedāvājumus.
+1. Atslēgas izmantošanai nospied **Atbloķēt**. Uzpildei nospied **Uzpildīt redzamību**.
+2. Izlasi apstiprinājumu, pārbaudot tērējamo resursu un pieejamo atlikumu.
+3. Apstiprini tikai tad, ja vēlies šo tēriņu tagad.
+4. Pirms neskaidras darbības atkārtošanas pārbaudi atjaunoto izaicinājumu.
 
-Bez `--to` apmaiņa var automātiski izvēlēties aizvietotāju. `--image` norāda izņemamo iesniegumu. Pirms `--yes` izmantošanas izlasi parasto komandas atbildi.
+Atbloķēšana tērē atslēgu, bet neizmanto Boost. Redzamības uzpilde tērē uzpildi un paceļ redzamību līdz 100 %; foto tā neiesniedz.
 
-Izaicinājuma iespējas izmanto šādi:
+### Izvēlies aizvietotāju
 
-```text
-gurucli boost --challenge=<id> --image=<photo-id>
-gurucli turbo --challenge=<id> --image=<photo-id>
-```
+1. Pie izņemamā foto nospied **Apmainīt**.
+2. Apskati piedāvāto aizvietotāju. Citai izvēlei nospied **Izvēlēties citu foto…**.
+3. Izvēles logā ielādē vai meklē foto, izvēlies vienu un nospied **Izmantot šo foto**.
+4. Pārbaudi pašreizējo un jauno foto un resursa brīdinājumu, tad apstiprini apmaiņu.
 
-Šīs komandas izmanto pieejamo Boost vai iegūto Turbo. Tās neatļauj atslēgas tēriņu vai maksas pievienošanos. Monētu tēriņi un maksājumu atkopšana aprakstīti pievienošanās ceļvedī.
+Piemēram, trešā iesnieguma aizstāšanai atver Apmainīt pie trešā foto. Automātiskās vietas uzstādījums šim nolūkam nav jāmaina. Aizvietotāja izvēle vēl nav tēriņš; to atļauj apstiprinājums.
+
+### Atgriez saglabāto sākotnējo foto
+
+Ja pie pašreizējā aizvietotāja piedāvāta **Apmainīt atpakaļ**, nospied to un pārskati sākotnējo foto un izmaksas. Apstiprini tikai pēc abu foto pārbaudes. Tas izmanto vēl vienu apmaiņu. Piedāvājums negarantē, ka sākotnējais foto joprojām drīkst piedalīties.
+
+Pieejamam Boost vai iegūtam Turbo izmanto **🚀 Boost** vai **⚡ Turbo** pie vajadzīgā foto. Šīs darbības izmanto izaicinājuma iespēju, nevis atbloķē to ar atslēgu vai samaksā par pievienošanos. Monētu maksājumi un to atkopšana aprakstīti lapā [Pievienošanās izaicinājumiem](LV-Joining-Challenges).
 
 ## Saistītās lapas
 

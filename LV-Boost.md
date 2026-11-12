@@ -8,6 +8,8 @@ Boost izmanto pieejamo izaicinājuma Boost vienam foto. Boost atbloķēšana, fo
 
 ## Divi dažādi Boost termiņi
 
+Nospiediet augšējās joslas zobratu un atveriet **Uzstādījumi → Pamata → Boost**, lai mainītu kopējos noklusējumus. Vienam izaicinājumam atveriet tā kartītes zobratu un atrodiet Boost. Pēc izmaiņām nospiediet **Saglabāt**. Vispirms pārbaudiet abus laika laukus: tie skaita laiku no dažādiem notikumiem.
+
 **Boost ar savu termiņu** var izmantot līdz tā derīguma beigām. **Boost laiks** tiek skaitīts atpakaļ no šī brīža, nevis no izaicinājuma beigām. Noklusējums ir 1 stunda.
 
 Ja Boost derīgums beidzas 16:00 un Boost laiks ir 1 stunda, parastā automātiskā izmantošana pienāk 15:00. Pats izaicinājums var beigties daudz vēlāk.
@@ -22,7 +24,7 @@ Vērtība nulle izslēdz attiecīgo parastās izmantošanas laika nosacījumu. A
 
 **Automātiski izmantot Boost** pēc noklusējuma ir ieslēgts. Tas izmanto jau pieejamu Boost un pats par sevi neatļauj tērēt atslēgu.
 
-Automātiska atslēgas izmantošana ir atsevišķa iespēja, kas jāieslēdz. Manuālā darbība **Atbloķēt Boost** iztērē atslēgu un atbloķē Boost, bet to vēl neizmanto. Automātiskās valūtas rezerves ierobežo automātisko tērēšanu, nevis tiešu manuālu pieprasījumu.
+Automātiska atslēgas izmantošana ir atsevišķa iespēja, kas jāieslēdz. Kartītes darbība **Atbloķēt** iztērē atslēgu un atbloķē Boost, bet to vēl neizmanto. Automātiskās valūtas rezerves ierobežo automātisko tērēšanu, nevis tiešu manuālu pieprasījumu.
 
 Ja nevēlaties automātiski tērēt atslēgas, atstājiet automātisko atslēgas izmantošanu izslēgtu. Pārskatiet arī scenārijus: scenārijā var būt sava atbloķēšanas darbība.
 
@@ -34,16 +36,18 @@ Bez piespraudes **Boost foto** sāk ar izvēlēto vietu. Vērtības 1–4 norād
 
 Boost un Turbo nevar izmantot vienam foto. Ja izvēlētais foto konfliktē, lietotne meklē atpakaļ pa foto sarakstu un vajadzības gadījumā turpina no tā beigām. Arī aktīva Turbo piespraude var rezervēt foto, neļaujot tam izmantot Boost.
 
-Piemēram, ja ir trīs foto, Boost foto ir 2 un otrajam foto jau ir Turbo, nākamais kandidāts ir pirmais foto. Tāpēc vietas izvēle nav tik precīza kā konkrēta foto piespraušana.
+Piemēram, ja ir trīs foto, Boost foto ir 2 un otrajam foto jau ir Turbo, lietotne nākamo apsver pirmo foto. Tāpēc vietas izvēle nav tik precīza kā konkrēta foto piespraušana.
 
 ### Konkrēta foto piespraušana
 
 Boost piespraude norāda foto, nevis tā pašreizējo vietu. Tā maina mērķi, nevis izmantošanas laiku.
 
-1. Atveriet izaicinājuma foto darbības.
-2. Piespraudiet paredzēto foto Boost.
-3. Pārbaudiet, vai Turbo paredzēts citam foto.
+1. Atveriet izaicinājuma kartīti, lai redzētu iesniegtos foto un to darbības.
+2. Pie vajadzīgā foto nospiediet **Piespraust Boost**.
+3. Pārbaudiet atzīmi **Piesprausts Boost** un pārliecinieties, ka Turbo paredzēts citam foto.
 4. Pirms automatizācijas sākšanas pārskatiet gaidāmās darbības.
+
+Lai noņemtu piespraudi, nospiediet **Piesprausts Boost** vēlreiz. Izvēlētu foto varat piespraust arī logā **Izvēlēties foto** un saglabāt ar **Izmantot šos foto**. Piespraude izvēlas nākotnes mērķi, nevis uzreiz izmanto Boost.
 
 Derīgai Boost piespraudei ir priekšroka pār vietas izvēli un jauna foto iespējām. Ja piespraustā foto nav izaicinājumā, Boost gaida. Ja šim foto jau ir Turbo, Boost nepāriet uz citu foto arī ārkārtas iesniegšanas laikā.
 
@@ -83,7 +87,7 @@ Ja derīgums beidzas 15:03:30, gaidīšana līdz 15:03 atstātu tikai 30 sekunde
 
 ## Redzamības palielināšana pirms Boost
 
-Saskarnē šo iespēju sauc **Uzpildīt redzamību pirms Boost**. Tā palielina redzamību ar balsošanu un netērē fill valūtu.
+Saskarnē šo iespēju sauc **Uzpildīt redzamību pirms Boost**. Tā palielina redzamību ar balsošanu un netērē uzpildes.
 
 Pēc noklusējuma iespēja ir izslēgta. Ja to ieslēdz, **Cik laicīgi pirms Boost** nosaka balsošanas logu pirms parastā izmantošanas laika. Noklusējums ir 15 minūtes. Jābūt ieslēgtai automātiskai Boost izmantošanai, Boost jābūt pieejamam un attiecīgajai laika vērtībai jābūt lielākai par nulli.
 
@@ -99,15 +103,17 @@ Pilna prioritāšu secība ar piemēriem ir lapā [Balsošana un tās laiki](LV-
 
 **Saudzēt automātiski iesniegtos foto bez skaidras atbilstības** pēc noklusējuma ir ieslēgts. Tas attiecas uz automātiski izvēlēta foto atbilstību izaicinājuma tēmai, nevis neskaidru iesniegšanas rezultātu tīklā.
 
-Iesniegtam foto var saglabāt neskaidras atbilstības atzīmi, ja vizuālā pārbaude neapstiprina tēmu. Ja vizuālu pierādījumu nav, lietotne pārbauda arī semantisko un tēmas tagu atbilstību. Tāpēc modeļa pierādījumu trūkums negarantē, ka neskaidrības atzīmes nebūs.
+Lietotne var uzskatīt automātiski iesniegtu foto par iespējami neatbilstošu tēmai, ja attēla pārbaude tēmu neapstiprina. Ja šī pārbaude nesniedz atbildi, lietotne salīdzina arī foto aprakstošo vārdu nozīmi un tēmas tagus ar izaicinājuma tēmu. Tāpēc lietotne var uzskatīt foto par iespējami neatbilstošu arī tad, ja attēla pārbaude nav pieejama.
 
 Manuāli iesniegtie un lietotāja izvēlētie foto ir izņēmumi.
 
 Boost gadījumā šī aizsardzība var izlaist nepiespraustu ar atslēgu atbloķētā Boost mērķi ārpus ārkārtas loga. Šī pārbaude mērķi neizlaiž, ja tas ir piesprausts, izvēlēts rezervācijas atbrīvošanas brīdī, saņem Boost ar savu aktīvu termiņu vai atrodas izaicinājuma ārkārtas logā.
 
-Tas nav vispārējs aizliegums izmantot Boost apšaubāmam foto. Piespraude ir tieša mērķa izvēle, un termiņu izņēmumi joprojām var izmantot resursu. Gan pilnajā, gan lite būvē pieejamie pierādījumi var radīt neskaidras atbilstības atzīmi.
+Šī aizsardzība neaptur katru Boost izmantošanu foto, kura atbilstība tēmai ir apšaubāma. Piespraude ir tieša foto izvēle, un termiņu izņēmumi joprojām var izmantot Boost. Gan pilnajā, gan lite būvē lietotne var uzskatīt foto par iespējami neatbilstošu tēmai, izmantojot pieejamās pārbaudes.
 
 ## Misijas un ārkārtas darbības
+
+Iespēja **Izmantot Boost misijām** ir sadaļā **Uzstādījumi → Lietotnes uzstādījumi → Misijas**. **Ārkārtas iesniegšana** ir sadaļā **Foto → Automātiskā iesniegšana**. Pēc izmaiņām nospiediet **Saglabāt**. Konkrēta izaicinājuma ārkārtas ilgumu mainiet tā kartītes zobrata uzstādījumos.
 
 Boost izmantošana misijām pēc noklusējuma ir izslēgta. Tā var agrāk izmantot jau pieejamu Boost aktīvai misijai. Tā netērē jaunu atslēgu. Automātiskai Boost izmantošanai jābūt ieslēgtai, un attiecīgā Boost veida laika vērtībai jābūt pozitīvai.
 
@@ -127,22 +133,19 @@ Izslēdzot Boost pirms miega, izaicinājuma Boost saglabā parasto laiku. Tas ne
 
 Šīs iespējas nenodrošina balsošanu datora miega laikā.
 
-## Manuālās darbības un CLI
+## Izmantojiet Boost pats
 
-Manuāls pieprasījums izmanto Boost tagad, negaidot automātisko laiku. Pārbaudiet, vai paredzētais foto ir izaicinājumā un tam nav Turbo.
+Atveriet izaicinājuma kartīti un atrodiet vajadzīgo iesniegto foto. Ja Boost ir pieejams, poga **🚀 Boost** pie šī foto to izmanto tagad, negaidot automātisko laiku. Foto, kuram jau ir Boost vai Turbo, šī poga netiek piedāvāta.
 
-CLI komandu pieraksts:
+1. Pārbaudiet foto un izaicinājumā pieejamo Boost.
+2. Pie šī foto nospiediet **🚀 Boost**.
+3. Pirms atkārtota mēģinājuma izlasiet rezultātu kartītē.
 
-```text
-gurucli deadlines --challenge=<challenge-id>
-gurucli pin --challenge=<challenge-id>
-gurucli pin --challenge=<challenge-id> --boost=<photo-id>
-gurucli pin --challenge=<challenge-id> --boost=none
-gurucli boost --challenge=<challenge-id> --image=<photo-id>
-gurucli unlock-boost --challenge=<challenge-id>
-```
+Ja vispirms vajag atslēgu, kartītē izmantojiet **Atbloķēt** un pārbaudiet tēriņa apstiprinājumu. Tas iztērē atslēgu, bet vēl neizmanto Boost. Pēc veiksmīgas atbloķēšanas nospiediet Boost pie vajadzīgā foto.
 
-Pirms izmantošanas aizstājiet vietturus. `deadlines` rāda paredzamās darbības, bet `pin` bez mērķa parametriem rāda piespraudes; neviena no šīm apskates darbībām neizmanto Boost. Piespraudes saglabāšana maina turpmāko mērķi. `boost` izmanto pieejamo Boost. `unlock-boost` pēc apstiprināšanas iztērē atslēgu, bet vēl neizmanto Boost. Ja `boost` komandai nenorāda `--image`, tā izmanto uzstādīto foto izvēli.
+Piemēram, otrā foto tūlītējai pastiprināšanai izmantojiet pogu pie otrā foto. Lai to rezervētu vēlākai automātiskai darbībai, izmantojiet **Piespraust Boost**. Gaidāmo darbību apskate un piespraudes saglabāšana Boost neizmanto.
+
+Ja darbības rezultāts nav apstiprināts, pirms atkārtotas nospiešanas pārbaudiet izaicinājumu.
 
 ## Saistītās lapas
 

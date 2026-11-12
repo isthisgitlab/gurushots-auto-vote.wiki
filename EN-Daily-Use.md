@@ -6,14 +6,14 @@ Use the challenge cards to review what is happening now. Use Upcoming actions an
 
 ## Start, stop and resume
 
-1. Check that no other device or CLI session is voting for the account.
-2. Review challenge settings and resource balances.
-3. Press Start Auto Vote.
-4. Check the status badge, last-run time and cycle count.
+1. On the main screen, check that no other device is voting independently for the account.
+2. Review the challenge cards and currency balances.
+3. Click Start Auto Vote.
+4. Check the status badge, last-run time and cycle count. To stop, click Stop Auto Vote.
 
 Stop auto-vote before changing devices or removing data. Allow an in-progress operation to finish before assuming all work has stopped.
 
-If the app resumes a previously running session, it normally waits `autovoteStartupDelay`, which defaults to 60 seconds. Start now bypasses the wait. Don't resume leaves automatic voting stopped. An already-running Android background service does not use this startup wait.
+If the app resumes a previously running session, it normally waits 60 seconds. Click Start now to bypass the wait, or Don't resume to leave voting stopped. To change the wait, open Settings → Core → General and edit Wait after launch before resuming auto-vote, then click Save. An already-running Android background service does not use this startup wait.
 
 Normal checks use the configured frequency range. Checks become more frequent around relevant boundaries. This does not make an offline, sleeping or suspended device able to act.
 
@@ -33,7 +33,7 @@ Detailed cards can show:
 
 Unavailable data can reduce what a card shows. Refresh before treating a missing value as a real zero.
 
-Compact and Details change presentation. `compactCards` controls compact cards; `compactCardActions` keeps action buttons visible on compact cards. An individual card can also have its own view choice.
+Above the challenge list, click Compact or Details to change the view. An individual card can also have its own view choice. To keep action buttons visible in compact cards, open Settings → Application Settings → Display, enable Actions on Compact Cards and click Save.
 
 ## Vote, Run and explicit actions
 
@@ -65,22 +65,22 @@ Swap with replaces a photo you name. Recorded swap-back offers can restore a pre
 
 ## Edit settings and preserve changes
 
-1. Open Settings for global choices, or a card's settings for that challenge.
-2. Use Filter settings to find the relevant control.
-3. Review inherited values before adding an override.
-4. Save your changes.
+1. Click the top-bar cog, Settings, for global choices. Use a challenge card's cog to change only that challenge.
+2. In global Settings, use Filter settings… to find a control. Clear the filter if a tab seems to be missing.
+3. Review the value's source before changing it. Core contains General, Boost, Turbo and currency actions; Entries contains submission and joining; Timing Overrides contains final-window, last-minute, scheduled-voting and pause controls.
+4. Click Save. For example, a challenge-specific Exposure change affects that challenge rather than every card.
 
 Closing a form with unsaved edits offers Discard changes or Keep editing. Clearing a challenge override restores inheritance; it does not necessarily restore the shipped default.
 
-The active scenario phase has highest priority. Below it, challenge overrides, matching rules and profiles, global defaults and schema defaults determine the value. Different settings can come from different rules.
+The active scenario phase has highest priority. Below it, the challenge's own values, matching rules and profiles, your global defaults and the app's original defaults determine the value. Different settings can come from different rules.
 
 Settings can be changed while auto-vote runs. Saving them does not stop the loop.
 
 ## Logs, notices and the end of a session
 
-Logs opens a live view in the interface language. Stored logs remain in English. Use the context and category to find a challenge's skip reason.
+On desktop, choose Help → Logs from the application menu to open the Logs window. On Android or a paired phone, use the document-shaped Logs button in the top bar to open the in-app viewer. The live view uses the interface language; stored logs remain in English. Use the context and category to find a challenge's skip reason.
 
-Deadline notices must be enabled for the relevant action. `notifyLeadTime` defaults to five minutes, but a long check interval can make a notice later. Notifications do not perform the action themselves.
+To choose deadline notices, open Settings → Application Settings → Notifications. Enable the action types you want, set Warn this far ahead and click Save. The default lead is five minutes, but a long check interval can make a notice later. A notice before Turbo concerns applying an already-won Turbo, not starting its game. Notifications do not perform the action themselves.
 
 Before leaving the computer, inspect upcoming Boosts and deadlines. Sleep Boost is a best-effort early action, not continued voting during sleep. Stop the session if you no longer want automatic work. Logout removes the current saved authentication token; it does not delete all local data.
 

@@ -14,11 +14,11 @@ Do not post the link in an issue, message, screenshot or shared note. Avoid putt
 
 ## Pair a phone
 
-1. On the computer, open Settings → Application Settings → Remote access.
+1. On the computer, click the Settings cog → Application Settings → Remote access.
 2. Enable Allow control from your phone.
-3. Press Show to reveal the QR code, or Copy link.
+3. Click Show to reveal the QR code, or Copy link.
 4. Open the link on your phone.
-5. Wait for Connected before sending an action.
+5. Wait for Connected before sending an action. The desktop's connection count increases when pairing succeeds.
 
 You can add the connected page to the phone's Home Screen. This saves access to the pairing link. The desktop shows how many phones are connected. Up to three phones can connect at once.
 
@@ -28,7 +28,7 @@ A paired phone does not need a second GuruShots login. Account login and logout 
 
 The phone can inspect challenges and balances, change allowed settings and request supported challenge actions. Automatic voting still runs on the computer.
 
-Theme, language, `compactCards` and `compactCardActions` are phone-local view preferences. Changing them on the remote page does not change the computer's view.
+Theme, language, Compact Cards and Actions on Compact Cards are phone-local view preferences. Change them in the phone page's Settings. They affect that phone's view, not the computer's view.
 
 Some operations remain on the computer, including:
 
@@ -57,13 +57,13 @@ Do not reset payment claims or scenario progress merely to clear an unknown-resu
 
 If the link may have leaked, press Reset pairing on the computer. This creates a new key, disconnects all phones and invalidates the old link. Pair each trusted phone again.
 
-The desktop stores pairing state in `remote-access.json` in its app-data folder. Deleting all local data removes it.
+The computer keeps its pairing key with the app's local data. Delete all local data removes that key as well as your other app data. Use Reset pairing when you only need to revoke the old link; it does not require deleting your settings.
 
 Copies can remain on the phone in bookmarks, Home Screen icons, browser history, synced history, the clipboard and QR-scanner history. The active tab also uses session storage. Closing the tab removes that session copy, but not the other copies. Remove saved links and clear the relevant history separately.
 
 ## Android remote mode
 
-Control my computer is available from the Android login screen and Settings. It accepts the computer's pairing link and stops the phone's own voting before entering remote mode.
+On Android, open Control my computer from the login screen or Settings. Paste the computer's whole pairing link into Pairing link and click Connect. The phone stops its own voting before entering remote mode.
 
 Disconnect leaves remote mode and removes its saved Android pairing key. The phone's own auto-vote remains off until you start it again. Check which device is responsible before starting another voter.
 
@@ -80,6 +80,6 @@ Disconnect leaves remote mode and removes its saved Android pairing key. The pho
 | macOS connection remains pending | Allow Local Network access in system Privacy & Security settings |
 | Connected via relays | The connection works through public relays and may be slower |
 
-The current development transport uses public Nostr relays and STUN. Relays can see connection information, encrypted traffic, timing and approximate message sizes. They can record encrypted messages. Someone who later obtains the pairing key may be able to decrypt captured messages. The paired computer also sees the phone's IP address. Encryption does not remove these privacy limits.
+The connection can use public relay services to find the computer and carry encrypted messages when a direct connection is unavailable. Those services can see connection information, traffic timing and approximate message sizes, and can record encrypted messages. Someone who later obtains the pairing key may be able to decrypt captured messages. The paired computer also sees the phone's IP address. Encryption does not remove these privacy limits.
 
 Related: [Desktop, Android and web](EN-Desktop-Android-and-Web) · [Daily use](EN-Daily-Use) · [Troubleshooting and data](EN-Troubleshooting-and-Data)

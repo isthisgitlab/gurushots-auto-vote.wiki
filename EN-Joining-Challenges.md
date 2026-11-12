@@ -8,7 +8,7 @@ This page covers **1.15.8-beta.0**. Stable **1.15.7** can differ. This independe
 
 ## Join through Discover
 
-1. Open **Discover** below the challenge list.
+1. Open **Discover Challenges** below the challenge list.
 2. Inspect the challenge’s type, tags, closing time and price.
 3. Use **Choose photos** if you want to prepare the first photo.
 4. Press **Join**.
@@ -22,7 +22,7 @@ A **Recommended by GuruShots** mark indicates that GuruShots supplied suggested 
 
 ## Prepare an upcoming challenge
 
-Discover includes challenges starting within **Upcoming Challenges**, normally 24 hours. Set it to 0 to show open challenges only, or increase it up to 168 hours.
+Open **Settings → Core → General** and find **Show upcoming challenges starting within**. Its default is 24 hours. Set it to 0 to show only open challenges, or increase it up to 168 hours, then click **Save**. Return to Discover Challenges to prepare photos for a listed upcoming challenge.
 
 You can choose photos for an upcoming challenge. Join remains unavailable until the challenge opens. Automatic joining also waits for the open list.
 
@@ -36,11 +36,13 @@ A chosen list in Discover belongs to that challenge. Without a list of its own, 
 
 Start narrowly:
 
-1. Choose the challenge types or create a specific challenge rule.
-2. Set the desired join timing.
-3. Leave both coin limits at 0 for free challenges only.
-4. Review the photo settings and enable Auto-Join.
-5. Start auto-vote and inspect the join results.
+1. Open the cog **Settings → Entries → Auto Join**.
+2. Enter the challenge filters and desired join timing. Leave **Max Coins Per Challenge** and **Coin Budget Per Cycle** at 0 for free challenges only.
+3. Review photo choices under **Entries → Auto-Submit**.
+4. Enable **Auto-Join Challenges** and click **Save**.
+5. On the main screen, click **Start Auto Vote** and inspect the results.
+
+For one recurring title, use **Settings → Challenge Rules** to assign its joining choices instead of enabling every challenge. Before joining, the app uses matching rules and profiles, then global defaults, for these controls. Separately saved settings for that challenge do not replace those joining controls. Its Discover photo choices and Manual Only choice still apply.
 
 An **auto-join on** badge indicates that joining is armed while auto-vote runs. A rule can arm it even when the global switch is off.
 
@@ -48,7 +50,7 @@ On Android, automatic joining runs in the background service while auto-vote is 
 
 ## Decide which challenges qualify
 
-The type and challenge-tag lists normally narrow the candidates:
+The type and challenge-tag lists normally limit which challenges the app considers joining:
 
 - **Only These Types** includes specified types. Empty means all.
 - **Never Join These Types** excludes specified types.
@@ -108,19 +110,18 @@ If payment state cannot be read, fresh spending is refused. Restore readable sta
 
 Manual Only prevents automatic submission even for a paid join awaiting its photo. You can choose a photo and use the manual Join or retry control yourself.
 
-## CLI actions
+## Retry a paid join from Discover
 
-Replace the placeholders with IDs from your own listing. Do not type the angle brackets.
+Open **Discover Challenges** and find the affected challenge.
 
-```text
-gurucli discover
-gurucli list-photos --challenge=<id> --suggest
-gurucli join <id>
-gurucli join <id> --yes --max-coins=20
-gurucli forget-payment <id>
-```
+1. Check GuruShots and your balance before changing payment memory.
+2. Use **Choose photos** to review the photo, then save with **Use these photos**.
+3. Use **Retry submit** when it is offered. With the payment record retained, this retries photo submission without paying again.
+4. Use **I wasn't charged** only when you established that no coins were taken. Read its warning before confirming that the payment should be forgotten.
 
-`discover` and `list-photos` read information. `join` can submit a photo and spend coins. `--yes --max-coins=20` authorizes a paid join only within that ceiling. `forget-payment` removes payment memory and requires the checks described above.
+For example, if the unlock succeeded but the photo did not enter, keep the payment record and retry submission. Do not forget the payment merely to clear an error: that can allow another charge.
+
+For a fresh paid join, the Join confirmation shows the price you are authorizing. If the live price rises beyond that confirmed price, the app refuses the spend. Review the new situation rather than repeatedly confirming.
 
 ## Related pages
 

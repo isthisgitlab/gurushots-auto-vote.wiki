@@ -1,8 +1,8 @@
 [Home](Home) · [English](Home#english) · [Latviski](Home#latviski)
 
-Use the beginner guides for your first session. Use the reference pages to check a specific setting. Read [version coverage](Home#version-coverage) before comparing releases.
+These guides explain the app's screens and controls. Start with Getting started, then use the reference pages for individual settings. Each topic has a link to the same page in the other language. Read [version coverage](Home#version-coverage) before comparing releases.
 
-Pirmajai sesijai izmantojiet darba sākšanas pamācības. Konkrētu vērtību meklējiet uzziņu lapās. Salīdzinot laidienus, ņemiet vērā [versiju tvērumu](Home#versiju-tvērums).
+Pamācības izskaidro lietotnes logus un vadīklas. Sāciet ar Darba sākšanu, pēc tam meklējiet konkrētus uzstādījumus uzziņu lapās. Katrā tēmas lapā ir saite uz to pašu tēmu otrā valodā. Salīdzinot laidienus, ņemiet vērā [versiju tvērumu](Home#versiju-tvērums).
 
 ## English
 
@@ -19,7 +19,6 @@ Pirmajai sesijai izmantojiet darba sākšanas pamācības. Konkrētu vērtību m
 - [Scenarios](EN-Scenarios)
 - [Remote access](EN-Remote-Access)
 - [Desktop, Android and web](EN-Desktop-Android-and-Web)
-- [CLI](EN-CLI)
 - [Examples](EN-Examples)
 - [Troubleshooting and data](EN-Troubleshooting-and-Data)
 - [Application settings](EN-Settings-Application)
@@ -43,7 +42,6 @@ Pirmajai sesijai izmantojiet darba sākšanas pamācības. Konkrētu vērtību m
 - [Scenāriji](LV-Scenarios)
 - [Attālā piekļuve](LV-Remote-Access)
 - [Dators, Android un tīmeklis](LV-Desktop-Android-and-Web)
-- [Komandrinda](LV-CLI)
 - [Piemēri](LV-Examples)
 - [Problēmas un dati](LV-Troubleshooting-and-Data)
 - [Lietotnes uzstādījumi](LV-Settings-Application)

@@ -8,6 +8,8 @@ This guide follows the current development version. See [version coverage](Home#
 
 ## Earn now, apply later
 
+Open the top-bar cog **Settings → Core → Turbo**. Review **Auto-Earn Turbo**, **Auto-Apply Turbo** and **Turbo Apply Time**, then click **Save**. For a different choice in one challenge, use that card’s cog. The example below shows why earning and applying have separate controls.
+
 **Auto-Earn Turbo** defaults to on. When the recognized game is available, the app can play it without waiting for the application time. It can also resume a game already in progress or start one after its opening countdown expires.
 
 **Auto-Apply Turbo** defaults to off. Turning on earning does not turn on ordinary automatic application.
@@ -30,9 +32,11 @@ This fallback setting is global. It does not turn on automatic application, and 
 
 Automatic processing normally plays at most one Snap game that has begun answering per pass. Other Snap games wait for later passes. Some unavailable or failed games can also be deferred or left alone rather than retried immediately.
 
-The Android headless background service does not play Snap because its cycle is too short. Snap can run from the open Android app, desktop or CLI when the necessary support is available. Enabling model-free Snap does not remove that background-service restriction.
+Android’s background service does not play Snap because its cycle is too short. Use the open Android app or the desktop app when the necessary support is available. Enabling model-free Snap does not make the background service play it.
 
 ## Save an earning opportunity for a mission
+
+Open **Settings → Application Settings → Missions**, enable **Save Turbos for Missions**, and click **Save**. Check **Core → Turbo → Auto-Earn Turbo** too: saving an opportunity does not enable earning by itself.
 
 **Save Turbos for Missions**, default off, delays starting an earnable game so it can contribute to a later Win Turbo mission. It requires Auto-Earn Turbo.
 
@@ -54,10 +58,12 @@ For example, with two entries and Boost on entry 1, Turbo Entry 1 can resolve to
 
 Pin a photo for Turbo when its identity matters more than its position.
 
-1. Open the challenge's photo controls.
-2. Pin the intended photo for Turbo.
-3. Use a different photo for Boost.
+1. Open the challenge card so its submitted photos are visible.
+2. Click **Pin for Turbo** beside the intended photo.
+3. Check the **Pinned for Turbo** label and use a different photo for Boost.
 4. Check the upcoming-action display for conflicts.
+
+Click **Pinned for Turbo** again to clear it. Pinning reserves the future target without applying the won Turbo.
 
 The pin changes the target, not the time. A usable pin takes precedence over both fresh-photo modes.
 
@@ -81,7 +87,7 @@ Unlike Boost, Turbo has no fresh-entry age wait setting.
 
 **Protect uncertain auto-submitted photos** defaults to on. It concerns weak evidence that an automatically submitted photo matches the challenge subject.
 
-The evidence can come from the image model or, when visual evidence is absent, semantic and subject-tag checks. A lite build is therefore not automatically exempt from uncertainty records. Manually submitted photos and user-chosen photos are exempt.
+The app checks whether the photo appears to show the challenge subject. When the image check provides no answer, it also compares the meaning of the words describing the photo and its subject tags with the challenge theme. A lite build can therefore still treat an automatically submitted photo as possibly off-topic. Manually submitted photos and user-chosen photos are exempt.
 
 For Turbo, an uncertain automatic target is skipped while protection is on, unless it is pinned or the challenge is inside Emergency Submit's window.
 
@@ -99,26 +105,20 @@ Set Emergency Submit to zero to remove this emergency override. Use Manual Only 
 
 A voting pause affects voting, not Turbo earning or application. Only Boost Mode also does not serve as a general Turbo-off switch. Review Turbo's own switches and any assigned scenario.
 
-## Manual and CLI actions
+## Earn and apply Turbo yourself
 
-The play action earns Turbo; applying a won Turbo uses it on the selected photo. They are different requests.
+Open the challenge card. **Earn Turbo** plays or resumes an offered game. It is different from using a Turbo you already won. The earning button appears only when that action is available.
 
-CLI syntax:
+1. To earn Turbo, click **Earn Turbo** and wait for the result.
+2. Once the challenge holds a won Turbo, find the submitted photo that should receive it.
+3. Click **⚡ Turbo** beside that photo.
+4. Check the updated card before repeating an uncertain action.
 
-```text
-gurucli challenges --challenge=<challenge-id>
-gurucli turbo --challenge=<challenge-id>
-gurucli turbo --challenge=<challenge-id> --image=<photo-id>
-gurucli pin --challenge=<challenge-id> --turbo=<photo-id>
-gurucli pin --challenge=<challenge-id> --turbo=none
-gurucli deadlines --challenge=<challenge-id>
-```
+Manual application does not wait for Turbo Apply Time. A photo already carrying Boost or Turbo does not offer this application button.
 
-Replace placeholders before use. The challenge detail view lists photo IDs.
+For example, earn Turbo earlier in the day, then use the second photo’s Turbo button when you choose. If you want later automatic application instead, click **Pin for Turbo** on that photo and review the automatic application settings.
 
-Without `--image`, `turbo` plays or resumes the game. It does not replay an already won Turbo; use `--image` to apply that won Turbo. Manual application does not wait for the automatic application window.
-
-`pin` changes the future target. `--turbo=none` clears it. `deadlines` only previews the current plan and does not spend anything.
+The upcoming-action display is a preview. It does not play a game or apply Turbo merely because you inspect it.
 
 ## Related pages
 

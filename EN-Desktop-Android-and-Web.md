@@ -9,9 +9,8 @@ Choose the platform that can remain available when your actions are due. Shared 
 | Platform | What must remain running | Important limits |
 | --- | --- | --- |
 | Desktop | App window, awake computer and network | Sleep or closing the window interrupts voting; desktop hosts remote access |
-| CLI | The `start` process, awake machine and network | No Windows download; one-shot commands exit |
 | Android | Started foreground voting service and network | Battery policies, exact-alarm access and vendor restrictions affect background work |
-| Web from source | Local server and browser tab | Closing the tab stops its voting; no desktop pairing host or update installation |
+| Browser voting interface | Browser tab and the service providing the page | Closing the voting tab stops its voting; it does not host desktop pairing or install updates |
 | Paired phone | Desktop host | Controls the host; does not independently run its voting loop |
 
 Availability, timing and successful network actions are not guaranteed on any platform.
@@ -20,7 +19,7 @@ Availability, timing and successful network actions are not guaranteed on any pl
 
 The desktop app needs its window open. Do not rely on a minimized or hidden process after closing the window.
 
-`boostOnSleep` is enabled by default. When the computer begins sleeping, it can try a Boost due within the next 30 minutes. It uses the shared Boost rules. The quit warning draws attention to the same imminent Boost selection.
+Open Settings → Core → Boost to find Boost Before Sleep. It is enabled by default; click Save after changing it. When the computer begins sleeping, the app can try a Boost due within the next 30 minutes, following the normal Boost rules. The quit warning draws attention to the same imminent Boosts.
 
 These are best-effort measures. The network can disappear before the action is confirmed. They do not keep voting alive during sleep and do not cover every later deadline. Keep the computer awake when continued operation matters.
 
@@ -39,19 +38,17 @@ After changing permissions:
 
 If cycles stop, inspect the vendor's battery manager as well as Android's standard battery setting.
 
-The Android headless background service skips Snap Turbo games. Do not assume that full-model support in the foreground makes every Turbo game available in the background.
+Snap Turbo games are skipped during Android background voting. Having the full image model available while the app is open does not make every Turbo game available in the background.
 
 Control my computer switches Android to remote control and stops its own voter. Disconnect does not restart the local voter.
 
 ## Full and lite builds
 
-Full builds include the local image model and runtime. Lite builds leave them out. Without the model, photo selection keeps working through the other ranking evidence, but the visual check is unavailable.
+Full downloads include the on-device image checker. Lite downloads leave it out. The app can still select photos using tags and other ranking information, but it cannot visually check them.
 
-`snapYesWithoutModel` is off by default. Enabling it lets supported no-model Snap play answer Yes and give scored videos the highest rating. It does not add image understanding and does not guarantee a win.
+Open Settings → Core → Turbo to find Play Snap without the vision model. It is off by default. If you enable it and click Save, supported Snap games without the model answer Yes to photo questions and give scored videos the highest rating. This does not add image understanding or guarantee a win.
 
-The full CLI extracts its bundled model runtime into the app-data folder when needed. Allow space beyond the executable's download size. If extraction fails, inspect free space and permissions.
-
-A model can abstain. Subject uncertainty can still be recorded from semantic and subject-tag evidence when no visual evidence is available.
+The model can be unable to judge a photo. Even without a visual result, the app can still flag weak subject evidence from the photo's tags and text matching. Lite does not mean that every automatically selected photo will be treated as a confirmed subject match.
 
 ## Updates
 
@@ -61,34 +58,14 @@ Desktop update dialogs can offer Skip, Remind later, Download and Restart. A bet
 
 Android offers APK updates and checks the downloaded file against the published digest. If verification or installation cannot complete, use the release page offered by the app. The Android installation step still requires system approval. Lite installations use lite update assets.
 
-The web interface opens release information rather than installing an update. CLI `check-updates` reports newer releases; it does not replace the executable.
+The browser interface opens release information rather than installing an update. On the computer, use the update dialog's Download Update and Restart Now controls when offered. Save your work and review the restart before proceeding.
 
-## Optional: web from a source checkout
+## Using a browser
 
-This is an advanced option for someone who already has the source checkout, nvm and the repository's pinned pnpm version. It is not required for ordinary desktop use.
+For phone control, start with Settings → Application Settings → Remote access on the computer and follow [Remote access](EN-Remote-Access). Keep its pairing link private. Closing the phone's control page does not stop the computer's voter.
 
-From the checkout directory, install dependencies:
+A browser voting interface is different from a paired control page. If you already use that interface, keep its voting tab open and its supporting service running. There is no button in the desktop app that installs or starts a separate browser voting service. Use the desktop or Android app if you do not already have access to one.
 
-```sh
-source ~/.nvm/nvm.sh && nvm use && pnpm install
-```
+Do not start independent voting in both places. Treat any private browser access link as a credential. If the screen says Mock mode, it is showing simulated activity, not proof of actions on your GuruShots account.
 
-Start the web interface:
-
-```sh
-source ~/.nvm/nvm.sh && nvm use && pnpm web
-```
-
-To select another port:
-
-```sh
-source ~/.nvm/nvm.sh && nvm use && pnpm web --port=5000
-```
-
-Port `0` requests any free port. Use the URL printed by the server. It contains a per-run access token; do not share it or remove its fragment.
-
-Keep both the server and browser tab running. The web interface shares the development checkout's settings and login with source-run desktop and CLI sessions. Stop one voter before starting another. Development data uses a separate `gurushots-auto-vote-dev` folder.
-
-Source builds can default to mock mode. Mock mode simulates the API and is not proof of actions on your real account. Check the displayed mode before starting.
-
-Related: [Getting started](EN-Getting-Started) · [Remote access](EN-Remote-Access) · [CLI](EN-CLI) · [Troubleshooting and data](EN-Troubleshooting-and-Data)
+Related: [Getting started](EN-Getting-Started) · [Remote access](EN-Remote-Access) · [Troubleshooting and data](EN-Troubleshooting-and-Data)

@@ -12,24 +12,24 @@ GuruShots Auto Voter ir neatkarīgs, neoficiāls projekts. Tas nav saistīts ar 
 
 **Balsot** ir tiešs pieprasījums balsot līdz 100 % redzamībai. Šī darbība negaida parasto redzamības slieksni, plānoto balsošanas logu vai balsošanas pauzes beigas. Izaicinājumam jābūt sākušamies, vēl atvērtam un ar redzamību zem 100 %.
 
-**Balsot visos** manuāli balso aktīvajos izaicinājumos. Izaicinājumus ar ieslēgtu **Tikai manuāli** šī darbība izlaiž. Atsevišķā šādā izaicinājumā joprojām varat balsot ar tiešu pieprasījumu.
+**Balsot visur** manuāli balso aktīvajos izaicinājumos. Izaicinājumus ar ieslēgtu **Tikai manuāli** šī darbība izlaiž. Atsevišķā šādā izaicinājumā joprojām varat balsot ar tiešu pieprasījumu.
 
 **Palaist** izpilda vienu automātiskās stratēģijas ciklu. Tas var iegūt vai izmantot Turbo, izmantot Boost, iesniegt foto, tērēt atļautās valūtas un balsot pēc automātiskajiem noteikumiem. Tātad Palaist nav tikai balsošanas pieprasījums.
 
 Nepārtraukta automātiskā balsošana atkārto šos ciklus. Apturēšana atceļ turpmāko automātisko darbu. Jau nosūtīts pieprasījums tomēr var būt izpildīts.
 
-CLI lietotājiem:
+Galvenajā logā:
 
-```text
-gurucli challenges
-gurucli vote --challenge=<challenge-id>
-gurucli run --challenge=<challenge-id>
-gurucli start
-```
+1. Atrodiet vajadzīgo izaicinājumu.
+2. Nospiediet **Balsot** manuālai balsošanai vai **Palaist** vienam ieslēgto automātisko darbību ciklam.
+3. Nospiediet **Sākt automātisko balsošanu**, lai atkārtotu ciklus visiem izaicinājumiem.
+4. Nospiediet **Apturēt automātisko balsošanu**, kad vēlaties apturēt automātisko darbu.
 
-Aizstājiet `<challenge-id>` ar identifikatoru no `challenges` saraksta. `challenges` tikai nolasa informāciju. `vote` nosūta balsis. `run` un `start` var izpildīt visu ieslēgto automatizāciju, arī tērēt resursus. Piemēri rāda komandu pierakstu; leņķiekavās ievietoto vietturi nerakstiet burtiski.
+Piemēram, izmantojiet Balsot, ja vēlaties tagad palielināt redzamību, nepalaižot pārējās izaicinājuma automātiskās darbības. Pirms Palaist vai automātiskās balsošanas sākšanas pārskatiet foto, Boost, Turbo un valūtu darbības: šīs pogas var izraisīt arī citus darbus un tēriņus.
 
 ## Slieksnis un mērķis
+
+Nospiediet augšējās joslas zobratu **Uzstādījumi**, atveriet **Pamata** un atrodiet **Vispārīgi**. Norādiet **Redzamību** un **Redzamības mērķi**, tad nospiediet **Saglabāt**. Tie ir noklusējumi izaicinājumiem bez konkrētākas izvēles. Vienam izaicinājumam atveriet tā kartītes zobratu un mainiet vērtības tur.
 
 **Slieksnis** nosaka, vai redzamība ir pietiekami zema, lai sāktu balsot. **Mērķis** nosaka, līdz kādai redzamībai turpināt šo balsošanas mēģinājumu.
 
@@ -71,7 +71,9 @@ Sestās rindas noslēguma balsošana darbojas arī tad, ja **Balsot tikai pēdē
 
 ## Noteikumu pārklāšanās piemēri
 
-Visi laiki šajos piemēros ir lietotnes izvēlētajā laika joslā. Ja nav norādīts citādi, izaicinājums ir atvērts, tā dati ir nolasāmi, tas nav Flash un tam nav ieslēgts Tikai manuāli.
+Atveriet **Uzstādījumi → Laika noteikumi**. Tur ir **Balsošanas pauze**, **Plānotā balsošana**, **Beigu loga redzamība** un **Pēdējā minūte**. Iespēja **Uzpildīt redzamību pirms Boost** un tās priekšlaiks ir sadaļā **Pamata → Boost**. Pēc izvēļu ievades nospiediet **Saglabāt**. Viena izaicinājuma uzstādījumiem izmantojiet tā kartītes zobratu.
+
+Septiņi piemēri rāda, kā šīs saskarnes iespējas mijiedarbojas. Visi laiki šajos piemēros ir lietotnes izvēlētajā laika joslā. Ja nav norādīts citādi, izaicinājums ir atvērts, tā dati ir nolasāmi, tas nav Flash un tam nav ieslēgts Tikai manuāli.
 
 ### Nakts pauze un noslēguma balsošana
 
@@ -132,6 +134,8 @@ Plkst. 19:05 pie 70 % priekšroka ir plānotajai balsošanai, kas tiecas uz 100 
 
 ## Balsošana pēc jauna foto parādīšanās
 
+Atveriet **Uzstādījumi → Pamata → Vispārīgi**, ieslēdziet **Balsot par jaunu foto** un nospiediet **Saglabāt**. Tikai vienam izaicinājumam paredzētu izvēli norādiet tā kartītes zobrata uzstādījumos.
+
 **Balsot par jaunu foto** pēc noklusējuma ir izslēgts. Ja to ieslēdz, jauns foto var izraisīt balsošanu arī tad, ja redzamība ir starp uzvarējušā noteikuma slieksni un tā augstāko mērķi.
 
 Ja slieksnis ir 80 % un mērķis ir 95 %:
@@ -140,7 +144,7 @@ Ja slieksnis ir 80 % un mērķis ir 95 %:
 - Jauns foto pie 95 % vai 100 % neizraisa papildu balsošanu.
 - Zem 80 % jau darbojas parastā balsošana.
 
-Lietotne salīdzina foto identifikatorus. Foto secības maiņa pati par sevi nenozīmē jaunu foto.
+Lietotne pārbauda, kuri foto ir iesniegti. Foto secības maiņa pati par sevi nenozīmē jaunu foto.
 
 Jauns foto neatceļ Tikai manuāli, Tikai Boost režīmu, balsošanu tikai beigās, balsošanas pauzi vai tikai plānotās balsošanas aizliegumu. Pauzes laikā lietotne saglabā jaunā foto balsošanas pieprasījumu. Pēc pauzes lēmumu nosaka tobrīd spēkā esošais noteikums un redzamība. Balsošana joprojām nevar pārsniegt šī noteikuma mērķi.
 
@@ -155,6 +159,8 @@ Scenāriji ir atsevišķi darbību plāni. Tie darbojas pirms iebūvētajām iza
 Pirms šo iespēju apvienošanas ar laika plānu izlasiet [Misijas un balvas](LV-Missions-and-Rewards) un [Scenāriji](LV-Scenarios).
 
 ## Kad notiek nākamā pārbaude
+
+Pārbaudes biežumu mainiet sadaļā **Uzstādījumi → Lietotnes uzstādījumi**. **Pēdējās minūtes pārbaudes biežums** ir sadaļā **Laika noteikumi → Pēdējā minūte**. Pēc izmaiņām nospiediet **Saglabāt**.
 
 Parastajām pārbaudēm lietotne izvēlas nejaušu intervālu starp pārbaudes biežuma laukiem **Min** un **Max**. Abu noklusējums ir 3 minūtes, tāpēc intervāls ir nemainīgs. To skaita no iepriekšējā cikla sākuma, nepieskaitot visu darba ilgumu vēlreiz.
 

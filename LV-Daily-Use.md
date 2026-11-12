@@ -6,14 +6,14 @@ Izaicinājumu kartītēs pārskatiet pašreizējo stāvokli. Gaidāmo darbību s
 
 ## Sākšana, apturēšana un atsākšana
 
-1. Pārbaudiet, vai šim kontam nebalso cita ierīce vai komandrindas sesija.
-2. Pārskatiet izaicinājumu uzstādījumus un valūtas atlikumus.
-3. Sāciet automātisko balsošanu.
-4. Pārbaudiet statusu, pēdējā cikla laiku un ciklu skaitu.
+1. Galvenajā logā pārbaudiet, vai šim kontam patstāvīgi nebalso cita ierīce.
+2. Pārskatiet izaicinājumu kartītes un valūtas atlikumus.
+3. Nospiediet Sākt automātisko balsošanu.
+4. Pārbaudiet statusu, pēdējā cikla laiku un ciklu skaitu. Apturēšanai nospiediet Apturēt automātisko balsošanu.
 
 Pirms ierīces maiņas vai datu dzēšanas apturiet automātisko balsošanu. Ja darbība jau sākta, sagaidiet tās pabeigšanu.
 
-Atsākot iepriekš ieslēgtu sesiju, lietotne parasti nogaida `autovoteStartupDelay` norādīto laiku. Noklusējuma vērtība ir 60 sekundes. Sākšana uzreiz izlaiž gaidīšanu. Atteikšanās atsākt atstāj balsošanu apturētu. Android fona pakalpojums, kas jau darbojas, šo sākšanas aizkavi neizmanto.
+Atsākot iepriekš ieslēgtu sesiju, lietotne parasti nogaida 60 sekundes. Nospiediet Sākt tūlīt, lai izlaistu gaidīšanu, vai Neatsākt, lai atstātu balsošanu apturētu. Gaidīšanu var mainīt sadaļā Uzstādījumi → Pamata → Vispārīgi, laukā Gaidīt pēc palaišanas, pirms atsākt automātisko balsošanu. Pēc maiņas nospiediet Saglabāt. Android fona pakalpojums, kas jau darbojas, šo aizkavi neizmanto.
 
 Parastie pārbaužu intervāli atbilst uzstādītajam diapazonam. Tuvojoties svarīgiem brīžiem, pārbaudes notiek biežāk. Tas neļauj rīkoties ierīcei, kas ir bezsaistē, aizmigusi vai kuras darbība ir apturēta.
 
@@ -33,13 +33,13 @@ Izvērstā kartītē var būt redzami:
 
 Ja dati nav pieejami, kartītē var būt mazāk informācijas. Atjaunojiet datus, pirms trūkstošu vērtību uztverat kā nulli.
 
-Kompaktais un izvērstais skats maina izskatu. `compactCards` nosaka kompakto skatu, bet `compactCardActions` saglabā darbību pogas kompaktajās kartītēs. Arī atsevišķai kartītei var izvēlēties savu skatu.
+Virs izaicinājumu saraksta nospiediet Kompakts vai Detaļas, lai mainītu skatu. Arī atsevišķai kartītei var izvēlēties savu skatu. Lai kompaktajās kartītēs paliktu darbību pogas, atveriet Uzstādījumi → Lietotnes uzstādījumi → Attēlojums, ieslēdziet Darbības kompaktajās kartītēs un nospiediet Saglabāt.
 
-## Balsošana, Run un manuālās darbības
+## Balsošana un manuālās darbības
 
-Vote ir apzināta manuāla balsošana līdz 100 % ekspozīcijai. Vote All to veic piemērotiem aktīvajiem izaicinājumiem, izlaižot Manual Only izaicinājumus. Atsevišķa izaicinājuma manuālā balsošana ir pieejama arī tad, ja tam ieslēgts Manual Only.
+Izaicinājuma kartītē nospiediet Balsot, ja apzināti vēlaties balsot līdz 100 % redzamībai. Balsot visur to veic piemērotiem aktīvajiem izaicinājumiem, izlaižot tos, kuriem ieslēgts Tikai manuāli. Atsevišķa izaicinājuma Balsot ir pieejams arī šajā režīmā.
 
-Run izpilda automātisko stratēģiju: uzstādīto iesniegšanu, Boost, Turbo, citas ieslēgtās darbības un balsošanu pēc sliekšņiem. Tas nenozīmē, ka balsošana noteikti notiks. Manual Only aptur automātiskās darbības, arī konkrētam izaicinājumam palaistu Run.
+Poga Palaist izpilda automātisko stratēģiju: uzstādīto iesniegšanu, Boost, Turbo, citas ieslēgtās darbības un balsošanu pēc sliekšņiem. Tas nenozīmē, ka balsošana noteikti notiks. Tikai manuāli aptur automātiskās darbības, un šajā režīmā Palaist ir paslēpta.
 
 Atjaunošana nolasa jaunākos datus. Tā neiesniedz foto un netērē ekspozīcijas papildinājumu.
 
@@ -55,7 +55,7 @@ Manuāli tēriņi var neievērot automātisko darbību rezerves. Foto iesniegša
 
 ## Foto izvēle un pārvaldība
 
-Atveriet foto izvēli, lai aizņemtu brīvās vietas. Auto piedāvā ieteikumus. Foto netiek iesniegti, kamēr neapstiprināt iesniegšanu.
+Izaicinājuma kartītē atveriet foto izvēli, lai aizņemtu brīvās vietas. Poga Automātiski piedāvā ieteikumus. Foto netiek iesniegti, kamēr neapstiprināt iesniegšanu.
 
 Bibliotēku var kārtot pēc balsīm vai no jaunākajiem vai vecākajiem foto. Meklēšana atbilst precīzai birkai. Ievadot vismaz trīs rakstzīmes, var saņemt pilnu birku ieteikumus. Statistikas parādīšana nolasa papildu datus. Pēc tiem var kārtot jau ielādētos foto.
 
@@ -65,22 +65,22 @@ Foto maiņai izvēlieties aizstājamo foto. Saglabāts atpakaļmaiņas piedāvā
 
 ## Uzstādījumu maiņa
 
-1. Atveriet kopējos uzstādījumus vai konkrēta izaicinājuma kartītes uzstādījumus.
-2. Ar filtru atrodiet vajadzīgo vadīklu.
-3. Pirms savas vērtības pievienošanas pārbaudiet mantoto vērtību.
-4. Saglabājiet izmaiņas.
+1. Kopējām izvēlēm nospiediet augšējās joslas zobratu Uzstādījumi. Viena izaicinājuma maiņai izmantojiet tā kartītes zobratu.
+2. Kopējos uzstādījumos izmantojiet Filtrēt uzstādījumus…. Ja kāda cilne nav redzama, notīriet filtru.
+3. Pirms maiņas pārbaudiet vērtības avotu. Sadaļā Pamata ir Vispārīgi, Boost, Turbo un valūtas darbības. Sadaļā Foto ir iesniegšana un pievienošanās. Sadaļā Laika noteikumi ir beigu loga, pēdējo minūšu, grafika un pauzes vadīklas.
+4. Nospiediet Saglabāt. Piemēram, viena izaicinājuma Redzamības maiņa neattiecas uz visām kartītēm.
 
 Aizverot formu ar nesaglabātām izmaiņām, var tās atmest vai turpināt rediģēšanu. Izaicinājuma vērtības noņemšana atjauno mantošanu. Tā ne vienmēr atjauno sākotnējo noklusējuma vērtību.
 
-Aktīvā scenārija posma uzstādījumiem ir augstākā prioritāte. Tālāk vērtību nosaka izaicinājuma uzstādījumi, atbilstošie noteikumi un profili, kopējās noklusējuma vērtības un shēmas noklusējuma vērtības. Dažādi uzstādījumi var nākt no dažādiem noteikumiem.
+Aktīvā scenārija fāzes uzstādījumiem ir augstākā prioritāte. Tālāk vērtību nosaka izaicinājuma paša uzstādījumi, atbilstošie noteikumi un profili, kopējās noklusējuma vērtības un lietotnes sākotnējās vērtības. Dažādi uzstādījumi var nākt no dažādiem noteikumiem.
 
 Uzstādījumus var mainīt balsošanas laikā. Saglabāšana neaptur balsošanas ciklu.
 
 ## Žurnāli, paziņojumi un sesijas beigas
 
-Žurnālu logs rāda ierakstus saskarnes valodā. Saglabātie žurnāli ir angļu valodā. Pēc konteksta un kategorijas atrodiet iemeslu, kāpēc izaicinājums izlaists.
+Datorā lietotnes izvēlnē izvēlieties Palīdzība → Žurnāli, lai atvērtu žurnālu logu. Android vai pārī savienotā tālrunī nospiediet dokumenta formas pogu Žurnāli augšējā joslā, lai atvērtu žurnālu skatītāju lietotnē. Tiešsaistes skats izmanto saskarnes valodu; saglabātie žurnāli ir angļu valodā. Pēc konteksta un kategorijas atrodiet iemeslu, kāpēc izaicinājums izlaists.
 
-Termiņu paziņojumi jāieslēdz vajadzīgajai darbībai. `notifyLeadTime` noklusējuma vērtība ir piecas minūtes, bet gara pārbaužu intervāla dēļ paziņojums var pienākt vēlāk. Paziņojums pats darbību neizpilda.
+Atveriet Uzstādījumi → Lietotnes uzstādījumi → Paziņojumi. Ieslēdziet vajadzīgo darbību paziņojumus, aizpildiet Cik laicīgi brīdināt un nospiediet Saglabāt. Noklusējums ir piecas minūtes, bet gara pārbaužu intervāla dēļ paziņojums var pienākt vēlāk. Turbo paziņojums attiecas uz jau iegūta Turbo izmantošanu, nevis spēles sākšanu. Paziņojums pats darbību neizpilda.
 
 Pirms došanās prom pārbaudiet gaidāmos Boost un citus termiņus. Boost pirms miega ir mēģinājums rīkoties agrāk, nevis balsošana miega laikā. Apturiet sesiju, ja vairs nevēlaties automātiskās darbības. Atteikšanās no konta noņem pašreizējo saglabāto autentifikācijas pilnvaru, bet neizdzēš visus vietējos datus.
 

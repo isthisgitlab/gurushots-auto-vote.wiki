@@ -18,18 +18,18 @@ GuruShots Auto Voter is an independent, unofficial project. It is not affiliated
 
 Starting continuous automatic voting repeats automatic cycles. Stopping it cancels further automatic work; an already sent request can still have taken effect.
 
-For CLI users:
+On the main screen:
 
-```text
-gurucli challenges
-gurucli vote --challenge=<challenge-id>
-gurucli run --challenge=<challenge-id>
-gurucli start
-```
+1. Find the challenge you want to control.
+2. Click **Vote** for a manual vote, or **Run** to perform its enabled automatic actions once.
+3. Click **Start Auto Vote** to repeat automatic cycles across your challenges.
+4. Click **Stop Auto Vote** when you want automatic work to stop.
 
-Replace `<challenge-id>` with an ID from `challenges`. `challenges` reads information. `vote` sends votes. `run` and `start` can perform all enabled automation, including spending. These are syntax examples; do not type the angle-bracket placeholders literally.
+For example, use Vote when you want exposure raised now without running the challenge’s other automatic actions. Before using Run or Start Auto Vote, review enabled photo, Boost, Turbo and currency actions: those controls can cause more than voting.
 
 ## Trigger and target
+
+Open the top-bar cog **Settings**, select **Core**, and find **General**. Set **Exposure** and **Exposure Target**, then click **Save**. These are defaults for challenges that do not have a more specific choice. To change one challenge, open that card’s cog and change its values there instead.
 
 The **trigger** answers "Is exposure low enough to start voting?" The **target** answers "Where should this voting attempt stop?"
 
@@ -71,7 +71,9 @@ The final push in row 6 applies even when **Vote Only in Last Minute** is off. T
 
 ## Worked overlaps
 
-All times below use the app's selected timezone. Unless stated otherwise, the challenge is open, readable, not Flash and not Manual Only.
+Open **Settings → Timing Overrides** for **Voting Pause**, **Scheduled Voting**, **Final Window Exposure** and **Last Minute**. Open **Settings → Core → Boost** for **Fill Exposure Before Boost** and its lead time. Click **Save** after entering a setup. For one challenge, use its card’s cog instead of changing the global defaults.
+
+The seven examples below show what happens when these visible options overlap. All times below use the app's selected timezone. Unless stated otherwise, the challenge is open, readable, not Flash and not Manual Only.
 
 ### A night pause and the final push
 
@@ -132,6 +134,8 @@ At 19:05 and 70%, scheduled voting wins and aims for 100%. The boundary top-up w
 
 ## Voting after a new entry
 
+Open **Settings → Core → General**, enable **Vote on New Entry**, and click **Save**. Use a challenge card’s cog for a choice that applies only there.
+
 **Vote on New Entry** is off by default. When enabled, a newly detected photo can trigger voting between the winning rule's trigger and its higher target.
 
 For trigger 80%, target 95%:
@@ -140,7 +144,7 @@ For trigger 80%, target 95%:
 - A new entry at 95% or 100% does not trigger extra voting.
 - Below 80%, normal voting already applies.
 
-The app compares photo IDs, so changing their order alone is not a new entry.
+The app checks which photos are present, so changing their order alone is not a new entry.
 
 A new entry never defeats Manual Only, Only Boost Mode, last-minute-only, a voting pause or scheduled-only blocking. During a voting pause, the app retains the new-entry request. After the pause, the current winning rule and current exposure decide whether it can vote. It still cannot vote past that rule's target.
 
@@ -155,6 +159,8 @@ Scenarios are separate action plans. They run before the built-in challenge acti
 See [Missions and rewards](EN-Missions-and-Rewards) and [Scenarios](EN-Scenarios) before combining these features with a timing plan.
 
 ## When the next check happens
+
+Open **Settings → Application Settings** to change **Check Frequency**. Open **Timing Overrides → Last Minute** for **Last Minute Check Frequency**. Click **Save** after changing them.
 
 Normal checks use a random interval between **Min** and **Max** under check frequency. Both default to 3 minutes, giving a fixed interval. The interval is measured from the previous cycle's start, so time spent working is not simply added again.
 

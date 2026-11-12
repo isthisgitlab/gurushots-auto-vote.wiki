@@ -2,7 +2,7 @@
 
 [Home](Home) · [Latviski](LV-Troubleshooting-and-Data)
 
-Begin with the installed version, the affected challenge and its latest skip reason. An empty field, failed request or unknown result is not proof that an action did not happen.
+Open Settings → Application Settings → About and data to check the installed version. Then inspect the affected challenge. For its latest skip reason, choose Help → Logs from the desktop application menu, or use the document-shaped Logs button in the top bar on Android or a paired phone. An empty field, failed request or unknown result is not proof that an action did not happen.
 
 ## Find the cause
 
@@ -10,78 +10,58 @@ Begin with the installed version, the affected challenge and its latest skip rea
 | --- | --- |
 | Login required or token expired | Sign in again; check the system clock if it recurs |
 | Network errors | Check connectivity and firewall; retry later if GuruShots is unavailable |
-| Requests time out | Review `apiTimeout`; increase it within its supported 1–300 second range if appropriate |
-| Rate limiting | Stop duplicate voters, pause requests and resume with one instance |
+| Requests time out | Check connectivity and try again later; if it persists, open Logs and report the version and affected action |
+| Rate limiting | Stop other apps voting for the same account. Pause automatic voting and try again later with only one voting app running |
 | Running but no vote | Check exposure against the active trigger, Manual Only, Only Boost, last-minute-only, pauses, schedules and scenario values |
 | Manual Vote acts differently from Run | Vote explicitly targets 100%; Run follows automatic rules |
 | Photo not offered | Refresh eligibility; it may be used elsewhere, won, refused, or excluded by your selection |
 | Photo seems off-theme | Review actual subject tags and chosen photos; model ranking cannot guarantee subject accuracy |
-| Visual check unavailable | Lite build, unavailable assets, runtime failure or insufficient disk space; selection can continue without visual evidence |
-| Boost or Turbo not applied | Check availability, time, target, conflicting pins, fresh-entry wait and subject uncertainty |
+| Visual check unavailable | You may be using the Lite download, required files may be missing, the image check may have failed, or the device may be short of space. The app can still choose photos using other information |
+| Boost or Turbo not applied | Check availability, the planned time, the selected photo, conflicting pins, any wait for a newly submitted photo, and protection for photos that may not fit the theme |
 | Deadline missed during sleep | The device could not act; keep it awake or use a suitable continuously running device |
 | Android stops in background | Check notification, battery, vendor and exact-alarm permissions |
 | Remote cannot connect | Check host availability, key reset, version compatibility, phone count and macOS Local Network permission |
-| Window is off-screen | Use CLI `reset-windows` |
-| Second desktop launch shows no window | An existing instance may be frozen; close that process using the system task manager, then reopen |
+| Window is off-screen | The app has no graphical window-position reset. Close and reopen it. If the window remains inaccessible, request help with your operating system and display arrangement |
+| Second desktop launch shows no window | Another copy of the app may be frozen. Close it using the computer's task manager, then reopen the app |
 | Settings cannot be saved | Read the recovery notice; check data-folder ownership, access and disk space |
 | Paid join outcome unknown | Check the GuruShots balance and challenge before clearing any payment record |
 | Scenario halted | Read the progress error; do not reset until you understand possible repeated actions |
 
-For ordinary request retries, `apiMaxRetries` and `apiRetryBaseDelayMs` control transient retry behavior. They do not authorize retrying an uncertain spend. Currency spend requests are sent once.
+For ordinary request retries, open Settings → Application Settings and find API Retries and Retry Delay (ms). These control retries after temporary connection failures; click Save after changing them. They do not authorize retrying an uncertain spend. Currency spend requests are sent once.
 
 ## Subject uncertainty and unknown outcomes
 
 These are separate problems.
 
-`protectUncertainAutoSubmits` concerns whether an automatically submitted photo has evidence of the challenge's subject. It does not mean that the network submission result is unknown. Chosen and manually submitted photos are exempt from the subject-uncertainty recorder.
+Open the challenge card's cog → Entries → Auto-Submit to find Protect uncertain auto-submitted photos. This concerns whether an automatically submitted photo has evidence of the challenge's subject. It does not mean that the submission result is unknown. Photos you chose and photos submitted manually are exempt from this subject-uncertainty check.
 
-When visual evidence is absent, semantic and subject-tag evidence can still determine whether uncertainty is recorded. A missing or abstaining model does not guarantee that a photo avoids the uncertainty record.
+Without a visual result, the app can still use text matching and subject tags to judge the evidence. A missing model, or a model unable to judge, does not guarantee that a photo avoids an uncertainty warning.
 
 With protection enabled:
 
 - Ordinary key-unlocked Boost can skip an uncertain target.
-- Pinned targets, release-time targets, timer-available Boosts and emergency cases bypass that Boost guard.
+- Pinned targets, targets selected when a Turbo reservation gives way, Boosts available on their own countdown and emergency cases bypass that Boost guard.
 - Turbo skips an uncertain target unless pinned or in the emergency window.
 
 An unknown network outcome means the app did not obtain confirmation. Check the actual challenge before repeating a submission, spend or remote action.
 
 ## Inspect logs without exposing your account
 
-Open Logs for a live translated view. Stored files use English. CLI examples that only read logs are:
-
-```sh
-./gurucli logs --error --lines=50
-./gurucli logs --settings --lines=50
-./gurucli logs --follow
-```
+On desktop, choose Help → Logs from the application menu. On Android or a paired phone, use the document-shaped Logs button in the top bar. The viewer shows live messages in the interface language. Find the time of the action and read its level, category and challenge context. For example, a skipped challenge can explain which voting rule prevented a vote. Stored log files use English.
 
 Logs can contain account-related values. Redaction is limited to known fields. Review excerpts before sharing them.
 
-Local source or dirty builds can write unredacted debug logs containing credentials, tokens, pairing keys and API data. Never upload those logs. Released builds and Android do not write that debug log.
+Copies built locally can also create detailed debug logs without hiding private values. These can contain passwords, login tokens, pairing keys and account replies. Never upload those debug logs. Release downloads and Android do not write that additional debug log.
 
 If you report a problem, give the version, operating system, action, expected result and observed result. Include only reviewed, credential-free excerpts. [GitHub issues are public](https://github.com/isthisgitlab/gurushots-auto-vote/issues).
 
-## Locate app data
+## What stays on this device
 
-| System | Released app-data folder |
-| --- | --- |
-| macOS | `~/Library/Application Support/gurushots-auto-vote/` |
-| Windows | `%APPDATA%\gurushots-auto-vote\` |
-| Linux | `~/.config/gurushots-auto-vote/` |
-| Android | Private app storage |
+Open Settings → Application Settings → About and data for the installed version, licenses and local-data deletion controls.
 
-Desktop and released CLI share their data folder. Source runs use `gurushots-auto-vote-dev` beside it.
+The app keeps your settings, saved login token, profiles, scenarios, progress, logs, caches and pairing information on this device. The saved token is readable local data, not an encrypted password vault. Do not share the app's data or include it in a public support attachment.
 
-`config.json` is the current settings source and includes the saved login token in plain text. Other files hold progress, metadata, logs, caches and pairing state. Full CLI builds can extract their vision runtime there.
-
-Do not edit authentication or internal session state by hand. The four ungrouped schema values are app-managed:
-
-| Key | Meaning |
-| --- | --- |
-| `autovoteRunning` | Whether an automatic session was armed |
-| `autovoteStartedLaunch` | Launch timestamp associated with the session |
-| `skipUpdateVersion` | Skipped-update version state where stored through settings |
-| `noticeAcknowledgedVersion` | Acknowledged affiliation-notice version |
+The app manages session and update state itself. Do not try to repair a session by changing its stored values. Use the recovery notice and supported controls instead.
 
 The app attempts account-only file permissions. A filesystem without suitable permissions can leave data readable by other local users. Treat that location as private even when the app saves successfully.
 
@@ -89,43 +69,37 @@ The app attempts account-only file permissions. A filesystem without suitable pe
 
 A recovery notice explains whether default settings are temporarily in use and whether saving is blocked.
 
-If `config.json` is damaged and can be moved aside, the app preserves it as `config.json.corrupt-<timestamp>` and uses defaults. The damaged copy can still contain the login token. Delete it when you no longer need it.
+If saved settings are damaged and can be preserved separately, the app starts with defaults and explains what happened. The preserved copy can still contain login data after logout. Remove it when it is no longer needed; Delete all local data removes these local copies too.
 
-If the file cannot be read or moved aside, saving remains blocked to avoid overwriting it. Restore access and let the app read again.
+If stored settings cannot be read or preserved, saving is blocked to avoid overwriting them. Check free space and device access, then reopen the app. If no recovery action is offered and the problem remains, request support rather than searching for a general restore button; the app has no such graphical repair control.
 
-When an import is pending, Retry attempts it again. Start fresh chooses defaults and leaves the import source in place. The CLI requires `--force` to choose defaults while that import could still recover. Review the consequence before using it.
+For a pending import, use Retry in the recovery notice. If the notice offers Start fresh, it chooses defaults and leaves the saved import source in place. Read and confirm that choice only if you accept starting without those imported settings.
 
-The import report lists unresolved profile or scenario references. Acknowledge marks the report as seen; it does not repair those references.
+Open Settings → Application Settings → About and data → Settings import to read unresolved profile or scenario references. Marking the report as seen does not repair them. Correct the named profile or scenario through its editor.
 
-Preserved `settings.json` and `settings.json.original` files may contain login data. Logout does not remove those copies. They are not the current settings source.
+Saved import sources and preserved settings copies may retain login data. Logout does not remove those copies, and they are not the settings currently in use.
 
 ## Reset or delete deliberately
 
 Resetting settings is different from deleting all data. Resetting a challenge override restores inheritance. Applying a profile replaces overrides. Scenario reset removes progress and spend counters, so completed or uncertain actions may run again.
 
-Delete all local data is irreversible. It removes saved login, settings, profiles, scenarios, progress, stores, statistics, logs, background-service state and extracted CLI runtime. It does not delete your GuruShots account, undo submissions or refund resources.
+Delete all local data is irreversible. It removes saved login, settings and preserved copies, profiles, scenarios, progress, statistics, logs, caches, pairing information and background-session data. It does not delete your GuruShots account, undo submissions or refund resources.
 
-1. Stop auto-vote and allow the current pass to end.
-2. Close other desktop, web and CLI users of the same data.
-3. In the app, open Settings → Application Settings → About and data → Danger zone → Delete all local data.
-4. Read and confirm the deletion.
+1. On the main screen, click Stop Auto Vote and allow the current pass to end.
+2. Close any other app or browser voting session using the same local data.
+3. Open Settings → Application Settings → About and data → Danger zone → Delete all local data….
+4. Read and confirm the deletion only if you accept losing the local data.
 
-For CLI deletion, quit the desktop and stop the web server first. Only after accepting the loss, run:
+If deletion is refused because another session is using the data, close that session and try the same control again. After deletion, the desktop returns to login. On Android, clearing the app's storage in system settings or uninstalling also removes local app data.
 
-```sh
-./gurucli reset-data --yes
-```
-
-The command refuses while another session uses the data. After deletion, the desktop restarts to login. A web server must be started again. On Android, clearing app storage or uninstalling also removes local app data.
-
-A downloaded desktop update installer can remain outside app data in the user cache's `gurushots-auto-vote-updater` folder. Phone bookmarks, history and saved pairing links require separate removal.
+A downloaded desktop update installer can remain in the system's cache outside the deleted app data. Phone bookmarks, history and saved pairing links require separate removal. See [Remote access](EN-Remote-Access#reset-or-remove-pairing) for the copies that can remain on a phone.
 
 ## Privacy in everyday use
 
-The app sends the authentication token to GuruShots for account requests over HTTPS. Local image analysis runs on your device. This does not make logs, settings or remote-control access public-safe.
+The app sends its saved login token to GuruShots over an encrypted connection when it makes account requests. Local image analysis runs on your device. This does not make logs, settings or remote-control access safe to publish.
 
 The project's website privacy statements are separate from the app's account processing. Remote relays have the limits described in [Remote access](EN-Remote-Access).
 
 Logout clears the current saved token but leaves other local data. If logout reports that it could not save, do not assume the token was removed. Fix the settings-storage problem and retry.
 
-Related: [CLI](EN-CLI) · [Remote access](EN-Remote-Access) · [Desktop, Android and web](EN-Desktop-Android-and-Web) · [Application settings](EN-Settings-Application)
+Related: [Remote access](EN-Remote-Access) · [Desktop, Android and web](EN-Desktop-Android-and-Web) · [Application settings](EN-Settings-Application)

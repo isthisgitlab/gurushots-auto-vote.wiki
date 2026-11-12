@@ -8,7 +8,7 @@ Lapa attiecas uz **1.15.8-beta.0**. Stabilajā **1.15.7** versijā darbība var 
 
 ## Izvēlies palīdzību misijām
 
-Visi pieci misiju uzstādījumi ir kopēji un pēc noklusējuma izslēgti. Ja palīdzība misijām ir ieslēgta, lietotne nolasa misijas vienreiz ciklā. Tā atpazīst atbalstītos uzdevumus pēc formulējuma un seko atlikušajai prasībai.
+Atver zobratu **Uzstādījumi → Lietotnes uzstādījumi** un atrodi **Misijas**. Visi pieci slēdži attiecas uz visu lietotni un pēc noklusējuma ir izslēgti. Ieslēdz tikai vajadzīgo palīdzību un nospied **Saglabāt**. Ja balsošana apturēta, galvenajā ekrānā nospied **Sākt automātisko balsošanu**. Automātiskajos ciklos lietotne pārbauda atbalstītās misijas un atlikušās prasības.
 
 Palīdzība aptver pievienošanos izaicinājumiem, Turbo iegūšanu, uzpilžu un Boost izmantošanu un balsošanu par foto. All-star misija netiek automatizēta.
 
@@ -16,29 +16,29 @@ Balvas pieminēšana nenosaka misijas veidu. Piemēram, “pievienojies 3 izaici
 
 ## Taupīt Turbo misijām
 
-`missionSaveTurbos` atliek pieejama Turbo iegūšanu, lai vēlākai Turbo iegūšanas misijai paliktu iespēja to nopelnīt.
+Atver **Uzstādījumi → Lietotnes uzstādījumi → Misijas**. Ieslēdz **Taupīt Turbo misijām** un nospied **Saglabāt**. Tas atliek pieejamas Turbo spēles sākšanu, lai vēlākai Turbo iegūšanas misijai paliktu iespēja.
 
 Gaidīšana beidzas, kad ir aktīva attiecīgā misija vai līdz izaicinājumam uzstādītajam Turbo izmantošanas brīdim palikusi viena stunda. Jau iesāktu spēli lietotne pabeidz bez šīs gaidīšanas.
 
-Jābūt ieslēgtai automātiskai Turbo iegūšanai (`autoTurbo`). Turbo iegūšana un iegūta Turbo izmantošana ir atšķirīgas darbības. Parasto izmantošanu joprojām nosaka `useTurbo`.
+Atver **Uzstādījumi → Pamata → Turbo**, ieslēdz **Automātiski iegūt Turbo** un nospied **Saglabāt**. Iegūšana un izmantošana atšķiras: parasto izmantošanu joprojām nosaka **Automātiski izmantot Turbo**. Ja beigas ir 20:00 un **Turbo izmantošanas laiks** ir 2 stundas, saglabātu spēli var sākt no 17:00 arī bez misijas. Misija var to atļaut agrāk.
 
 Izmanto šo iespēju, ja agrīna Turbo iegūšana neatstāj iespējas nākamajai misijai. Lietotnei jāturpina darboties un regulāri pārbaudīt situāciju. Atlikšana negarantē, ka parādīsies piemērota misija.
 
 ## Pievienoties nekavējoties misiju laikā
 
-`missionJoinEarly` var atcelt pievienošanās laika gaidīšanu pievienošanās vai Turbo iegūšanas misijas laikā.
+**Pievienoties nekavējoties misiju laikā** ļauj aktīvas misijas dēļ pievienoties agrāk, negaidot parasto pievienošanās laiku.
 
-Pievienošanās misijai tas darbojas tikai tad, ja ir pietiekami daudz izmantojamu atvērtu izaicinājumu, lai pabeigtu prasību. Citādi paliek parastais pievienošanās laiks.
+1. Nospied zobrata pogu **Uzstādījumi**. Atver **Foto** un atrodi sadaļu **Automātiskā pievienošanās**. Ieslēdz **Automātiski pievienoties izaicinājumiem** tiem izaicinājumiem, kuriem vēlies pievienoties. Pārbaudi izaicinājumu filtrus un monētu limitus.
+2. Atver **Lietotnes uzstādījumi** un atrodi sadaļu **Misijas**. Ieslēdz **Pievienoties nekavējoties misiju laikā**.
+3. Nospied **Saglabāt**. Ja automātiskā balsošana ir apturēta, galvenajā logā nospied **Sākt automātisko balsošanu**.
 
-Turbo misijai lietotne ņem vērā iespējas jau pievienotajos izaicinājumos, arī tās, kas vēl gaida laika atskaiti. Tā pievienojas tikai trūkstošajam izaicinājumu skaitam un dod priekšroku tiem, kas beigsies drīzāk.
+Piemēram, parasti pievienojies tikai pēc tam, kad pagājuši 75 % no izaicinājuma laika. Pašreizējā misijā vēl jāpievienojas diviem izaicinājumiem. Ja ir vismaz divi piemēroti atvērti izaicinājumi, lietotne var tiem pievienoties agrāk, lai palīdzētu pabeigt misiju. Ja piemērotu izaicinājumu nepietiek, tā ievēro parasto pievienošanās laiku. Izaicinājumu filtri un monētu limiti joprojām darbojas.
 
-Kandidātam jābūt atļautai automātiskajai pievienošanai. Tipu, tagu un monētu noteikumi paliek spēkā, ieskaitot apzinātu noteikuma atļauju. Šis uzstādījums neatļauj pārsniegt maksas pievienošanās limitus.
-
-Piemēram, ja vajag vēl divas Turbo uzvaras un viena izmantojama iespēja jau gaida, misija var pamatot vienu papildu agrīnu pievienošanos. Tai nav jāpievieno visi atvērtie izaicinājumi.
+Šī iespēja var paātrināt pievienošanos arī misijā, kurā jāiegūst Turbo. Lietotne vispirms saskaita izmantojamās Turbo iespējas jau pievienotajos izaicinājumos un pievienojas tikai vēl vajadzīgajiem izaicinājumiem. Šajā skaitā var ietilpt arī Turbo spēles, kas vēl gaida laika atskaites beigas. Ja spēle kļūs pieejama pirms misijas un izaicinājuma beigām, tā var samazināt vajadzīgo papildu pievienošanos skaitu. Ja vēlies, lai lietotne šīs Turbo iespējas izspēlē automātiski, sadaļā **Pamata → Turbo** ieslēdz **Automātiski iegūt Turbo**. Agrāka pievienošanās negarantē Turbo uzvaru vai misijas pabeigšanu.
 
 ## Izmantot uzpildes misijām
 
-`missionUseFills` tērē uzpilžu valūtu, kamēr uzpilžu izmantošanas misijai vajag progresu.
+Atver **Uzstādījumi → Pamata → Atslēgas, apmaiņas un uzpildes** un pirms misiju tēriņiem izvēlies **Paturēt vismaz (uzpildes)**. Tad atver **Lietotnes uzstādījumi → Misijas**, ieslēdz **Izmantot uzpildes misijām** un nospied **Saglabāt**. Tas tērē uzpilžu valūtu, kamēr atbalstītai misijai vajag progresu.
 
 Tas darbojas izaicinājumos zem 100 % redzamības, ne vairāk kā vienreiz katram izaicinājumam ciklā. Uzpilde notiek pirms balsošanas, jo balsošana var palielināt redzamību un novērst iespēju izmantot uzpildi.
 
@@ -50,37 +50,37 @@ Ieslēdz šo iespēju tikai tad, ja misijas pabeigšana ir uzpilžu vērta. Lai 
 
 ## Izmantot Boost misijām
 
-`missionUseBoosts` var izmantot jau pieejamu Boost pirms parastā izmantošanas laika.
+Atver **Uzstādījumi → Lietotnes uzstādījumi → Misijas**, ieslēdz **Izmantot Boost misijām** un nospied **Saglabāt**. Tas var izmantot jau pieejamu Boost pirms parastā laika. Piemēram, Boost ar laiku 19:45 var izmantot agrāk, ja aktīvai misijai tas vajadzīgs.
 
 Tas izmanto bezmaksas vai jau ar atslēgu atbloķētu Boost. Atslēga netiek tērēta. Automātiska atslēgas izmantošana ir atsevišķs uzstādījums.
 
-Jābūt ieslēgtai automātiskai Boost izmantošanai. Ja attiecīgais parastā vai ar atslēgu atbloķētā Boost laiks ir 0, šis ceļš misijai ir izslēgts. Ja izvēlēts jauna foto mērķis, joprojām jāņem vērā iesniegšana un gaidīšana.
+Sadaļā **Uzstādījumi → Pamata → Boost** ieslēdz **Automātiski izmantot Boost**. Attiecīgajam **Boost laikam** vai **Boost laikam (atbloķēts ar atslēgu)** jābūt lielākam par 0 stundām un 0 minūtēm. Abi lauki uz nulles izslēdz attiecīgo misijas ceļu. Jauna foto izvēle un gaidīšana joprojām darbojas.
 
 Šī iespēja maina laiku. Tā neatceļ mērķu konfliktus un negarantē vēlamā foto pieejamību.
 
 ## Balsot misijām
 
-`missionVote` sadala atlikušās misijas balsis starp izaicinājumiem, noapaļojot uz augšu. Tas var balsot, negaidot parasto redzamības slieksni.
+Atver **Uzstādījumi → Lietotnes uzstādījumi → Misijas**, ieslēdz **Balsot misijām** un nospied **Saglabāt**. Tas sadala atlikušās misijas balsis starp piemērotiem izaicinājumiem, daļu noapaļojot uz augšu. Tas var balsot, negaidot parasto redzamības slieksni.
 
 Misijas balsošana apstājas pie 100 % redzamības. Tādēļ tā var pārsniegt zemāku beigu loga mērķi. Tā izlaiž izaicinājumus, kuros parastā balsošana jau darbojas vai redzamība jau ir 100 %.
 
 Šo palīdzību joprojām ierobežo režīms Tikai Boost, balsošana tikai pēdējā brīdī, balsošanas pauze un balsošana tikai pēc grafika. Flash izaicinājumus šis papildu ceļš neapstrādā. To parastā balsošana līdz 100 % var palielināt Flash balsošanas misijas progresu.
 
-Viena izaicinājuma automātiskā palaišana vai `run --challenge=<id>` neveic misijas balsošanu. Izmanto parasto visa konta ciklu.
+Viena izaicinājuma **Palaist** neveic misijas balsošanu. Visa konta automātiskajiem cikliem galvenajā ekrānā izmanto **Sākt automātisko balsošanu**.
 
 Piemēram, ja trūkst 11 balsu un ir trīs piemēroti izaicinājumi, katram daļa noapaļojas līdz četrām balsīm. Faktiskais progress var pārsniegt prasīto, jo skaitās arī parastās balsis un noapaļotās daļas.
 
 ## Saņem pabeigto uzdevumu balvas
 
-**Automātiski saņemt balvas** (`autoClaimPrizes`) ir atsevišķs uzstādījums. Tas pēc noklusējuma ir izslēgts un saņem pieejamos resursus no pabeigtiem izaicinājumiem un balvas no pabeigtām misijām.
+**Automātiski saņemt balvas** ir atsevišķa iespēja. Tā pēc noklusējuma ir izslēgta un saņem pieejamos resursus no pabeigtiem izaicinājumiem un balvas no pabeigtām misijām.
 
 Automātiskās balsošanas laikā pārbaude notiek ne biežāk kā reizi stundā. Ieslēgts uzstādījums nenozīmē jaunu saņemšanas pieprasījumu katrā ciklā. Balvai jābūt pieejamai, un serverim jāapstiprina saņemšana.
 
 Lai to izmantotu:
 
-1. Uzstādījumos ieslēdz automātisko balvu saņemšanu.
-2. Sāc automātisko balsošanu.
-3. Pēc pārbaudes apskati balvu statusu vai žurnālu.
+1. Atver zobratu **Uzstādījumi → Lietotnes uzstādījumi**, atrodi **Balvas** un ieslēdz **Automātiski saņemt balvas**.
+2. Nospied **Saglabāt**, tad galvenajā ekrānā **Sākt automātisko balsošanu**, ja tā apturēta.
+3. Pēc pārbaudes apskati rezultātu vai atver **Žurnāli**. Pirms žurnāla kopīgošanas pārbaudi, vai tajā nav privātu konta datu.
 
 Šī iespēja neautomatizē dienas bonusu vai neatbalstītu misiju. Pabeigtas misijas balvu var saņemt arī tad, ja lietotne tās izpildē nepalīdzēja.
 
