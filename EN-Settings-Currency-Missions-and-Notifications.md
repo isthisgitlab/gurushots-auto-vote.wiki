@@ -90,7 +90,7 @@ On Android, automatic exposure fills run in the background service while auto-vo
 
 Zero means no reserve. Automatic spending requires a readable balance that can remain at or above the reserve. Scenario spending also respects these reserves.
 
-Explicit manual actions on challenge cards can spend below these reserves. Reserves do not forbid every account action and do not limit paid-join coins. Check the displayed cost before confirming.
+Explicit manual actions on challenge cards can spend below these reserves. Reserves do not forbid every account action and do not limit coins spent on joining. Check the displayed cost before confirming.
 
 ## Mission settings
 

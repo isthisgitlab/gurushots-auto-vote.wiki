@@ -24,7 +24,7 @@ Open Settings → Application Settings → About and data to check the installed
 | Window is off-screen | The app has no graphical window-position reset. Close and reopen it. If the window remains inaccessible, request help with your operating system and display arrangement |
 | Second desktop launch shows no window | Another copy of the app may be frozen. Close it using the computer's task manager, then reopen the app |
 | Settings cannot be saved | Read the recovery notice; check data-folder ownership, access and disk space |
-| Paid join outcome unknown | Check the GuruShots balance and challenge before clearing any payment record |
+| Coin-spending outcome unknown when joining | Check the GuruShots balance and challenge before clearing any spending record |
 | Scenario halted | Read the progress error; do not reset until you understand possible repeated actions |
 
 For ordinary request retries, open Settings → Application Settings and find API Retries and Retry Delay (ms). These control retries after temporary connection failures; click Save after changing them. They do not authorize retrying an uncertain spend. Currency spend requests are sent once.
@@ -85,7 +85,7 @@ Saved import sources and preserved settings copies may retain login data. Logout
 
 Resetting settings is different from deleting all data. Resetting a challenge override restores inheritance. Applying a profile replaces overrides. Scenario reset removes progress and spend counters, so completed or uncertain actions may run again.
 
-Delete all local data is irreversible. It removes saved login, settings and preserved copies, profiles, scenarios, progress, statistics, logs, caches, pairing information and background-session data. It does not delete your GuruShots account, undo submissions or refund resources.
+Delete all local data is irreversible. It removes saved login, settings and preserved copies, profiles, scenarios, progress, statistics, logs, caches, pairing information and background-session data. It does not delete your GuruShots account, undo submissions or return spent resources.
 
 1. On the main screen, click Stop Auto Vote and allow the current pass to end.
 2. Close any other app or browser voting session using the same local data.

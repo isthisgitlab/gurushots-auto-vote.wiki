@@ -2,9 +2,9 @@
 
 [Home](Home) · [English](EN-Photos-and-Submission)
 
-Iesniedzot foto, tu pievieno to izaicinājumam. Izmantojot uzpildi, tu palielini redzamību. Tās ir divas atšķirīgas darbības: foto iesniegšana netērē uzpilžu atlikumu.
+Iesniedzot foto, tu pievieno to izaicinājumam. Izmantojot uzpildi, tu palielini redzamību un iztērē vienu uzpildi. Tās ir divas atšķirīgas darbības: foto iesniegšana neizmanto uzpildi.
 
-Ceļvedis attiecas uz **1.15.8-beta.0**. Stabilajā **1.15.7** versijā darbība var atšķirties. Projekts ir neatkarīgs. Tas nav saistīts ar GuruShots, un GuruShots to neatbalsta un nesponsorē. Automatizācija var izraisīt konta ierobežošanu vai darbības apturēšanu. Vienlaikus darbini tikai vienu balsošanas instanci.
+Ceļvedis attiecas uz **1.15.8-beta.0**. Stabilajā **1.15.7** versijā darbība var atšķirties. Projekts ir neatkarīgs. Tas nav saistīts ar GuruShots, un GuruShots to neatbalsta un nesponsorē. Automatizācija var izraisīt konta ierobežošanu vai darbības apturēšanu. Vienam kontam vienlaikus ļauj balsot tikai vienai lietotnei.
 
 ## Iesniedz foto pats
 
@@ -59,21 +59,21 @@ Lai sagatavotu sarakstu:
 3. Izaicinājuma uzstādījumos ieslēdz **Iesniegt tikai izvēlētos foto**, ja parastajai automātiskajai atlasei jāpaliek šajā sarakstā.
 4. Uzstādījumu logā nospied **Saglabāt**.
 
-Kopējiem noklusējumiem atver **Uzstādījumi → Foto → Automātiskā iesniegšana**. Izvēlēto saraksts sagatavo turpmāko atlasi. Ja foto jāiesniedz tagad, izmanto kartītes pogu Izvēlēties foto….
+Kopējos noklusējumus maini sadaļā **Uzstādījumi → Foto → Automātiskā iesniegšana**. Izvēlēto foto sarakstu lietotne izmanto vēlākai atlasei. Ja foto jāiesniedz tagad, izmanto kartītes pogu **Izvēlēties foto…**.
 
 Noņemot atzīmi un izvēloties foto vēlreiz, tas nonāk saraksta beigās. Numuri rāda saglabājamo secību.
 
-Lietotne izņem iesniegtos foto tikai no paša izaicinājuma izvēlēto foto saraksta, ja nav ieslēgta iesniegšana tikai no šī saraksta. Kad paša izaicinājuma saraksts iztukšojas, lietotne to noņem un var atsākties mantošana. Mantotos sarakstus lietotne nemaina. Ja atļauti tikai izvēlētie foto, saraksts paliek un jau iesniegtos foto izlaiž. Saraksts nerezervē vienu foto vairākiem izaicinājumiem.
+Ja nav ieslēgta iesniegšana tikai no izvēlēto foto saraksta, lietotne iesniegtos foto izņem no saraksta, kas saglabāts pašam izaicinājumam. Kad šis saraksts iztukšojas, lietotne to noņem un atkal var izmantot citos uzstādījumos norādīto foto sarakstu. Šos citur norādītos sarakstus lietotne nemaina. Ja atļauti tikai izvēlētie foto, saraksts paliek un jau iesniegtos foto izlaiž. Saraksts nerezervē vienu foto vairākiem izaicinājumiem.
 
 Ja darbojas izvēlēto foto saraksts un ir ieslēgts **Iesniegt tikai izvēlētos foto**, iesniegtie foto sarakstā paliek, bet atkārtoti netiek iesniegti. Kad nav izmantojamu foto, parastā automātiskā pievienošanās vai iesniegšana gaida. Pats slēdzis foto nesagādā. Ja izaicinājumam nav piemērojama izvēlēto foto saraksta, tas atlasi neierobežo.
 
 ### Izņēmumi ierobežojumam
 
-Šis uzstādījums neaizliedz jebkuru cita foto izmantošanu:
+Šis uzstādījums ne vienmēr liedz izmantot foto ārpus izvēlēto saraksta:
 
 - manuālā pievienošanās un pogas **+1** un **+N** var izvēlēties citu foto;
 - **Ārkārtas iesniegšana** ierobežojumu neievēro;
-- jau apmaksāta pievienošanās var atkārtoti mēģināt iesniegt automātiski izvēlētu foto, ja to neaizliedz režīms Tikai manuāli;
+- ja saglabāts ieraksts par monētu izmantošanu pievienojoties, lietotne var atkārtoti mēģināt iesniegt automātiski izvēlētu foto, ja to neaizliedz režīms **Tikai manuāli**;
 - manuālās apmaiņas ieteikumi un foto izvēles loga **Automātiski** var piedāvāt citus foto;
 - automātiskā apmaiņa un scenārija apmaiņa ar labākā foto atlasi ievēro šo ierobežojumu.
 
@@ -130,13 +130,13 @@ Iesniegšanu var ierosināt arī pulksteņa laika logi. Logs paredz visas atļau
 
 Ārkārtas iesniegšana pēc noklusējuma darbojas pēdējās piecās minūtēs. Tā var iesniegt atlikušos foto, neievērojot parasto gaidīšanu, obligātos tagus vai izvēlēto foto ierobežojumu. Šajā logā lietotne var izmantot arī pieejamu Boost un iegūtu Turbo, pat ja to parastā automātiskā izmantošana ir izslēgta. Piespraustie mērķi joprojām ir saistoši.
 
-**Balsot par jaunu foto** var ierosināt balsošanu pēc jauna foto konstatēšanas. Tas ievēro bloķējošos noteikumus un nepārsniedz uzvarējušā balsošanas noteikuma mērķi.
+**Balsot par jaunu foto** var ierosināt balsošanu, kad lietotne pamana jaunu foto. Balsošana ievēro aizliegumus un nepārsniedz piemērojamā balsošanas noteikuma mērķi.
 
 Piemēram, ja parastais slieksnis ir 60 % un mērķis 80 %, jauns foto pie 70 % var ierosināt balsošanu līdz 80 %. Tas neprasa balsot pāri 80 %. Balsošanas pauze atliek šo pieprasījumu.
 
 ## Atstāj vienu izaicinājumu pilnībā manuālu
 
-Izaicinājuma uzstādījumos ieslēdz **Tikai manuāli**. Tas aptur automātisko pievienošanos, iesniegšanu, apmaiņu, balsošanu, Boost, Turbo, atslēgu izmantošanu, redzamības uzpildes un scenāriju soļus. Manuālās pogas paliek pieejamas. Automātisko darbību palaišanas poga tiek paslēpta, un kopējā balsošana šo izaicinājumu izlaiž.
+Izaicinājuma uzstādījumos ieslēdz **Tikai manuāli**. Tas aptur automātisko pievienošanos, iesniegšanu, apmaiņu, balsošanu, Boost izmantošanu, Turbo iegūšanu un izmantošanu, atslēgu un uzpilžu izmantošanu, kā arī scenāriju soļus. Manuālās pogas paliek pieejamas. Automātisko darbību palaišanas poga tiek paslēpta, un kopējā balsošana šo izaicinājumu izlaiž.
 
 Izslēdzot šo režīmu, automatizācija turpinās no saglabātās situācijas. Scenārijā tad var būt izpildīti nosacījumi, kas kļuva patiesi pauzes laikā.
 

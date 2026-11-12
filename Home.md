@@ -27,7 +27,7 @@ This is an independent, unofficial project. It is not affiliated with, endorsed 
 | [Boost](EN-Boost) | Availability, deadlines, target photos, pins and fresh submissions |
 | [Turbo](EN-Turbo) | Earning a Turbo and applying it |
 | [Photos and submission](EN-Photos-and-Submission) | Chosen photos, tags, suggestions and automatic submission |
-| [Joining challenges](EN-Joining-Challenges) | Discover, free joins, paid joins and payment uncertainty |
+| [Joining challenges](EN-Joining-Challenges) | Discover, joining with or without coins, and uncertain spending outcomes |
 | [Missions and rewards](EN-Missions-and-Rewards) | Mission options and claiming prizes |
 | [Currency actions](EN-Currency-Actions) | Keys, swaps, fills and reserves |
 | [Challenge rules and profiles](EN-Challenge-Rules-and-Profiles) | Reusable settings and matching challenges |
@@ -46,18 +46,18 @@ For a reference-first path, open the relevant settings page, then read the linke
 
 ## Latviski
 
-Šī pamācība izskaidro GuruShots Auto Voter logus, pogas un uzstādījumus. Tā palīdz pārvaldīt balsošanu, foto iesniegšanu un darbības izaicinājumos. Kontam izmantojiet vienu aktīvu balsotāju. Pārī savienots tālrunis to vada, nevis balso atsevišķi.
+Šī pamācība izskaidro GuruShots Auto Voter logus, pogas un uzstādījumus. Tā palīdz pārvaldīt balsošanu, foto iesniegšanu un darbības izaicinājumos. Vienam kontam vienlaikus ļauj balsot tikai vienai lietotnei. Pārī savienots tālrunis to vada, nevis balso atsevišķi.
 
-Katrā tēmas lapā blakus Home ir valodas saite. Nospiediet English, lai lasītu to pašu tēmu angliski, vai Latviski, lai atgrieztos latviešu valodā.
+Katrā tēmas lapā blakus Home ir valodas saite. Nospied English, lai lasītu to pašu tēmu angliski, vai Latviski, lai atgrieztos latviešu valodā.
 
 Šis ir neatkarīgs, neoficiāls projekts. Tas nav saistīts ar GuruShots, un GuruShots to nav apstiprinājis un nesponsorē. Automatizācija var pārkāpt GuruShots lietošanas noteikumus un izraisīt konta ierobežošanu vai apturēšanu. Lietotne negarantē konta drošību, darbību izdošanos, dalības iespējas, vietu vērtējumā vai balvas.
 
-### Sāciet šeit
+### Sāc šeit
 
-1. Atveriet [Darba sākšanu](LV-Getting-Started), lai izvēlētos lejupielādi, uzstādītu lietotni un pieteiktos.
-2. Pirms automātisko darbību ieslēgšanas izlasiet [Ikdienas lietošanu](LV-Daily-Use).
-3. Izvēlieties sev piemērotu risinājumu sadaļā [Piemēri](LV-Examples).
-4. Ja lietotne darbojas citādi, nekā gaidījāt, atveriet [Problēmas un dati](LV-Troubleshooting-and-Data).
+1. Atver [Darba sākšanu](LV-Getting-Started), lai izvēlētos lejupielādi, uzstādītu lietotni un pieteiktos.
+2. Pirms automātisko darbību ieslēgšanas izlasi [Ikdienas lietošanu](LV-Daily-Use).
+3. Izvēlies sev piemērotu risinājumu sadaļā [Piemēri](LV-Examples).
+4. Ja lietotne darbojas citādi, nekā gaidīji, atver [Problēmas un dati](LV-Troubleshooting-and-Data).
 
 ### Pamācības un uzziņas
 
@@ -69,22 +69,22 @@ Katrā tēmas lapā blakus Home ir valodas saite. Nospiediet English, lai lasīt
 | [Boost](LV-Boost) | Pieejamība, termiņi, foto izvēle un piesaiste |
 | [Turbo](LV-Turbo) | Turbo iegūšana un izmantošana |
 | [Foto un iesniegšana](LV-Photos-and-Submission) | Izvēlētie foto, birkas un automātiska iesniegšana |
-| [Pievienošanās izaicinājumiem](LV-Joining-Challenges) | Izaicinājumu meklēšana, maksa un neskaidri maksājumi |
+| [Pievienošanās izaicinājumiem](LV-Joining-Challenges) | Izaicinājumu meklēšana, monētu tērēšana un rīcība, ja tēriņa rezultāts nav zināms |
 | [Misijas un balvas](LV-Missions-and-Rewards) | Misiju darbības un balvu saņemšana |
-| [Valūtas darbības](LV-Currency-Actions) | Atslēgas, maiņas, ekspozīcijas papildinājumi un rezerves |
-| [Izaicinājumu noteikumi un profili](LV-Challenge-Rules-and-Profiles) | Atkārtoti izmantojami uzstādījumi un atbilstības nosacījumi |
+| [Valūtas darbības](LV-Currency-Actions) | Atslēgas, apmaiņas, uzpildes un rezerves |
+| [Izaicinājumu noteikumi un profili](LV-Challenge-Rules-and-Profiles) | Atkārtoti izmantojami uzstādījumi un nosacījumi, pēc kuriem izvēlas izaicinājumus |
 | [Scenāriji](LV-Scenarios) | Posmi, nosacījumi, darbības un saglabātais progress |
 | [Attālā piekļuve](LV-Remote-Access) | Tālruņa savienošana un vadības atslēgas aizsardzība |
 | [Dators, Android un tīmeklis](LV-Desktop-Android-and-Web) | Platformu atšķirības, darbība fonā un atjauninājumi |
 | [Piemēri](LV-Examples) | Praktiski risinājumi ar uzstādījumiem un gaidāmo darbību |
 | [Problēmas un dati](LV-Troubleshooting-and-Data) | Kļūmes, atkopšana, privātums un datu dzēšana |
 | [Lietotnes uzstādījumi](LV-Settings-Application) | Valoda, izskats, sesija, tīkls un lietotnes darbība |
-| [Balsošanas uzstādījumi](LV-Settings-Voting) | Ekspozīcija, noslēguma posms, grafiki un pauzes |
+| [Balsošanas uzstādījumi](LV-Settings-Voting) | Redzamība, noslēguma posms, grafiki un pauzes |
 | [Boost un Turbo uzstādījumi](LV-Settings-Boost-and-Turbo) | Laiks, foto izvēle un automātiskās darbības |
 | [Foto un pievienošanās uzstādījumi](LV-Settings-Photos-and-Joining) | Iesniegšanas grafiki, foto atlase un pievienošanās ierobežojumi |
 | [Valūtas, misiju un paziņojumu uzstādījumi](LV-Settings-Currency-Missions-and-Notifications) | Tēriņi, misijas un paziņojumi |
 
-Ja vispirms vēlaties atrast konkrētu vērtību, atveriet atbilstošo uzstādījumu lapu. Pēc tam izlasiet saistīto pamācību un piemēru. Aktīvā scenārija posma uzstādījumiem ir augstākā prioritāte.
+Ja vispirms vēlies atrast konkrētu vērtību, atver atbilstošo uzstādījumu lapu. Pēc tam izlasi saistīto pamācību un piemēru. Aktīvā scenārija posma uzstādījumiem ir augstākā prioritāte.
 
 ## Version coverage
 
@@ -92,6 +92,6 @@ This guide follows the app under development as of 12 November 2026. Its version
 
 ## Versiju tvērums
 
-Pamācība apraksta lietotni, kas bija izstrādē 2026. gada 12. novembrī. Tās versijas apzīmējums ir 1.15.8-beta.0. Pārbaudes laikā pieejamā stabilā versija ir 1.15.7. Dažas aprakstītās iespējas, īpaši attālā piekļuve, lejupielādētajā stabilajā vai beta versijā var darboties citādi. Pārbaudiet uzstādītās lietotnes versiju un tās laidiena piezīmes. Lejupielādei izvēlieties [stabilā laidiena lapu](https://github.com/isthisgitlab/gurushots-auto-vote/releases/latest) vai [v1.15.8-beta.0 laidiena lapu](https://github.com/isthisgitlab/gurushots-auto-vote/releases/tag/v1.15.8-beta.0). Pamācība pārbaudīta pēc vietējās izstrādes versijas. Tās pirmkods vēl nav publicēts.
+Pamācība apraksta lietotni, kas bija izstrādē 2026. gada 12. novembrī. Tās versijas apzīmējums ir 1.15.8-beta.0. Pārbaudes laikā pieejamā stabilā versija ir 1.15.7. Dažas aprakstītās iespējas, īpaši attālā piekļuve, lejupielādētajā stabilajā vai beta versijā var darboties citādi. Pārbaudi uzstādītās lietotnes versiju un tās laidiena piezīmes. Lejupielādei izvēlies [stabilā laidiena lapu](https://github.com/isthisgitlab/gurushots-auto-vote/releases/latest) vai [v1.15.8-beta.0 laidiena lapu](https://github.com/isthisgitlab/gurushots-auto-vote/releases/tag/v1.15.8-beta.0). Pamācība pārbaudīta pēc vietējās izstrādes versijas. Šīs vietējās izstrādes versijas pirmkods vēl nav publicēts.
 
 Related / Saistītās lapas: [English getting started](EN-Getting-Started) · [Darba sākšana latviski](LV-Getting-Started) · [English reference](EN-Settings-Application) · [Uzziņas latviski](LV-Settings-Application)

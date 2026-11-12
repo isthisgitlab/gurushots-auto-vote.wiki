@@ -4,34 +4,34 @@
 
 Automātiskā balsošana palielina redzamību tad, kad to atļauj izaicinājuma aktīvais balsošanas noteikums. Noteikums nosaka gan balsošanas sākumu, gan mērķi. Boost, Turbo, foto iesniegšanai un valūtas izmantošanai ir atsevišķi nosacījumi.
 
-Šī pamācība apraksta pašreizējo izstrādes versiju. Pirms salīdzināšanas ar savu lietotni izlasiet [versiju tvērumu](Home#versiju-tvērums).
+Šī pamācība apraksta pašreizējo izstrādes versiju. Pirms salīdzini to ar savu lietotni, izlasi [par pamācībā aprakstītajām versijām](Home#versiju-tvērums).
 
-GuruShots Auto Voter ir neatkarīgs, neoficiāls projekts. Tas nav saistīts ar GuruShots, un GuruShots to neatbalsta un nesponsorē. Automatizācija var izraisīt konta ierobežošanu vai apturēšanu. Vienam kontam darbiniet tikai vienu balsošanas instanci. Pārī savienotā tālvadības lapa vada šo pašu instanci.
+GuruShots Auto Voter ir neatkarīgs, neoficiāls projekts. Tas nav saistīts ar GuruShots, un GuruShots to neatbalsta un nesponsorē. Automatizācija var izraisīt konta ierobežošanu vai apturēšanu. Vienam kontam vienlaikus ļauj balsot tikai vienai lietotnei. Pārī savienotā tālvadības lapa vada to pašu lietotni.
 
 ## Balsot, Palaist un nepārtraukta balsošana
 
 **Balsot** ir tiešs pieprasījums balsot līdz 100 % redzamībai. Šī darbība negaida parasto redzamības slieksni, plānoto balsošanas logu vai balsošanas pauzes beigas. Izaicinājumam jābūt sākušamies, vēl atvērtam un ar redzamību zem 100 %.
 
-**Balsot visur** manuāli balso aktīvajos izaicinājumos. Izaicinājumus ar ieslēgtu **Tikai manuāli** šī darbība izlaiž. Atsevišķā šādā izaicinājumā joprojām varat balsot ar tiešu pieprasījumu.
+**Balsot visur** manuāli balso aktīvajos izaicinājumos. Izaicinājumus ar ieslēgtu **Tikai manuāli** šī darbība izlaiž. Atsevišķā šādā izaicinājumā joprojām vari nospiest **Balsot**.
 
-**Palaist** izpilda vienu automātiskās stratēģijas ciklu. Tas var iegūt vai izmantot Turbo, izmantot Boost, iesniegt foto, tērēt atļautās valūtas un balsot pēc automātiskajiem noteikumiem. Tātad Palaist nav tikai balsošanas pieprasījums.
+**Palaist** izpilda vienu automātisko darbību ciklu. Tajā lietotne var iegūt vai izmantot Turbo, izmantot Boost, iesniegt foto, tērēt atļautos resursus un balsot pēc automātiskajiem noteikumiem. Tātad **Palaist** var veikt arī citas darbības, ne tikai balsot.
 
 Nepārtraukta automātiskā balsošana atkārto šos ciklus. Apturēšana atceļ turpmāko automātisko darbu. Jau nosūtīts pieprasījums tomēr var būt izpildīts.
 
 Galvenajā logā:
 
-1. Atrodiet vajadzīgo izaicinājumu.
-2. Nospiediet **Balsot** manuālai balsošanai vai **Palaist** vienam ieslēgto automātisko darbību ciklam.
-3. Nospiediet **Sākt automātisko balsošanu**, lai atkārtotu ciklus visiem izaicinājumiem.
-4. Nospiediet **Apturēt automātisko balsošanu**, kad vēlaties apturēt automātisko darbu.
+1. Atrodi vajadzīgo izaicinājumu.
+2. Nospied **Balsot** manuālai balsošanai vai **Palaist** vienam ieslēgto automātisko darbību ciklam.
+3. Nospied **Sākt automātisko balsošanu**, lai atkārtotu ciklus visiem izaicinājumiem.
+4. Nospied **Apturēt automātisko balsošanu**, kad vēlies apturēt automātiskās darbības.
 
-Piemēram, izmantojiet Balsot, ja vēlaties tagad palielināt redzamību, nepalaižot pārējās izaicinājuma automātiskās darbības. Pirms Palaist vai automātiskās balsošanas sākšanas pārskatiet foto, Boost, Turbo un valūtu darbības: šīs pogas var izraisīt arī citus darbus un tēriņus.
+Piemēram, nospied **Balsot**, ja vēlies tagad palielināt redzamību, nepalaižot pārējās izaicinājuma automātiskās darbības. Pirms nospied **Palaist** vai sāc automātisko balsošanu, pārskati foto, Boost, Turbo un resursu izmantošanas uzstādījumus: šīs pogas var izraisīt arī citas darbības un tēriņus.
 
 ## Slieksnis un mērķis
 
 ![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/core-general.png)
 
-Nospiediet augšējās joslas zobratu **Uzstādījumi**, atveriet **Pamata** un atrodiet **Vispārīgi**. Norādiet **Redzamību** un **Redzamības mērķi**, tad nospiediet **Saglabāt**. Tie ir noklusējumi izaicinājumiem bez konkrētākas izvēles. Vienam izaicinājumam atveriet tā kartītes zobratu un mainiet vērtības tur.
+Nospied augšējās joslas zobratu **Uzstādījumi**, atver **Pamata** un atrodi **Vispārīgi**. Laukos **Redzamība** un **Redzamības mērķis** norādi vērtības, tad nospied **Saglabāt**. Šīs vērtības izmanto izaicinājumiem, kuriem nav norādītas citas. Lai mainītu viena izaicinājuma vērtības, atver tā kartītes zobratu.
 
 **Slieksnis** nosaka, vai redzamība ir pietiekami zema, lai sāktu balsot. **Mērķis** nosaka, līdz kādai redzamībai turpināt šo balsošanas mēģinājumu.
 
@@ -69,7 +69,7 @@ Iebūvētā balsošanas pārbaude izmanto tālāk norādīto secību. Pirmais pi
 
 Sestās rindas noslēguma balsošana darbojas arī tad, ja **Balsot tikai pēdējās minūtes laikā** ir izslēgts. Šis slēdzis ierobežo agrāku balsošanu; tas neieslēdz pašu noslēguma balsošanu.
 
-**Tikai Boost režīms** aizliedz automātisko balsošanu. Tas neizslēdz visas pārējās automātiskās iespējas. Ja izaicinājumā nevēlaties nekādas automātiskas darbības, izmantojiet Tikai manuāli.
+**Tikai Boost režīms** aizliedz automātisko balsošanu. Tas neizslēdz visas pārējās automātiskās iespējas. Ja izaicinājumā nevēlies nekādas automātiskas darbības, izmanto **Tikai manuāli**.
 
 ## Noteikumu pārklāšanās piemēri
 
@@ -81,13 +81,13 @@ Sestās rindas noslēguma balsošana darbojas arī tad, ja **Balsot tikai pēdē
 
 ![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/voting-pause.png)
 
-Atveriet **Uzstādījumi → Laika noteikumi**. Tur ir **Balsošanas pauze**, **Plānotā balsošana**, **Beigu loga redzamība** un **Pēdējā minūte**. Iespēja **Uzpildīt redzamību pirms Boost** un tās priekšlaiks ir sadaļā **Pamata → Boost**. Pēc izvēļu ievades nospiediet **Saglabāt**. Viena izaicinājuma uzstādījumiem izmantojiet tā kartītes zobratu.
+Atver **Uzstādījumi → Laika noteikumi**. Tur ir **Balsošanas pauze**, **Plānotā balsošana**, **Beigu loga redzamība** un **Pēdējā minūte**. Iespēja **Uzpildīt redzamību pirms Boost** un lauks, kurā norādi, cik laicīgi balsot, ir sadaļā **Pamata → Boost**. Pēc izmaiņām nospied **Saglabāt**. Viena izaicinājuma uzstādījumus maini ar tā kartītes zobratu.
 
 Septiņi piemēri rāda, kā šīs saskarnes iespējas mijiedarbojas. Visi laiki šajos piemēros ir lietotnes izvēlētajā laika joslā. Ja nav norādīts citādi, izaicinājums ir atvērts, tā dati ir nolasāmi, tas nav Flash un tam nav ieslēgts Tikai manuāli.
 
 ### Nakts pauze un noslēguma balsošana
 
-Iestatiet pauzes sākumu 01:30 un ilgumu 270 minūtes, lai tā beigtos 06:00. Pēdējās minūtes slieksni iestatiet uz 10 minūtēm.
+Norādi pauzes sākumu 01:30 un ilgumu 270 minūtes, lai tā beigtos 06:00. Pēdējās minūtes slieksnim norādi 10 minūtes.
 
 Izaicinājums beidzas 03:00. Plkst. 02:40 pie 70 % redzamības pauze aptur parasto balsošanu. Plkst. 02:50 priekšroka ir noslēguma balsošanai, kas tiecas uz 100 %, lai gan pauze vēl turpinās.
 
@@ -95,7 +95,7 @@ Arī Flash izaicinājums pie 70 % pauzes laikā tiecas uz 100 %, jo Flash noteik
 
 ### Pauze un plānota kārta
 
-Iestatiet plānoto balsošanu plkst. 05:30 ar 60 minūšu logu. Atstājiet pauzi no 01:30 līdz 06:00.
+Ieplāno balsošanu plkst. 05:30 ar 60 minūšu logu. Atstāj pauzi no 01:30 līdz 06:00.
 
 Plkst. 05:40 priekšroka ir pauzei. Pirmajā ciklā pēc pauzes beigām plānotais logs joprojām ir aktīvs līdz 06:30, tāpēc balsošana var tiekties uz 100 %.
 
@@ -111,19 +111,19 @@ Plkst. 19:50 noslēguma balsošana tiecas uz 100 %. Boost izmantošanu pārbauda
 
 ### Balsošana pirms Boost pauzes laikā
 
-Atstājiet tās pašas 20:00 beigas, 15 minūšu laiku atbloķētam Boost un 15 minūšu balsošanas laiku pirms tā. Izslēdziet balsošanu tikai beigās un iestatiet pauzi, kas ietver 19:35.
+Atstāj tās pašas 20:00 beigas, 15 minūšu laiku atbloķētam Boost un 15 minūšu balsošanas laiku pirms tā. Izslēdz balsošanu tikai beigās un norādi pauzi, kas ietver 19:35.
 
 Plkst. 19:35 balsošanai pirms Boost ir priekšroka pār pauzi, un tā tiecas uz 100 %. Pašu Boost izmanto atsevišķa darbība. Iepriekšējais balsošanas logs dod agrākiem cikliem iespēju palielināt redzamību.
 
 ### Tikai plānotā balsošana un noslēguma balsošana
 
-Ieplānojiet balsošanu 10 un 4 stundas pirms beigām. Ieslēdziet Tikai plānotā balsošana.
+Ieplāno balsošanu 10 un 4 stundas pirms beigām. Ieslēdz **Tikai plānotā balsošana**.
 
 Ārpus šiem logiem parastā un beigu loga balsošana gaida. Kad palikušas 10 minūtes un Pēdējās minūtes slieksnis ir 10 minūtes, noslēguma balsošana tomēr tiecas uz 100 %. Izņēmumi ir arī Flash un atļautā balsošana pirms Boost.
 
 ### Redzamības papildināšana ap beigu loga sākumu
 
-Izaicinājums beidzas 20:00. Izvēlieties:
+Izaicinājums beidzas 20:00. Norādi šādas vērtības:
 
 - Parasto slieksni 80 % un parasto mērķi 95 %.
 - Beigu loga ilgumu 1 stunda.
@@ -138,15 +138,15 @@ Plkst. 19:50 desmit minūšu noslēguma balsošana aizstāj abus pārus un tieca
 
 ### Plānotais logs un papildināšana pirms beigu loga
 
-Iepriekšējam piemēram pievienojiet plānoto balsošanas logu no 18:30 līdz 19:30.
+Iepriekšējam piemēram pievieno plānoto balsošanas logu no 18:30 līdz 19:30.
 
 Plkst. 19:05 pie 70 % priekšroka ir plānotajai balsošanai, kas tiecas uz 100 %. Papildināšana ap beigu loga sākumu tiektos uz 95 %, bet tai ir zemāka prioritāte.
 
 ## Balsošana pēc jauna foto parādīšanās
 
-Atveriet **Uzstādījumi → Pamata → Vispārīgi**, ieslēdziet **Balsot par jaunu foto** un nospiediet **Saglabāt**. Tikai vienam izaicinājumam paredzētu izvēli norādiet tā kartītes zobrata uzstādījumos.
+Atver **Uzstādījumi → Pamata → Vispārīgi**, ieslēdz **Balsot par jaunu foto** un nospied **Saglabāt**. Ja izvēle paredzēta tikai vienam izaicinājumam, norādi to šī izaicinājuma kartītes zobrata uzstādījumos.
 
-**Balsot par jaunu foto** pēc noklusējuma ir izslēgts. Ja to ieslēdz, jauns foto var izraisīt balsošanu arī tad, ja redzamība ir starp uzvarējušā noteikuma slieksni un tā augstāko mērķi.
+**Balsot par jaunu foto** pēc noklusējuma ir izslēgts. Ja to ieslēdz, jauns foto var izraisīt balsošanu arī tad, ja redzamība ir starp piemērojamā noteikuma slieksni un tā augstāko mērķi.
 
 Ja slieksnis ir 80 % un mērķis ir 95 %:
 
@@ -166,13 +166,13 @@ Automātiski iesniegtu foto var pamanīt tajā pašā ciklā. Tas vēl negarant�
 
 Scenāriji ir atsevišķi darbību plāni. Tie darbojas pirms iebūvētajām izaicinājuma darbībām un var tieši pieprasīt balsošanu vai mainīt aktīvos uzstādījumus. Fāzes uzstādījumiem ir augstākā prioritāte, arī pār izaicinājuma manuālo vērtību. Tikai manuāli tomēr neļauj scenārijam darboties.
 
-Pirms šo iespēju apvienošanas ar laika plānu izlasiet [Misijas un balvas](LV-Missions-and-Rewards) un [Scenāriji](LV-Scenarios).
+Pirms apvieno šīs iespējas ar laika plānu, izlasi [Misijas un balvas](LV-Missions-and-Rewards) un [Scenāriji](LV-Scenarios).
 
 ## Kad notiek nākamā pārbaude
 
-Pārbaudes biežumu mainiet sadaļā **Uzstādījumi → Lietotnes uzstādījumi**. **Pēdējās minūtes pārbaudes biežums** ir sadaļā **Laika noteikumi → Pēdējā minūte**. Pēc izmaiņām nospiediet **Saglabāt**.
+Pārbaudes biežumu maini sadaļā **Uzstādījumi → Lietotnes uzstādījumi**. **Pēdējās minūtes pārbaudes biežums** ir sadaļā **Laika noteikumi → Pēdējā minūte**. Pēc izmaiņām nospied **Saglabāt**.
 
-Parastajām pārbaudēm lietotne izvēlas nejaušu intervālu starp pārbaudes biežuma laukiem **Min** un **Max**. Abu noklusējums ir 3 minūtes, tāpēc intervāls ir nemainīgs. To skaita no iepriekšējā cikla sākuma, nepieskaitot visu darba ilgumu vēlreiz.
+Parastajām pārbaudēm lietotne nejauši izvēlas intervālu starp laukos **Min** un **Max** norādītajām vērtībām. Abu noklusējums ir 3 minūtes, tāpēc intervāls ir nemainīgs. Laiku skaita no iepriekšējā cikla sākuma, tāpēc cikla darba ilgumu nepieskaita vēlreiz.
 
 Lietotne var ieplānot agrāku pārbaudi, tuvojoties svarīgam brīdim:
 
@@ -189,7 +189,7 @@ Noslēguma periodā lietotne izmanto **Pēdējās minūtes pārbaudes biežumu**
 
 Pēc ieilguša cikla joprojām ir vismaz 5 sekunžu pauze. Ja izaicinājumu ielāde neizdodas, nākamā parastā gaidīšana nepārsniedz 30 sekundes. Šie nosacījumi neatjauno pazudušu tīkla savienojumu.
 
-Balsošanas pauze neaptur pārbaudes. Uzmanība joprojām vajadzīga citiem izaicinājumiem un darbībām ar termiņu. Pauzes beigām nav atsevišķas tūlītējas pārbaudes; balsošana atsākas nākamā piemērotā cikla laikā.
+Balsošanas pauze neaptur pārbaudes. Lietotnei joprojām jāpārbauda citi izaicinājumi un darbības ar termiņu. Pauzes beigām nav atsevišķas tūlītējas pārbaudes; balsošana atsākas nākamajā piemērotajā ciklā.
 
 Flash pats neieslēdz noslēguma pārbaudes biežumu. Citas ieslēgtās darbības joprojām var ietekmēt nākamās pārbaudes laiku.
 
@@ -197,11 +197,11 @@ Flash pats neieslēdz noslēguma pārbaudes biežumu. Citas ieslēgtās darbība
 
 Ikdienas `HH:MM` laiki izmanto **Laika joslu** lietotnes uzstādījumos, kas var atšķirties no ierīces vietējās joslas. Relatīvie laiki, piemēram, 4 stundas pirms beigām, seko izaicinājuma termiņam.
 
-Plānotā balsošana uztur redzamību visa loga laikā. Tā nav viena iegaumēta balsošanas darbība. Ja lietotni atsāk loga laikā, tā var turpināt balsot. Ja viss logs jau pagājis, to neatkārto. Pāreja uz vasaras vai ziemas laiku var mainīt ikdienas notikuma faktisko brīdi.
+Plānotā balsošana uztur redzamību visa loga laikā. Tā nav tikai viena iepriekš ieplānota balsošanas reize. Ja lietotne atsāk darbu, kamēr logs vēl ir spēkā, tā var turpināt balsot. Ja viss logs jau pagājis, to neatkārto. Pāreja uz vasaras vai ziemas laiku var mainīt ikdienas notikuma faktisko brīdi.
 
-Laika plānam vajag darbojošos instanci. Miega režīmā dators nevar balsot. Darbvirsmas balsošanas loga vai tīmekļa balsošanas cilnes aizvēršana aptur tās ciklu. Android fona pakalpojums darbojas citādi, un tam svarīgas ierīces atļaujas un akumulatora ierobežojumi.
+Lai lietotne ievērotu laika plānu, tai jādarbojas. Miega režīmā dators nevar balsot. Aizverot darbvirsmas balsošanas logu vai tīmekļa balsošanas cilni, tās cikls apstājas. Android fona pakalpojums darbojas citādi; tam svarīgas ierīces atļaujas un akumulatora ierobežojumi.
 
-Darbvirsmas Boost pirms miega ir mēģinājums izmantot Boost pirms aizmigšanas, nevis balsošana miega laikā. Skatiet [Boost](LV-Boost) un [Darbvirsma, Android un tīmeklis](LV-Desktop-Android-and-Web).
+Darbvirsmas **Boost pirms miega** mēģina izmantot Boost pirms datora aizmigšanas. Tā nenodrošina balsošanu miega laikā. Izlasi [Boost](LV-Boost) un [Darbvirsma, Android un tīmeklis](LV-Desktop-Android-and-Web).
 
 ## Saistītās lapas
 

@@ -2,7 +2,7 @@
 
 These guides explain the app's screens and controls. Start with Getting started, then use the reference pages for individual settings. Each topic has a link to the same page in the other language. Read [version coverage](Home#version-coverage) before comparing releases.
 
-Pamācības izskaidro lietotnes logus un vadīklas. Sāciet ar Darba sākšanu, pēc tam meklējiet konkrētus uzstādījumus uzziņu lapās. Katrā tēmas lapā ir saite uz to pašu tēmu otrā valodā. Salīdzinot laidienus, ņemiet vērā [versiju tvērumu](Home#versiju-tvērums).
+Pamācības izskaidro lietotnes logus un pogas. Sāc ar Darba sākšanu, pēc tam meklē konkrētus uzstādījumus uzziņu lapās. Katrā tēmas lapā ir saite uz to pašu tēmu otrā valodā. Salīdzinot laidienus, izlasi, [kuras versijas apraksta pamācība](Home#versiju-tvērums).
 
 ## English
 

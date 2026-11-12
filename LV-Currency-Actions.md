@@ -2,9 +2,9 @@
 
 [Home](Home) · [English](EN-Currency-Actions)
 
-Atslēgas atbloķē Boost, apmaiņas aizstāj iesniegtus foto, uzpildes atjauno redzamību, bet monētas var atvērt maksas izaicinājumus. Katrai valūtai ir savs atlikums. Pieejama Boost un iegūta Turbo izmantošana netērē uzpildi.
+Atslēgas atbloķē Boost, apmaiņas aizstāj iesniegtus foto, bet uzpildes atjauno redzamību. Lai pievienotos dažiem izaicinājumiem, jāiztērē monētas. Katram resursam ir savs atlikums. Pieejama Boost un iegūta Turbo izmantošana netērē uzpildi.
 
-Lapa attiecas uz **1.15.8-beta.0**. Stabilajā **1.15.7** versijā darbība var atšķirties. Projekts ir neatkarīgs. Tas nav saistīts ar GuruShots, un GuruShots to neatbalsta un nesponsorē. Automatizācija var izraisīt konta ierobežošanu vai darbības apturēšanu. Darbini vienu balsošanas instanci.
+Lapa attiecas uz **1.15.8-beta.0**. Stabilajā **1.15.7** versijā darbība var atšķirties. Projekts ir neatkarīgs. Tas nav saistīts ar GuruShots, un GuruShots to neatbalsta un nesponsorē. Automatizācija var izraisīt konta ierobežošanu vai darbības apturēšanu. Vienam kontam vienlaikus ļauj balsot tikai vienai lietotnei.
 
 ## Pārbaudi atlikumus pirms tēriņiem
 
@@ -12,17 +12,17 @@ Pirms tēriņiem galvenajā logā apskati atslēgu, apmaiņu, uzpilžu un monēt
 
 Nenolasāms atlikums nenozīmē ne nulli, ne atļauju tērēt. Automātiskā darbība tiek atteikta, ja vajadzīgo atlikumu nevar noteikt.
 
-Automātiskie atslēgu, apmaiņu un redzamības uzpilžu noteikumi pēc noklusējuma ir izslēgti. Atver **Uzstādījumi → Pamata → Atslēgas, apmaiņas un uzpildes**, pārskati slēdžus, nosacījumus, limitus un rezerves, tad nospied **Saglabāt**. Misiju uzpildes un scenāriju darbības ir atsevišķi iespējamie tēriņu ceļi. Maksas pievienošanai ir savi monētu limiti.
+Automātiskie atslēgu, apmaiņu un redzamības uzpilžu noteikumi pēc noklusējuma ir izslēgti. Atver **Uzstādījumi → Pamata → Atslēgas, apmaiņas un uzpildes**, pārskati slēdžus, nosacījumus, limitus un rezerves, tad nospied **Saglabāt**. Resursus var tērēt arī misiju uzpildes un scenāriju darbības. Pievienojoties ar monētām, jāievēro atsevišķi monētu limiti.
 
 ## Atbloķē Boost ar atslēgu
 
 Atslēga var atbloķēt bloķētu vai nokavētu Boost, ja GuruShots piedāvā šo darbību.
 
-Atbloķēšana pati neizmanto Boost foto. Parastā automātiskā izmantošana joprojām ir atkarīga no automātiskās Boost izmantošanas un ar atslēgu atbloķētā Boost laika. Ja šis laiks ir 0, attiecīgais automātiskais ceļš atbloķēto Boost neizmanto.
+Atbloķēšana pati neizmanto Boost foto. Parastā automātiskā izmantošana joprojām ir atkarīga no automātiskās Boost izmantošanas un ar atslēgu atbloķētā Boost laika. Vērtība 0 izslēdz Boost automātisku izmantošanu pēc šī laika nosacījuma.
 
 Manuālai atbloķēšanai apskati izaicinājuma atslēgas darbību un apstiprini tēriņu. Automātiskai izmantošanai papildus jāizpildās laika noteikumam un jāpaliek atslēgu rezervei.
 
-Piemēram, saglabā divu atslēgu rezervi un atļauj automātisku izmantošanu tuvu beigām. Ja ir trīs atslēgas, vienu var iztērēt. Ja ir divas, automātiskā darbība gaida. Manuāla darbība var pārsniegt šo rezervi.
+Piemēram, saglabā divu atslēgu rezervi un atļauj automātisku izmantošanu tuvu beigām. Ja ir trīs atslēgas, vienu var iztērēt. Ja ir divas, automātiskā darbība gaida. Manuāla darbība var samazināt atlikumu zem šīs rezerves.
 
 ## Apmaini iesniegtu foto
 
@@ -44,13 +44,13 @@ Kartīte var piedāvāt atgriezt reģistrēto sākotnējo foto. Tas tērē vēl 
 
 Apmaiņas atmiņa nav rezervācija. Izņemtais foto var kļūt nepieejams. Pirms apstiprināšanas pārbaudi gan izņemamo, gan ievietojamo foto.
 
-Scenāriju apmaiņas atšķiras no parastās automātiskās apmaiņas. Scenārijs var atcerēties izņemto foto ar nosaukumu un vēlāk to skaidri pieprasīt. Scenārijs atsakās apmainīt Guru izvēlētu mērķi tikai tad, ja atlasītājam ieslēgta foto ar Boost vai Turbo izlaišana. Atlasei pēc vietas vai atmiņas šīs iespējas nav.
+Scenāriju apmaiņas atšķiras no parastās automātiskās apmaiņas. Scenārijs var saglabāt izņemto foto ar nosaukumu un vēlāk pieprasīt tieši to. Tas atsakās apmainīt Guru izvēlētu foto tikai tad, ja foto atlasei ieslēgta foto ar Boost vai Turbo izlaišana. Izvēloties foto pēc vietas vai saglabātā nosaukuma, šīs iespējas nav.
 
 ## Izmanto uzpildi redzamībai
 
 Uzpilde palielina redzamību līdz 100 %. Tā neiesniedz foto un nepievieno iesnieguma vietu.
 
-Manuālu uzpildi var izmantot, kad izaicinājums to atļauj. Automātiskais redzamības noteikums ir izvēlīgāks:
+Manuāli uzpildi var izmantot, kad izaicinājums to atļauj. Automātiskai uzpildei pēc redzamības noteikuma jāizpildās arī šiem nosacījumiem:
 
 1. Slēdzim un laika nosacījumiem jāatļauj darbība.
 2. Redzamībai jābūt zem norādītā sliekšņa.
@@ -59,15 +59,15 @@ Manuālu uzpildi var izmantot, kad izaicinājums to atļauj. Automātiskais redz
 
 Piemēram, ja slieksnis ir 50 % un redzamība 40 %, uzpilde nav vajadzīga, ja balsošana var sasniegt 65 %. Tā var būt vajadzīga, ja nolasāmi balsošanas dati rāda, ka 50 % sasniegt nevar.
 
-Neizdevies vai nenolasāms balsojamo foto pieprasījums nav pierādījums, ka balsošana nepalīdzēs. Automātiskā uzpilde uz šāda pieņēmuma pamata netērē.
+Ja neizdodas saņemt vai nolasīt foto, par kuriem var balsot, tas nepierāda, ka balsošana nepalīdzēs. Lietotne uz šāda pieņēmuma pamata automātiski neizmanto uzpildi.
 
-Misiju uzpildēm apzināti ir cits noteikums. Tās var tērēt zem 100 %, lai virzītu misiju, arī tad, ja balsošana palīdzētu. Scenāriju uzpildes pakļaujas plāna nosacījumiem un tēriņu limitiem.
+Misiju uzpildēm ir cits noteikums. Tās var izmantot, kamēr redzamība ir zem 100 %, lai palielinātu misijas progresu, arī tad, ja palīdzētu balsošana. Scenāriju uzpildes ievēro plāna nosacījumus un tēriņu limitus.
 
 ## Izproti laikus un rezerves
 
 ![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/currency.png)
 
-Katrai automātiskajai valūtas darbībai jāizpildās visiem nenulles laika nosacījumiem:
+Katrai automātiskajai resursu izmantošanas darbībai jāizpildās visiem laika nosacījumiem, kuru vērtība nav nulle:
 
 - kopš sākuma pagājis pietiekams laiks;
 - līdz beigām atlicis ne vairāk par norādīto laiku;
@@ -81,7 +81,7 @@ Automātiskā skaita limits nav visa konta budžets. Apmaiņu un uzpilžu limiti
 
 ## Skaita uzskaite un neskaidri iznākumi
 
-Ja serveris dod apmaiņu vēsturi, izaicinājuma maksimālais apmaiņu skaits ņem vērā šo vēsturi, arī manuālās apmaiņas. Ja vēstures nav, vietējā uzskaite skaita tikai lietotnes parastās automātiskās apmaiņas. Manuālās un scenāriju apmaiņas šajā uzskaitē neietilpst.
+Ja serveris sniedz apmaiņu vēsturi, izaicinājuma apmaiņu limitā ieskaita arī tajā redzamās manuālās apmaiņas. Ja vēstures nav, lietotne savā uzskaitē skaita tikai parastās automātiskās apmaiņas. Manuālās un scenāriju apmaiņas šajā uzskaitē neietilpst.
 
 Izaicinājuma automātisko redzamības uzpilžu limits skaita tikai parastās automātiskās uzpildes. Tas neierobežo misiju un scenāriju uzpildes.
 
@@ -93,7 +93,7 @@ Pirms neskaidras manuālas darbības atkārtošanas pārbaudi GuruShots. Kļūda
 
 Atver izaicinājuma kartīti, lai redzētu foto darbības. Pogas parādās tikai tad, ja izaicinājums piedāvā attiecīgo darbību un lietotnei pietiek informācijas tās piedāvāšanai.
 
-### Atbloķē vai uzpildi redzamību
+### Atbloķē Boost vai uzpildi redzamību
 
 1. Atslēgas izmantošanai nospied **Atbloķēt**. Uzpildei nospied **Uzpildīt redzamību**.
 2. Izlasi apstiprinājumu, pārbaudot tērējamo resursu un pieejamo atlikumu.
@@ -109,13 +109,13 @@ Atbloķēšana tērē atslēgu, bet neizmanto Boost. Redzamības uzpilde tērē 
 3. Izvēles logā ielādē vai meklē foto, izvēlies vienu un nospied **Izmantot šo foto**.
 4. Pārbaudi pašreizējo un jauno foto un resursa brīdinājumu, tad apstiprini apmaiņu.
 
-Piemēram, trešā iesnieguma aizstāšanai atver Apmainīt pie trešā foto. Automātiskās vietas uzstādījums šim nolūkam nav jāmaina. Aizvietotāja izvēle vēl nav tēriņš; to atļauj apstiprinājums.
+Piemēram, lai aizstātu trešo iesniegumu, pie trešā foto nospied **Apmainīt**. Šim nolūkam nav jāmaina automātiskās apmaiņas vietas uzstādījums. Jaunā foto izvēle vēl netērē apmaiņu; tēriņu atļauj apstiprinājums.
 
 ### Atgriez saglabāto sākotnējo foto
 
 Ja pie pašreizējā aizvietotāja piedāvāta **Apmainīt atpakaļ**, nospied to un pārskati sākotnējo foto un izmaksas. Apstiprini tikai pēc abu foto pārbaudes. Tas izmanto vēl vienu apmaiņu. Piedāvājums negarantē, ka sākotnējais foto joprojām drīkst piedalīties.
 
-Pieejamam Boost vai iegūtam Turbo izmanto **🚀 Boost** vai **⚡ Turbo** pie vajadzīgā foto. Šīs darbības izmanto izaicinājuma iespēju, nevis atbloķē to ar atslēgu vai samaksā par pievienošanos. Monētu maksājumi un to atkopšana aprakstīti lapā [Pievienošanās izaicinājumiem](LV-Joining-Challenges).
+Lai izmantotu pieejamu Boost vai iegūtu Turbo, pie vajadzīgā foto nospied **🚀 Boost** vai **⚡ Turbo**. Šīs darbības neizmanto atslēgu vai monētas. Par pievienošanos ar monētām un rīcību nezināma rezultāta gadījumā lasi lapā [Pievienošanās izaicinājumiem](LV-Joining-Challenges).
 
 ## Saistītās lapas
 

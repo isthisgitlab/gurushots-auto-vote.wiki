@@ -4,19 +4,19 @@
 
 Šie uzstādījumi nosaka Boost un Turbo izmantošanas laiku, mērķa foto un jauna foto iesniegšanas mēģinājumus. Turbo iegūšana ir atsevišķa no izmantošanas, un atslēgas tērēšana ir atsevišķa no Boost izmantošanas.
 
-Šī pamācība apraksta pašreizējo izstrādes versiju. Pirms salīdzināšanas ar savu lietotni izlasiet [versiju tvērumu](Home#versiju-tvērums).
+Šī pamācība apraksta pašreizējo izstrādes versiju. Pirms salīdzini to ar savu lietotni, izlasi, [uz kurām versijām pamācība attiecas](Home#versiju-tvērums).
 
-## Tvērums un vērtību nozīme
+## Uz ko attiecas uzstādījumi un ko nozīmē vērtības
 
-Atveriet **Uzstādījumi → Pamata → Boost** vai **Uzstādījumi → Pamata → Turbo**. Vienam izaicinājumam atveriet tā paša uzstādījumus. Mainiet tālāk aprakstītos slēdžus un laukus, tad nospiediet **Saglabāt**. Automātiskiem cikliem galvenajā ekrānā nospiediet **Sākt automātisko balsošanu**.
+Atver **Uzstādījumi → Pamata → Boost** vai **Uzstādījumi → Pamata → Turbo**. Lai mainītu tikai vienu izaicinājumu, atver tā uzstādījumus. Maini tālāk aprakstītos slēdžus un laukus, tad nospied **Saglabāt**. Lai sāktu automātiskos ciklus, galvenajā ekrānā nospied **Sākt automātisko balsošanu**.
 
-Visiem tālāk aprakstītajiem Boost un Turbo uzstādījumiem ir globāli noklusējumi un izaicinājumu vērtības, izņemot **Spēlēt Snap bez vizuālā modeļa**, kas ir globāls.
+Visiem tālāk aprakstītajiem Boost un Turbo uzstādījumiem ir kopējas noklusējuma vērtības, ko var mainīt katram izaicinājumam. Izņēmums ir **Spēlēt Snap bez vizuālā modeļa** — tas attiecas uz visu lietotni.
 
-Izaicinājumā ar aktīvu scenāriju fāzes uzstādījumam ir augstākā prioritāte. Tālāk seko izaicinājuma tiešā vērtība, atbilstošo noteikumu un profila vērtības, globālais noklusējums un iebūvētais noklusējums.
+Izaicinājumā ar aktīvu scenāriju lietotne vispirms izmanto tā pašreizējās fāzes vērtību. Ja fāze vērtību nenosaka, tālākā secība ir: pašam izaicinājumam norādītā vērtība, atbilstošo noteikumu un profila vērtības, kopējais noklusējums un lietotnē iebūvētais noklusējums.
 
-Slēdžus ieslēdziet vai izslēdziet. Ilgumu ievadiet veselās stundās un minūtēs; minūšu laukā izmantojiet 0–59. Šīm ilguma vadīklām nav parādīts stundu maksimums. Pusstundai izvēlieties 0 stundas un 30 minūtes.
+Slēdžus ieslēdz vai izslēdz. Ilgumu ievadi stundās un minūtēs veselos skaitļos. Minūšu laukā izmanto 0–59. Stundu laukiem maksimālā vērtība nav parādīta. Pusstundai izvēlies 0 stundas un 30 minūtes.
 
-Laukos **Boost laiks**, **Boost laiks (atbloķēts ar atslēgu)** un **Turbo izmantošanas laiks** izvēlieties 0 stundas un 0 minūtes, lai izslēgtu attiecīgo parasto izmantošanu. Laukā **Gaidīt pirms Boost jaunam foto** šī pati izvēle noņem gaidīšanu. Redzamības mērķa nulle savukārt izmanto sliekšņa vērtību.
+Laukos **Boost laiks**, **Boost laiks (atbloķēts ar atslēgu)** un **Turbo izmantošanas laiks** izvēlies 0 stundas un 0 minūtes, lai izslēgtu attiecīgo parasto izmantošanu. Laukā **Gaidīt pirms Boost jaunam foto** šī pati izvēle noņem gaidīšanu. Savukārt redzamības mērķim norādīta nulle nozīmē, ka lietotne izmanto sliekšņa vērtību.
 
 ## Boost laiks un redzamības sagatavošana
 
@@ -24,11 +24,11 @@ Laukos **Boost laiks**, **Boost laiks (atbloķēts ar atslēgu)** un **Turbo izm
 
 | Uzstādījums | Noklusējums; robežas | Skaidrojums un piemērs |
 |---|---|---|
-| **Automātiski izmantot Boost** | Ieslēgts; slēdzis. | Atļauj pieejama Boost parasto automātisko izmantošanu. Tas neieslēdz atslēgu tērēšanu. Piemēram, atstājiet ieslēgtu, lai izmantotu bezmaksas Boost pirms tā derīguma beigām. |
-| **Boost laiks** | 1 stunda; veselas stundas un minūtes no nulles. | Izmanto paša Boost derīguma beigas. Ja tās ir 16:00, izvēlieties 0 stundas un 30 minūtes izmantošanai no 15:30. Abi lauki uz nulles izslēdz šo parasto ceļu. |
-| **Boost laiks (atbloķēts ar atslēgu)** | 0 stundas un 15 minūtes; veselas stundas un minūtes no nulles. | Jau atbloķētam Boost izmanto izaicinājuma beigas. Ja tās ir 20:00, izvēlieties 0 stundas un 30 minūtes izmantošanai no 19:30. Abi lauki uz nulles izslēdz parasto ceļu. Tas neatbloķē Boost. |
-| **Uzpildīt redzamību pirms Boost** | Izslēgts; slēdzis. | Ieslēdz balsošanu līdz 100 % pirms parastās Boost izmantošanas. Tā tērē balsis, nevis fill valūtu. Vajadzīga automātiskā Boost izmantošana, pieejams Boost un pozitīva attiecīgā veida laika vērtība. Piemēram, ieslēdziet redzamības sagatavošanai. |
-| **Cik laicīgi pirms Boost** | 15 minūtes; veselas minūtes 1–59. | Iepriekšējās balsošanas loga ilgums. Nulle nav atļauta. Piemēram, 15 minūtes pirms 15:00 Boost sākas 14:45 un beidzas tieši pirms 15:00. |
+| **Automātiski izmantot Boost** | Ieslēgts; slēdzis. | Atļauj pieejama Boost parasto automātisko izmantošanu. Tas neieslēdz atslēgu tērēšanu. Piemēram, atstāj ieslēgtu, lai izmantotu bezmaksas Boost pirms tā derīguma beigām. |
+| **Boost laiks** | 1 stunda; stundas un minūtes veselos skaitļos no nulles. | Laiku rēķina pirms paša Boost derīguma beigām. Ja Boost derīgs līdz 16:00, izvēlies 0 stundas un 30 minūtes, lai to varētu izmantot no 15:30. Ja abos laukos ir nulle, šis laika uzstādījums neizraisa automātisku Boost izmantošanu. |
+| **Boost laiks (atbloķēts ar atslēgu)** | 0 stundas un 15 minūtes; stundas un minūtes veselos skaitļos no nulles. | Jau atbloķētam Boost laiku rēķina pirms izaicinājuma beigām. Ja izaicinājums beidzas 20:00, izvēlies 0 stundas un 30 minūtes, lai Boost varētu izmantot no 19:30. Ja abos laukos ir nulle, šis laika uzstādījums neizraisa automātisku Boost izmantošanu. Šis uzstādījums pats neatbloķē Boost. |
+| **Uzpildīt redzamību pirms Boost** | Izslēgts; slēdzis. | Ieslēdz balsošanu līdz 100 % pirms parastās Boost izmantošanas. Tā palielina redzamību ar balsīm, nevis izmanto uzpildi. Jābūt ieslēgtam **Automātiski izmantot Boost**, Boost jābūt pieejamam, un attiecīgā veida laika vērtībai jābūt lielākai par nulli. Piemēram, ieslēdz, lai pirms Boost palielinātu redzamību. |
+| **Cik laicīgi pirms Boost** | 15 minūtes; veselas minūtes 1–59. | Nosaka, cik ilgi pirms Boost laika drīkst balsot redzamības palielināšanai. Nulle nav atļauta. Piemēram, ja norādītas 15 minūtes un Boost laiks ir 15:00, šis balsošanas periods sākas 14:45 un beidzas tieši pirms 15:00. |
 
 Abi Boost laika lauki seko dažādiem termiņiem. Viena mainīšana neaizstāj otru.
 
@@ -36,27 +36,27 @@ Balsošanai pirms Boost ir priekšroka pār balsošanas pauzi un tikai plānoto 
 
 ### Piemērs: vakarā izmantojams atbloķēts Boost
 
-Atveriet **Uzstādījumi → Pamata → Boost**. Izaicinājumam ar beigām 20:00 laukā **Boost laiks (atbloķēts ar atslēgu)** izvēlieties 0 stundas un 15 minūtes, ieslēdziet **Uzpildīt redzamību pirms Boost**, laukā **Cik laicīgi pirms Boost** atstājiet 15 un nospiediet **Saglabāt**.
+Atver **Uzstādījumi → Pamata → Boost**. Izaicinājumam, kas beidzas 20:00, laukā **Boost laiks (atbloķēts ar atslēgu)** izvēlies 0 stundas un 15 minūtes. Ieslēdz **Uzpildīt redzamību pirms Boost**. Laukā **Cik laicīgi pirms Boost** atstāj 15 un nospied **Saglabāt**.
 
-Kad Boost ir pieejams, balsošana var sagatavot redzamību no 19:30 līdz brīdim tieši pirms 19:45. Boost laiks pienāk 19:45. Atbloķējiet to atsevišķi, manuāli vai ar ieslēgtu atslēgas noteikumu. Ja tas vēl ir bloķēts, iepriekšējā sagatavošana nav aktīvs pieejama Boost logs.
+Ja Boost ir pieejams, balsošana var palielināt redzamību no 19:30 līdz brīdim tieši pirms 19:45. Boost izmantošanas laiks pienāk 19:45. Atbloķē Boost atsevišķi — manuāli vai ar ieslēgtu atslēgas izmantošanas noteikumu. Kamēr Boost ir bloķēts, šis balsošanas periods pirms tā izmantošanas nedarbojas.
 
 ## Boost mērķis un jauna foto iespējas
 
 | Uzstādījums | Noklusējums; robežas | Skaidrojums un piemērs |
 |---|---|---|
-| **Boost foto** | 1; vesels skaitlis 0–4. | Vēlamā foto vieta. `0` nozīmē pēdējo foto. Piemēram, 2 sāk izvēli ar otro foto; Turbo konflikts var likt izvēlēties citu derīgu foto. Derīgai Boost piespraudei ir priekšroka. |
-| **Boost jaunam iesniegtam foto** | Izslēgts; slēdzis. | Mēģina iesniegt jaunu foto, kad pienāk Boost laiks, arī ar izslēgtu parasto automātisko iesniegšanu. Vajadzīga brīva vieta un derīgs foto. Piemēram, saglabājiet tukšu vietu vēlākam Boost foto. |
-| **Boost jaunam iesniegtam foto tikai konflikta gadījumā** | Izslēgts; slēdzis. | Mēģina jaunu foto tikai tad, ja esošajiem traucē Turbo vai tā rezervācija. Piemēram, izmantojiet, ja vienīgais foto jau rezervēts Turbo. Vienmēr jauna foto iespējai ir priekšroka. |
-| **Iesniegt Boost piesprausto foto, kad pienāk Boost laiks** | Ieslēgts; slēdzis. | Var iesniegt trūkstošo Boost piesprausto foto, ja tas ir izvēlēto foto sarakstā un ir brīva vieta. Piemēram, saglabājiet to izvēlētajos foto un atstājiet vietu. Tas neapmaina citu foto. |
-| **Gaidīt pirms Boost jaunam foto** | 0 stundas un 3 minūtes; veselas stundas un minūtes no nulles. | Atliek Boost tikko pamanītam mērķim. Abi lauki uz nulles noņem gaidīšanu. Piemēram, 15:00 pamanīts foto var gaidīt līdz 15:03, ja vien līdz Boost termiņam tad nepaliktu mazāk nekā minūte. |
+| **Boost foto** | 1; vesels skaitlis 0–4. | Norāda, kuru iesniegto foto izvēlēties pēc kārtas. `0` nozīmē pēdējo foto. Piemēram, 2 sāk izvēli ar otro foto. Ja tam traucē Turbo, lietotne var izvēlēties citu derīgu foto. Ja Boost piespraustais foto ir derīgs, tam ir priekšroka. |
+| **Boost jaunam iesniegtam foto** | Izslēgts; slēdzis. | Mēģina iesniegt jaunu foto, kad pienāk Boost laiks, arī ar izslēgtu parasto automātisko iesniegšanu. Vajadzīga brīva vieta un derīgs foto. Piemēram, atstāj tukšu vietu vēlākam Boost foto. |
+| **Boost jaunam iesniegtam foto tikai konflikta gadījumā** | Izslēgts; slēdzis. | Mēģina iesniegt jaunu foto tikai tad, ja esošajiem foto traucē Turbo vai tā rezervācija. Piemēram, izmanto, ja vienīgais foto jau rezervēts Turbo. Ja ieslēgts arī **Boost jaunam iesniegtam foto**, tam ir priekšroka. |
+| **Iesniegt Boost piesprausto foto, kad pienāk Boost laiks** | Ieslēgts; slēdzis. | Var iesniegt trūkstošo Boost piesprausto foto, ja tas ir izvēlēto foto sarakstā un ir brīva vieta. Piemēram, paturi šo foto izvēlēto sarakstā un atstāj tam vietu. Šī iespēja neapmaina citu foto. |
+| **Gaidīt pirms Boost jaunam foto** | 0 stundas un 3 minūtes; stundas un minūtes veselos skaitļos no nulles. | Atliek Boost izmantošanu tikko pamanītam foto. Ja abos laukos ir nulle, gaidīšanas nav. Piemēram, 15:00 pamanītam foto Boost var gaidīt līdz 15:03, ja vien līdz Boost termiņam tad nepaliktu mazāk nekā minūte. |
 
-Derīgai paša Boost piespraudei ir priekšroka pār jauna foto iespējām. Ja piespraustā foto nav, Boost gaida, izņemot gadījumu, kad piespraustā foto iesniegšana var to pievienot. Boost piespraude foto ar Turbo nepārceļ Boost uz citu foto.
+Ja Boost piespraustais foto ir derīgs, tam ir priekšroka pār jauna foto iesniegšanas iespējām. Ja piespraustā foto izaicinājumā nav, Boost gaida. Izņēmums ir iespēja šo foto iesniegt, ja ieslēgts attiecīgais slēdzis. Ja Boost piespraustajam foto ir Turbo, lietotne tā vietā neizvēlas citu foto.
 
-Ja jauna foto mēģinājums nav iespējams, lietotne var izmantot derīgu esošo mērķi. Tā nevar izveidot papildu vietu vai izmantot Boost foto ar Turbo. Veiksmīgi iesniegtu gaidošo Boost foto atceras, kamēr darbojas gaidīšana.
+Ja jaunu foto nevar iesniegt, lietotne var izmantot Boost derīgam foto, kas jau ir izaicinājumā. Tā nevar izveidot papildu vietu vai izmantot Boost foto ar Turbo. Kamēr darbojas gaidīšana, lietotne atceras tai veiksmīgi iesniegto Boost foto.
 
 ### Piemērs: atsevišķi Boost un Turbo mērķi
 
-Piespraudiet pirmo foto Turbo un atstājiet tukšu vietu. Ieslēdziet Boost jauna foto iespēju tikai konflikta gadījumā. Ja, pienākot Boost laikam, neviens esošais foto to nevar saņemt, lietotne mēģina iesniegt vēl vienu.
+Piespraud pirmo foto Turbo un atstāj tukšu vietu. Ieslēdz **Boost jaunam iesniegtam foto tikai konflikta gadījumā**. Ja, pienākot Boost laikam, neviens esošais foto to nevar saņemt, lietotne mēģina iesniegt vēl vienu.
 
 Šim plānam vajag brīvu vietu un foto, kas atbilst izaicinājuma dalības prasībām. Viena foto izaicinājumā tas nevar izveidot otro vietu. Ja abi vajadzīgie foto jau iesniegti, tiešāka izvēle ir Boost un Turbo piespraust diviem dažādiem foto.
 
@@ -64,11 +64,11 @@ Piespraudiet pirmo foto Turbo un atstājiet tukšu vietu. Ieslēdziet Boost jaun
 
 | Uzstādījums | Noklusējums; robežas | Skaidrojums un piemērs |
 |---|---|---|
-| **Boost pirms miega** | Ieslēgts; slēdzis; katram izaicinājumam, darbojas datorā. | Automātiskās balsošanas laikā mēģina agrāk izmantot pieejamu Boost, kura laiks pienāktu 30 minūšu laikā. Piemēram, 20 minūšu attālu Boost var izmantot, kad liekat datoram aizmigt. |
+| **Boost pirms miega** | Ieslēgts; slēdzis; katram izaicinājumam, darbojas datorā. | Automātiskās balsošanas laikā mēģina agrāk izmantot pieejamu Boost, kura laiks pienāktu 30 minūšu laikā. Piemēram, Boost, kura laiks pienāktu pēc 20 minūtēm, lietotne var izmantot, kad datoru pārslēdz miega režīmā. |
 
-Miega mēģinājums neiesniedz jaunu foto un izlaiž parasto gaidīšanu jaunam foto. Piespraudes, konflikti un piemērojamā neskaidrības aizsardzība joprojām ir svarīgi. Tas ir mēģinājums, jo dators var zaudēt savienojumu pirms atbildes saņemšanas.
+Pirms datora miega lietotne neiesniedz jaunu foto un negaida parasto laiku pēc jauna foto pamanīšanas. Tā joprojām ievēro piespraudes, Boost un Turbo konfliktus un attiecīgo aizsardzību, ja foto atbilstība izaicinājuma tēmai nav skaidra. Lietotne mēģina izmantot Boost, taču dators var zaudēt savienojumu pirms atbildes saņemšanas.
 
-Izslēgšana nenoņem brīdinājumu par aizvēršanu, ja Boost laiks pienāk 60 minūšu laikā. Neviena no šīm iespējām nenodrošina turpmākus ciklus guļošā datorā.
+Izslēdzot šo iespēju, paliek brīdinājums par lietotnes aizvēršanu, ja Boost laiks pienāk 60 minūšu laikā. Neviena no šīm iespējām nenodrošina turpmākus ciklus, kamēr dators ir miega režīmā.
 
 ## Turbo iegūšana un izmantošana
 
@@ -76,35 +76,35 @@ Izslēgšana nenoņem brīdinājumu par aizvēršanu, ja Boost laiks pienāk 60 
 
 | Uzstādījums | Noklusējums; robežas | Skaidrojums un piemērs |
 |---|---|---|
-| **Automātiski iegūt Turbo** | Ieslēgts; slēdzis. | Spēlē atpazītu pieejamu spēli vai turpina to. Turbo izmantošanas laiks to neierobežo. Piemēram, iegūstiet pusdienlaikā un saglabājiet vēlākai izmantošanai. |
-| **Automātiski izmantot Turbo** | Izslēgts; slēdzis. | Ieslēdz iegūta Turbo parasto automātisko izmantošanu. Piemēram, ieslēdziet izmantošanai pēdējās 2 stundās. Iegūšana viena pati to neieslēdz. |
-| **Turbo izmantošanas laiks** | 2 stundas un 0 minūtes; veselas stundas un minūtes no nulles. | Izmanto laiku pirms izaicinājuma beigām. Ja tās ir 20:00, izvēlieties 1 stundu un 0 minūtes parastai izmantošanai no 19:00. Abi lauki uz nulles izslēdz šo ceļu. |
-| **Turbo foto** | 1; vesels skaitlis 0–4. | Vēlamā foto vieta; `0` nozīmē pēdējo. Piemēram, 2 sāk ar otro foto. Boost un aktīvas Boost rezervācijas var mainīt izvēli. Derīgai paša Turbo piespraudei ir priekšroka. |
-| **Turbo jaunam iesniegtam foto** | Izslēgts; slēdzis. | Mēģina iesniegt jaunu derīgu foto, kad pienāk Turbo laiks. Vajadzīga brīva vieta. Piemēram, saglabājiet vietu vēlākam Turbo foto bez parastās automātiskās iesniegšanas. |
-| **Turbo jaunam iesniegtam foto tikai konflikta gadījumā** | Izslēgts; slēdzis. | Mēģina jaunu foto tikai tad, ja esošajiem mērķiem traucē Boost vai tā rezervācija. Piemēram, izveidojiet otro mērķi, ja vienīgajam foto jau ir Boost. Vienmēr jauna foto iespējai ir priekšroka. |
-| **Spēlēt Snap bez vizuālā modeļa** | Izslēgts; slēdzis; globāls. | Ja nav izmantojama vizuālā modeļa, atļauj Snap atbildes bez tā: “Jā” foto jautājumiem un augstāko vērtējumu video. Piemēram, lite būves lietotājs var apzināti ieslēgt šo iespēju, nevis atstāt Snap neizspēlētu. Tā nepārbauda tēmas precizitāti. |
+| **Automātiski iegūt Turbo** | Ieslēgts; slēdzis. | Spēlē vai turpina pieejamu spēli, ko lietotne atpazīst. **Turbo izmantošanas laiks** iegūšanu neierobežo. Piemēram, iegūsti Turbo pusdienlaikā un paturi vēlākai izmantošanai. |
+| **Automātiski izmantot Turbo** | Izslēgts; slēdzis. | Ieslēdz iegūta Turbo parasto automātisko izmantošanu. Piemēram, ieslēdz, lai Turbo izmantotu pēdējās 2 stundās. Turbo iegūšana pati par sevi šo slēdzi neieslēdz. |
+| **Turbo izmantošanas laiks** | 2 stundas un 0 minūtes; stundas un minūtes veselos skaitļos no nulles. | Laiku rēķina pirms izaicinājuma beigām. Ja izaicinājums beidzas 20:00, izvēlies 1 stundu un 0 minūtes, lai parastā izmantošana būtu atļauta no 19:00. Ja abos laukos ir nulle, parastā izmantošana ir izslēgta. |
+| **Turbo foto** | 1; vesels skaitlis 0–4. | Norāda, kuru iesniegto foto izvēlēties pēc kārtas. `0` nozīmē pēdējo. Piemēram, 2 sāk ar otro foto. Boost un aktīvas Boost rezervācijas var mainīt izvēli. Ja Turbo piespraustais foto ir derīgs, tam ir priekšroka. |
+| **Turbo jaunam iesniegtam foto** | Izslēgts; slēdzis. | Mēģina iesniegt jaunu derīgu foto, kad pienāk Turbo laiks. Vajadzīga brīva vieta. Piemēram, atstāj vietu vēlākam Turbo foto arī tad, ja parastā automātiskā iesniegšana ir izslēgta. |
+| **Turbo jaunam iesniegtam foto tikai konflikta gadījumā** | Izslēgts; slēdzis. | Mēģina iesniegt jaunu foto tikai tad, ja esošajiem foto traucē Boost vai tā rezervācija. Piemēram, izmanto, ja vienīgajam foto jau ir Boost un vajadzīgs otrs foto Turbo izmantošanai. Ja ieslēgts arī **Turbo jaunam iesniegtam foto**, tam ir priekšroka. |
+| **Spēlēt Snap bez vizuālā modeļa** | Izslēgts; slēdzis; visai lietotnei. | Ja vizuālais modelis nav izmantojams, atļauj Snap atbildēt bez tā: “Jā” uz foto jautājumiem un ar augstāko vērtējumu video. Piemēram, lite versijas lietotājs var apzināti ieslēgt šo iespēju, lai Snap tiktu izspēlēts. Šādi lietotne nepārbauda atbilstību tēmai. |
 
-Turbo piespraude ir saistoša: ja foto nav, gaida; ja piespraustajam foto ir Boost, Turbo neizmanto. Turbo nav Boost piespraustā foto iesniegšanas iespējas vai gaidīšanas pēc jauna foto vecuma.
+Lietotne ievēro Turbo piespraudi: ja foto izaicinājumā nav, tā gaida. Ja piespraustajam foto ir Boost, lietotne Turbo neizmanto. Turbo nav iespējas iesniegt piesprausto foto, kāda ir Boost. Turbo arī negaida noteiktu laiku pēc jauna foto pamanīšanas.
 
 Android fona pakalpojums Snap nespēlē. Atverot lietotni, var rasties atsevišķa iespēja spēlēt pašā lietotnē. Automātiskie cikli parasti ierobežo atbildēšanu līdz vienai Snap spēlei ciklā. Neatbalstīta vai nepieejama spēle nekļūst spēlējama tikai tāpēc, ka pienācis izmantošanas laiks.
 
 ### Piemērs: iegūt agri un izmantot vēlu
 
-Atveriet **Uzstādījumi → Pamata → Turbo**. Atstājiet **Automātiski iegūt Turbo** ieslēgtu, ieslēdziet **Automātiski izmantot Turbo**, laukā **Turbo izmantošanas laiks** izvēlieties 2 stundas un 0 minūtes un nospiediet **Saglabāt**. Izaicinājumā ar beigām 20:00 pusdienlaikā iegūts Turbo gaida pēdējo divu stundu logu.
+Atver **Uzstādījumi → Pamata → Turbo**. Atstāj **Automātiski iegūt Turbo** ieslēgtu un ieslēdz **Automātiski izmantot Turbo**. Laukā **Turbo izmantošanas laiks** izvēlies 2 stundas un 0 minūtes un nospied **Saglabāt**. Izaicinājumā, kas beidzas 20:00, pusdienlaikā iegūts Turbo gaida pēdējās divas stundas.
 
-Ja ieslēgta arī Turbo saglabāšana misijām, iegūšana var gaidīt misiju vai brīdi stundu pirms izmantošanas loga. Šajā piemērā tas ir 17:00. Misijas iespēja ir globāla, pēc noklusējuma izslēgta un aprakstīta lapā [Misijas un balvas](LV-Missions-and-Rewards).
+Ja ieslēgta arī Turbo taupīšana misijām, lietotne var atlikt iegūšanu līdz misijai vai brīdim, kad līdz izmantošanas perioda sākumam palikusi stunda. Šajā piemērā tas ir 17:00. Šī misiju iespēja attiecas uz visu lietotni, pēc noklusējuma ir izslēgta un aprakstīta lapā [Misijas un balvas](LV-Missions-and-Rewards).
 
 ## Kopīgā tēmas atbilstības aizsardzība
 
-Lai atrastu **Saudzēt automātiski iesniegtos foto bez skaidras atbilstības**, atveriet **Uzstādījumi → Foto → Automātiskā iesniegšana**. Atstājiet slēdzi ieslēgtu tālāk aprakstītajai aizsardzībai vai izslēdziet šo konkrēto pārbaudi, tad nospiediet **Saglabāt**.
+Lai atrastu **Saudzēt automātiski iesniegtos foto bez skaidras atbilstības**, atver **Uzstādījumi → Foto → Automātiskā iesniegšana**. Atstāj slēdzi ieslēgtu, ja vēlies tālāk aprakstīto aizsardzību. Izslēdz to, ja nevēlies tieši šo pārbaudi. Nospied **Saglabāt**.
 
-| Uzstādījums | Noklusējums; robežas; tvērums | Skaidrojums un piemērs |
+| Uzstādījums | Noklusējums; robežas; uz ko attiecas | Skaidrojums un piemērs |
 |---|---|---|
-| **Saudzēt automātiski iesniegtos foto bez skaidras atbilstības** | Ieslēgts; slēdzis; globāls noklusējums ar izaicinājumu vērtībām. | Dažos gadījumos neizmanto Boost vai Turbo automātiski iesniegtam foto, kas varētu neatbilst izaicinājuma tēmai. Piemēram, parastā Turbo darbība var izlaist nepiespraustu foto ar apšaubāmu atbilstību, neizmantojot tam iegūto Turbo. |
+| **Saudzēt automātiski iesniegtos foto bez skaidras atbilstības** | Ieslēgts; slēdzis; kopējs noklusējums, ko var mainīt katram izaicinājumam. | Dažos gadījumos neizmanto Boost vai Turbo automātiski iesniegtam foto, kas varētu neatbilst izaicinājuma tēmai. Piemēram, parastā Turbo darbība var izlaist nepiespraustu foto ar apšaubāmu atbilstību, neizmantojot tam iegūto Turbo. |
 
-Šis uzstādījums attiecas uz iesniegtā foto atbilstību izaicinājuma tēmai. Tas nepasaka, vai iesniegšana ir izdevusies. Ja lietotne nevar apstiprināt iesniegšanu, pirms atkārtota mēģinājuma pārbaudiet izaicinājumu.
+Šis uzstādījums attiecas uz iesniegtā foto atbilstību izaicinājuma tēmai. Tas nepasaka, vai iesniegšana ir izdevusies. Ja lietotne nevar apstiprināt iesniegšanu, pirms atkārtota mēģinājuma pārbaudi izaicinājumu.
 
-Lietotne var uzskatīt automātiski iesniegtu foto par iespējami neatbilstošu tēmai, ja attēla pārbaude tēmu neapstiprina. Ja pārbaude nesniedz atbildi vai nav pieejama, lietotne salīdzina arī foto aprakstošo vārdu nozīmi un tēmas tagus ar izaicinājuma tēmu. Tas var notikt arī lite būvē. Šo aizsardzību nepiemēro foto, kurus izvēlējāties paši vai iesniedzāt manuāli.
+Lietotne var uzskatīt automātiski iesniegtu foto par iespējami neatbilstošu tēmai, ja attēla pārbaude atbilstību neapstiprina. Ja pārbaude nesniedz atbildi vai nav pieejama, lietotne ar izaicinājuma tēmu salīdzina arī foto aprakstošo vārdu nozīmi un tēmas tagus. Tas var notikt arī lite versijā. Šo aizsardzību nepiemēro foto, kurus izvēlējies pats vai iesniedzi manuāli.
 
 Abām darbībām izņēmumi atšķiras:
 
@@ -117,31 +117,31 @@ Abām darbībām izņēmumi atšķiras:
 
 ## Ārkārtas izņēmumi un nulles vērtības
 
-Atveriet **Uzstādījumi → Foto → Automātiskā iesniegšana → Ārkārtas iesniegšana** vai izaicinājuma paša uzstādījumus. Noklusējums ir 0 stundas un 5 minūtes pirms beigām. Izvēlieties veselas stundas un minūtes; abi lauki uz nulles izslēdz ārkārtas logu. Nospiediet **Saglabāt**. Stundu laukam nav parādīts maksimums.
+Atver **Uzstādījumi → Foto → Automātiskā iesniegšana → Ārkārtas iesniegšana** vai paša izaicinājuma uzstādījumus. Noklusējums ir 0 stundas un 5 minūtes pirms beigām. Izvēlies stundas un minūtes veselos skaitļos. Ja abos laukos ir nulle, ārkārtas periods ir izslēgts. Nospied **Saglabāt**. Stundu laukam maksimālā vērtība nav parādīta.
 
-Tā var iesniegt trūkstošos foto un izmantot pieejamu Boost vai iegūtu Turbo arī tad, ja parastās izmantošanas slēdzis ir izslēgts vai laiks ir nulle. Piemēram, izslēgta automātiskā Turbo izmantošana nesaglabā iegūto Turbo cauri ieslēgtam pēdējo 5 minūšu ārkārtas logam.
+Ārkārtas periodā lietotne var iesniegt trūkstošos foto un izmantot pieejamu Boost vai iegūtu Turbo arī tad, ja parastās izmantošanas slēdzis ir izslēgts vai laiks ir nulle. Piemēram, izslēgts **Automātiski izmantot Turbo** negarantē, ka iegūtais Turbo paliks neizmantots ieslēgtā pēdējo 5 minūšu ārkārtas periodā.
 
-Ārkārtas darbība joprojām nevar izmantot Boost un Turbo vienam foto vai pārcelt saistošu paša mērķa piespraudi. Tikai manuāli aptur arī automātiskās ārkārtas darbības.
+Arī ārkārtas periodā lietotne nevar izmantot Boost un Turbo vienam foto vai izvēlēties citu foto saistošas piespraudes vietā. **Tikai manuāli** aptur arī automātiskās ārkārtas darbības.
 
-Plānam bez automātiskas izmantošanas pārskatiet šos nosacījumus kopā:
+Ja nevēlies automātisku izmantošanu, pārskati šos nosacījumus kopā:
 
-1. Pēc vajadzības izslēdziet parastos Boost un Turbo izmantošanas slēdžus.
-2. Iestatiet ārkārtas iesniegšanu uz nulli, ja nevēlaties arī ārkārtas izmantošanu vai foto iesniegšanu.
-3. Pārbaudiet piešķirtajos scenārijos tiešas Boost, Turbo vai atbloķēšanas darbības.
+1. Pēc vajadzības izslēdz parastos Boost un Turbo izmantošanas slēdžus.
+2. Ārkārtas iesniegšanai norādi nulli, ja nevēlies arī ārkārtas izmantošanu vai foto iesniegšanu.
+3. Pārbaudi, vai piešķirtajos scenārijos nav tiešu Boost, Turbo vai atbloķēšanas darbību.
 
-Ja vēlaties biežākas pārbaudes visā ārkārtas logā, tas nedrīkst būt garāks par **Pēdējās minūtes slieksni**. Piemēram, 0 stundas un 5 minūtes ietilpst 10 minūšu noslēguma periodā.
+Ja vēlies biežākas pārbaudes visā ārkārtas periodā, tas nedrīkst būt garāks par laukā **Pēdējās minūtes slieksnis** norādīto ilgumu. Piemēram, 0 stundas un 5 minūtes ietilpst 10 minūšu noslēguma periodā.
 
 ## Misijas, manuālās darbības un tērēšana
 
-Abiem tālāk aprakstītajiem misiju slēdžiem atveriet **Uzstādījumi → Lietotnes uzstādījumi → Misijas**. Mainiet slēdzi un nospiediet **Saglabāt**.
+Abus tālāk aprakstītos misiju slēdžus meklē **Uzstādījumi → Lietotnes uzstādījumi → Misijas**. Maini slēdzi un nospied **Saglabāt**.
 
-Boost izmantošana misijām ir globāla un pēc noklusējuma izslēgta. Tā var agrāk izmantot pieejamu Boost bez jaunas atslēgas tērēšanas. Vajadzīga automātiskā Boost izmantošana un pozitīva attiecīgā Boost veida laika vērtība.
+Boost izmantošana misijām attiecas uz visu lietotni un pēc noklusējuma ir izslēgta. Tā var agrāk izmantot pieejamu Boost, netērējot jaunu atslēgu. Jābūt ieslēgtam **Automātiski izmantot Boost**, un attiecīgā Boost veida laika vērtībai jābūt lielākai par nulli.
 
-Turbo saglabāšana misijām ir globāla un pēc noklusējuma izslēgta. Tā atliek pieejamas Turbo spēles sākšanu, nevis ieslēdz automātisko izmantošanu.
+Turbo taupīšana misijām attiecas uz visu lietotni un pēc noklusējuma ir izslēgta. Tā atliek pieejamas Turbo spēles sākšanu. Tā neieslēdz automātisko Turbo izmantošanu.
 
-Atslēgu izmantošanai, foto apmaiņai un redzamības fill ir atsevišķi slēdži, laika nosacījumi un rezerves. Jauna foto iesniegšana netērē fill. Tieša manuālā tērēšana var apiet automātisko rezervju noteikumus.
+Atslēgu izmantošanai, foto apmaiņai un uzpilžu izmantošanai ir atsevišķi slēdži, laika nosacījumi un rezerves. Jauna foto iesniegšana neizmanto uzpildi. Tieši pieprasīts manuāls tēriņš var samazināt resursu atlikumu zem automātiskajām darbībām noteiktās rezerves.
 
-Manuālā izmantošana pieprasa resursu tagad, negaidot parasto automātisko laiku. Piespraude tikai izvēlas turpmāko foto. Pirms apstiprināšanas pārskatiet darbību un mērķi.
+Ar manuālo izmantošanu pieprasi resursu izmantot tagad, negaidot parasto automātiskās izmantošanas laiku. Piespraude tikai norāda foto turpmākai izmantošanai. Pirms apstiprini, pārbaudi darbību un izvēlēto foto.
 
 ## Saistītās lapas
 

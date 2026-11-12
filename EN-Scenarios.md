@@ -207,7 +207,7 @@ This plan does not promise a final-day Boost: the challenge can lack an eligible
 
 ## Example: remember a photo and return it later
 
-This example demonstrates memory and two paid swaps. It is a mechanism example, not a promise of a competitive advantage.
+This example demonstrates memory and two photo replacements. Each replacement spends one swap. It is a mechanism example, not a promise of a competitive advantage.
 
 1. Open **Settings → Scenarios → New scenario → Builder** and name the plan “Remember and return”. Create phases “Explore”, “Holding” and “Done”, starting in Explore.
 2. Set the scenario swap limit to 2 and the key and fill limits to 0.
@@ -277,7 +277,7 @@ Open the challenge card and inspect its scenario line. Open the card’s details
 
 A normal or completed plan has no general GUI progress-reset button. A missing scenario, phase or unfinished rule does not by itself expose one. A temporary Android loading failure offers no reset.
 
-A reset is not a refund or an undo. It can make completed rules and uncertain spends eligible again. If the app reports that the reset could not be saved, nothing was reset. For a temporary failed Android progress read, allow another read or reopen the app before deciding that reset is needed.
+A reset does not return spent resources or undo completed actions. It can make completed rules and uncertain spends eligible again. If the app reports that the reset could not be saved, nothing was reset. For a temporary failed Android progress read, allow another read or reopen the app before deciding that reset is needed.
 
 ## Related pages
 

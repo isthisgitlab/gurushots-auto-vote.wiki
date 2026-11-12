@@ -73,7 +73,7 @@ Submit Only is not a universal prohibition on other photos:
 
 - Manual **Join**, **+1** and **+N** can choose another photo.
 - **Emergency Submit** ignores it.
-- A paid join already charged can retry with an automatic photo, unless Manual Only prevents that automatic retry.
+- A join with a saved record of coin spending can retry with an automatic photo, unless Manual Only prevents that automatic retry.
 - Manual swap suggestions and **Pick photos… → Auto** can offer other photos.
 - Automatic swaps and scenario swaps using “best” do enforce the chosen-only restriction.
 

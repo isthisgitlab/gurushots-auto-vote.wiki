@@ -80,7 +80,7 @@ Chosen photos must still meet the challenge's entry requirements. **Submit Even 
 
 With chosen-only mode off, the app removes entered photos only from the challenge's own Chosen Photos list. When that list becomes empty, the app removes it and inheritance can resume. Inherited lists remain unchanged. With chosen-only mode on, the list stays and entered photos are skipped. A list does not reserve one photo for several challenges.
 
-**Submit Only Chosen Photos** limits selection only when an effective chosen list exists. Manual joining, the photo-add buttons, Emergency Submit, manual suggestions and a previously paid join's submission retry can use other photos. **Manual Only** still prevents automatic recovery submission. Automatic swaps and scenario actions selecting the best available photo respect chosen-only selection; a scenario that explicitly names a remembered photo uses that photo directly. Read the photo guide before relying on chosen-only mode to keep slots empty.
+**Submit Only Chosen Photos** limits selection only when an effective chosen list exists. Manual joining, the photo-add buttons, Emergency Submit and manual suggestions can use other photos. A submission retry for a join with a saved record of coin spending can also use other photos. **Manual Only** still prevents automatic recovery submission. Automatic swaps and scenario actions selecting the best available photo respect chosen-only selection; a scenario that explicitly names a remembered photo uses that photo directly. Read the photo guide before relying on chosen-only mode to keep slots empty.
 
 This protection concerns whether the photo appears to show the challenge subject. An image check that gives no answer does not confirm a match: the app can also compare the meaning of the words describing the photo and its subject tags with the challenge theme. It can therefore still treat a photo as possibly off-topic when the image check is unavailable, including in a lite build. Photos you chose yourself or submitted manually are exempt. If a submission itself has no confirmed result, check the challenge before trying again; this setting does not tell you whether it succeeded.
 
@@ -127,12 +127,14 @@ For mixed challenge lengths, 75% is often easier to reason about than a fixed af
 | Setting | Default and allowed values | Scope, purpose and example |
 |---|---|---|
 | Max Coins Per Challenge | 0; whole-number 0–1,000,000 coins | Per challenge. `0` permits free joins only. `20` permits joining a challenge costing up to 20 coins, subject to the cycle budget and balance. |
-| Coin Budget Per Cycle | 0; whole-number 0–1,000,000 coins | Global. `0` disables paid automatic joins. `40` caps one join pass at 40 coins. |
+| Coin Budget Per Cycle | 0; whole-number 0–1,000,000 coins | Global. `0` disables automatic joins that spend coins. `40` caps one join pass at 40 coins. |
 | Show upcoming challenges starting within | 24; whole hours 0–168; app-wide. | Open **Settings → Core → General**. Choose, for example, 48 to show challenges starting within two days. Zero shows only open challenges. Save, then open Discover. |
 
-Paid automatic joining needs both coin caps above zero. A cycle budget is not a lifetime spending limit. Manual confirmed joins use their own confirmation ceiling rather than these automatic caps.
+Automatic joining that spends coins needs both coin caps above zero. A cycle budget is not a lifetime spending limit. Manual confirmed joins use their own confirmation ceiling rather than these automatic caps.
 
-Before a fresh paid join, the app chooses a photo and rechecks the price. An unclear charge is remembered and reduces the remaining cycle budget like a confirmed charge. In Discover, **Retry submit** retries the photo without paying again while that payment record remains. Use **I wasn't charged** only after checking GuruShots and confirming no charge: removing the record can allow another payment. Unreadable payment information prevents a new automatic payment.
+Before a fresh join with coins, the app chooses a photo and rechecks the coin cost. The app records an attempt to spend coins when the outcome is unknown. It reduces the remaining cycle budget as for a confirmed spend.
+
+In Discover, **Retry submit** retries the photo without spending coins again while the saved spending record remains. Use **I wasn't charged** only after checking GuruShots and confirming that no coins were spent. Removing the record can allow another coin spend. If the app cannot read the spending records, it prevents new automatic coin spending.
 
 ## Two practical setups
 

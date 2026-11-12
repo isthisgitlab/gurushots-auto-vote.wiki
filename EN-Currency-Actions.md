@@ -2,7 +2,7 @@
 
 [Home](Home) · [Latviski](LV-Currency-Actions)
 
-Keys unlock Boost, swaps replace entered photos, fills restore exposure and coins can unlock paid joins. Each uses a different balance. Applying an available Boost and applying a won Turbo use those challenge powers, rather than a fill.
+Keys unlock Boost, swaps replace entered photos, fills restore exposure and coins can unlock challenges that require them for joining. Each uses a different balance. Applying an available Boost and applying a won Turbo use those challenge powers, rather than a fill.
 
 This page covers **1.15.8-beta.0**. Stable **1.15.7** can differ. The independent project is not affiliated with, endorsed or sponsored by GuruShots. Automation can cause account restrictions or suspension. Run one voting instance.
 
@@ -12,7 +12,7 @@ On the main screen, inspect the currency balances for keys, swaps, fills and coi
 
 An unreadable balance is not a balance of zero or permission to spend. Automatic spending refuses when it cannot establish the needed balance.
 
-Automatic key, swap and exposure-fill rules are off by default. Open **Settings → Core → Keys, Swaps & Fills** to review their switches, conditions, limits and reserves, then click **Save**. Mission fills and scenario actions are separate possible spending routes. Paid joining has separate coin caps.
+Automatic key, swap and exposure-fill rules are off by default. Open **Settings → Core → Keys, Swaps & Fills** to review their switches, conditions, limits and reserves, then click **Save**. Mission fills and scenario actions are separate possible spending routes. Joining with coins has separate coin caps.
 
 ## Unlock Boost with a key
 
@@ -115,7 +115,7 @@ For example, replacing the third entry means opening Swap beside the third photo
 
 If **Swap back** is offered beside the current replacement photo, click it to review the original and the cost. Confirm only after checking both photos. This uses another swap. The offer does not guarantee that the original is still eligible.
 
-To use an available Boost or won Turbo, use **🚀 Boost** or **⚡ Turbo** beside the intended photo. Those actions use the challenge’s power; they do not unlock it with a key or pay for joining. For coin payments and their recovery, see [Joining challenges](EN-Joining-Challenges).
+To use an available Boost or won Turbo, use **🚀 Boost** or **⚡ Turbo** beside the intended photo. Those actions use the challenge’s power. They do not unlock it with a key or spend coins for joining. For coin spending and recovery, see [Joining challenges](EN-Joining-Challenges).
 
 ## Related pages
 

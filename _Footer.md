@@ -4,6 +4,6 @@ GuruShots Auto Voter is an independent, unofficial project. GuruShots is not aff
 
 GuruShots Auto Voter ir neatkarīgs, neoficiāls projekts. Tas nav saistīts ar GuruShots, un GuruShots to nav apstiprinājis un nesponsorē. Automatizācija var izraisīt konta ierobežošanu vai apturēšanu. Konta drošība un darbību rezultāti netiek garantēti.
 
-Run one active voter. Keep credentials, logs and pairing links private. / Izmantojiet vienu aktīvu balsošanas instanci. Neizpaudiet piekļuves datus, žurnālus un savienošanas saites.
+Run one active voter. Keep credentials, logs and pairing links private. / Vienam kontam vienlaikus ļauj balsot tikai vienai lietotnei. Neizpaud piekļuves datus, žurnālus un savienošanas saites.
 
 Related / Saistītās lapas: [Troubleshooting and data](EN-Troubleshooting-and-Data) · [Problēmas un dati](LV-Troubleshooting-and-Data) · [Remote access](EN-Remote-Access) · [Attālā piekļuve](LV-Remote-Access)

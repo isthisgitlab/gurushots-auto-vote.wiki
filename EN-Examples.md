@@ -134,7 +134,7 @@ Goal: control the normal automatic photo pool.
 
 Expected: normal automatic join and submission use usable photos from that list. With ordered selection, the first usable chosen photo takes priority.
 
-Trade-offs: unavailable photos or a GuruShots refusal can leave no usable choice. This restriction needs an effective chosen-photo list; the switch alone does not create one. Emergency Submit and explicit manual actions have exceptions. Scenario actions naming a remembered photo also use that photo directly. A paid join with a retained payment record can retry submission using an automatic choice unless Manual Only is enabled. To stop all automatic work, use Manual Only instead.
+Trade-offs: unavailable photos or a GuruShots refusal can leave no usable choice. This restriction needs an effective chosen-photo list; the switch alone does not create one. Emergency Submit and explicit manual actions have exceptions. Scenario actions naming a remembered photo also use that photo directly. A join with a saved record of coin spending can retry submission using an automatic choice unless Manual Only is enabled. To stop all automatic work, use Manual Only instead.
 
 ## Stagger additional entries
 
@@ -149,22 +149,22 @@ Expected: ordinary auto-submit adds at most one photo per cycle. A late start ca
 
 In the same Auto-Submit group, Emergency Submit defaults to five minutes. It separately permits missing entries in that final window, even if Auto-Submit Missing Entries is off. It can relax normal selection restrictions and apply available Boost or won Turbo despite their ordinary auto-apply switches being off. To disable that emergency route, set Emergency Submit to zero hours and zero minutes, then click Save.
 
-## Put a limit on paid joining
+## Put a limit on joining with coins
 
-Goal: allow small paid joins while limiting each automatic join pass.
+Goal: allow joins that use a small number of coins while limiting each automatic join pass.
 
 1. Open the top-bar Settings cog → Entries → Auto Join.
 2. Enable Auto-Join Challenges. Set Max Coins Per Challenge to 20 and Coin Budget Per Cycle to 40.
 3. Review the type and challenge-tag filters. Click Save.
 4. Start automatic voting and check the join results and currency balance. Use Challenge Rules for the titles you choose. Settings on a joined challenge's card do not control when the app joins other challenges.
 
-Expected: a paid challenge must fit both its resolved per-challenge cap and the remaining cycle budget. Free challenges do not require a positive coin budget. A later cycle has a new cycle budget; 40 is not a daily or lifetime cap.
+Expected: a challenge's coin cost must fit both its resolved per-challenge cap and the remaining cycle budget. Free challenges do not require a positive coin budget. A later cycle has a new cycle budget; 40 is not a daily or lifetime cap.
 
-The app selects a usable photo and rechecks the price before a fresh charge. These checks do not guarantee an outcome. If a payment answer is unknown, check GuruShots before clearing its payment record. Clearing it can permit a second charge.
+The app selects a usable photo and rechecks the coin cost before attempting to spend coins. These checks do not guarantee an outcome. If the spending outcome is unknown, check GuruShots before clearing the saved spending record. Clearing it can permit the app to spend coins again.
 
-For a manual paid join, open Discover and select Join on the intended challenge. Read the displayed coin cost and expected balance before confirming. Cancel if the price is not acceptable. Free joins act immediately; manual paid confirmation is separate from the automatic cycle budget.
+For a manual join with coins, open Discover and select Join on the intended challenge. Read the displayed coin cost and expected balance before confirming. Cancel if the coin cost is not acceptable. Free joins act immediately. Manual confirmation of coin spending is separate from the automatic cycle budget.
 
-If a charge has no confirmed answer, it still reduces that cycle's remaining budget. Keep its payment record while checking GuruShots. A retry with that record retained attempts photo submission without paying again. Only use I wasn't charged after verifying that no coins were taken; clearing the record can permit another charge.
+A new attempt to spend coins with an unknown outcome still reduces that cycle's remaining budget. Keep its spending record while checking GuruShots. A retry with that record retained attempts photo submission without spending coins again. Only use **I wasn't charged** after verifying that no coins were taken. Clearing the record can permit the app to spend coins again.
 
 ## Preserve currency reserves
 

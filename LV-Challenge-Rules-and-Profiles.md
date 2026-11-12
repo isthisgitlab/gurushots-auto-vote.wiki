@@ -2,13 +2,13 @@
 
 [Home](Home) · [English](EN-Challenge-Rules-and-Profiles)
 
-Profils glabā atkārtoti izmantojamus uzstādījumus. Izaicinājuma noteikums nosaka, kuri izaicinājumi tos vai pašu profilu manto. Nosaukuma un grupas nosacījumi var atpazīt arī nākamo izaicinājuma atkārtojumu ar citu identifikatoru.
+Profilā vari saglabāt uzstādījumus, ko izmantot atkārtoti. Izaicinājuma noteikums nosaka, kuriem izaicinājumiem izmantot šos uzstādījumus vai izvēlēto profilu. Nosaukuma un grupas nosacījumi var atpazīt arī nākamo tāda paša izaicinājuma atkārtojumu ar citu identifikatoru.
 
-Lapa attiecas uz **1.15.8-beta.0**. Stabilajā **1.15.7** versijā darbība var atšķirties. Projekts ir neatkarīgs. Tas nav saistīts ar GuruShots, un GuruShots to neatbalsta un nesponsorē. Automatizācija var izraisīt konta ierobežošanu vai darbības apturēšanu. Darbini vienu balsošanas instanci.
+Lapa attiecas uz **1.15.8-beta.0**. Stabilajā **1.15.7** versijā darbība var atšķirties. Projekts ir neatkarīgs. Tas nav saistīts ar GuruShots, un GuruShots to neatbalsta un nesponsorē. Automatizācija var izraisīt konta ierobežošanu vai darbības apturēšanu. Vienam kontam vienlaikus ļauj balsot tikai vienai lietotnei.
 
-## Izproti uzstādījumu slāņus
+## Kuriem uzstādījumiem ir priekšroka
 
-Jau pievienotam izaicinājumam uzvar pirmais slānis, kurā attiecīgā vērtība ir norādīta:
+Jau pievienotam izaicinājumam katru vērtību nosaka pirmais avots šajā secībā, kurā tā ir norādīta:
 
 1. Aktīvā scenārija fāze.
 2. Paša izaicinājuma skaidri norādīts uzstādījums.
@@ -18,9 +18,9 @@ Jau pievienotam izaicinājumam uzvar pirmais slānis, kurā attiecīgā vērtīb
 
 Fāze nepārraksta paša scenārija piešķiršanu. Fāzē nedrīkst norādīt Scenāriju vai Tikai manuāli.
 
-Noteikumi nosaka katru vērtību atsevišķi. Viens var piegādāt redzamību, bet cits automātisko iesniegšanu. Noteikuma tiešā vērtība tiek apskatīta pirms tā izvēlētā profila vērtības.
+Noteikumi nosaka katru vērtību atsevišķi. Viens var noteikt redzamību, bet cits automātisko iesniegšanu. Ja vērtība norādīta pašā noteikumā, tai ir priekšroka pār tā izvēlētā profila vērtību.
 
-Tiek mantots tikai viens atbilstošais profils: tas, kuru norāda pirmais atbilstošais noteikums ar piemērojamu profilu. Vēlāki noteikumi vēl var piegādāt tiešās vērtības, kas nav noteiktas agrāk.
+Lietotne izmanto tikai vienu no atbilstošo noteikumu profiliem: to, kuru norāda pirmais atbilstošais noteikums ar piemērojamu profilu. Vēlāki noteikumi vēl var noteikt pašos noteikumos norādītās vērtības, kas nav noteiktas agrāk.
 
 Tikai manuāli un Scenārijs ir atsevišķu izaicinājumu izvēles, nevis kopēji noklusējumi. Ja izaicinājumam, noteikumam vai profilam nav attiecīgas izvēles, Tikai manuāli ir izslēgts un scenārijs nav izvēlēts.
 
@@ -41,7 +41,7 @@ Visām aizpildītajām nosacījumu grupām jāatbilst. Nosaukumu varianti un bei
 
 Ja nav sākuma vai beigu datu, ilguma nosacījums neatbilst. Ja nav beigu laika, laika nosacījums neatbilst. Noteikums bez nosacījumiem neatbilst nekam.
 
-Noteikuma nosaukums ir tikai attēlošanai. Nosaucot noteikumu “Putni”, tas nesāk atpazīt putnus. Noteikums, kurā ir tikai nosaukums, saglabājot tiek atmests.
+Noteikuma nosaukums palīdz to atpazīt sarakstā. Nosaucot noteikumu “Putni”, tas nesāk atpazīt putnus. Ja noteikumam ir tikai nosaukums, lietotne saglabājot to atmet.
 
 ## Pievieno un rediģē noteikumu
 
@@ -50,13 +50,13 @@ Noteikuma nosaukums ir tikai attēlošanai. Nosaucot noteikumu “Putni”, tas 
 1. Atver zobratu **Uzstādījumi → Izaicinājumu noteikumi** un pievieno jaunu noteikumu.
 2. Piešķir saprotamu nosaukumu, piemēram, “Garās izstādes”.
 3. Aizpildi nosacījumus.
-4. Izvēlies profilu vai norādi tiešo uzvedību.
+4. Izvēlies profilu vai norādi uzstādījumus pašā noteikumā.
 5. Pārvieto noteikumu vajadzīgajā vietā.
 6. Nospied **Saglabāt**.
 
 Piemērā laukā **Tips** ievadi izstādes kartītē parādīto tipu un norādi vismaz 168 stundu ilgumu. Trīs dienu izstādei tas neatbildīs.
 
-Tiešā uzvedība var norādīt automātisko pievienošanos, iesniegšanu, Tikai manuāli, scenāriju, izvēlētos foto, tikai izvēlēto foto izmantošanu, to secību, pievienošanās laikus un foto tagus. Atstāj mantošanu, ja šim noteikumam vērtība nav jānosaka.
+Pašā noteikumā vari norādīt automātisko pievienošanos, iesniegšanu, **Tikai manuāli**, scenāriju, izvēlētos foto, tikai izvēlēto foto izmantošanu, to secību, pievienošanās laikus un foto tagus. Ja noteikumam vērtība nav jānosaka, atstāj to nenorādītu, lai lietotne to pārņemtu no cita uzstādījumu avota.
 
 Izvēloties noteikumu sarakstā, atveras tā forma. Ar bultām vari to pārvietot. Dzēšanai vajadzīgs otrs apstiprinājums. Saglabā, lai mainītais saraksts paliktu spēkā.
 
@@ -64,7 +64,7 @@ Līdzīgam noteikumam pievieno citu noteikumu un atkārto vajadzīgos nosacījum
 
 ## Kā secība maina rezultātu
 
-Izveido divus profilus: “Nosaukuma redzamība” norāda redzamību 60 %, bet “Izstādes redzamība” norāda 80 %. Abos profilos automātisko iesniegšanu atstāj mantotu.
+Izveido divus profilus: “Nosaukuma redzamība” norāda redzamību 60 %, bet “Izstādes redzamība” norāda 80 %. Abos profilos automātisko iesniegšanu atstāj nenorādītu, lai to noteiktu citi uzstādījumi.
 
 Pieņemsim, ka saglabāta šāda noteikumu secība:
 
@@ -72,13 +72,13 @@ Pieņemsim, ka saglabāta šāda noteikumu secība:
 2. Izstāžu noteikums piešķir profilu “Izstādes redzamība” un tieši ieslēdz automātisko iesniegšanu.
 3. Četru foto noteikums tieši izslēdz automātisko iesniegšanu.
 
-Atbilstošai četru foto izstādei ar šo precīzo nosaukumu redzamība būs 60 %, bet automātiskā iesniegšana būs ieslēgta. Pirmais noteikums piegādā izvēlēto profilu. Otrā noteikuma profils netiek izvēlēts, taču tā tiešā automātiskās iesniegšanas vērtība darbojas, jo pirmais noteikums šo vērtību atstāja mantotu. Trešais noteikums vairs nevar to aizstāt.
+Atbilstošai četru foto izstādei ar šo precīzo nosaukumu redzamība būs 60 %, bet automātiskā iesniegšana būs ieslēgta. Pirmais noteikums izvēlas profilu. Otrā noteikuma profilu neizmanto, taču pašā noteikumā ieslēgtā automātiskā iesniegšana darbojas, jo pirmais noteikums to nenosaka. Trešais noteikums šo izvēli vairs nevar aizstāt.
 
-Ja precīzā nosaukuma noteikums neatbilst, izstāžu noteikums tā vietā var piegādāt sava profila 80 % redzamību.
+Ja precīzā nosaukuma noteikums neatbilst, izstāžu noteikums tā vietā var noteikt sava profila 80 % redzamību.
 
 Pašā izaicinājumā uzstādīta redzamība 90 % pārspēj šos noteikumus. Aktīvas scenārija fāzes redzamība 40 % savukārt pārspēj arī šo manuālo 90 % vērtību.
 
-Aizejot no fāzes, atjaunojas parastā mantošana. Fāze savas vērtības nekopēja izaicinājuma saglabātajos uzstādījumos.
+Kad scenārijs pāriet uz citu fāzi, iepriekšējās fāzes vērtības vairs nav spēkā. To vietā darbojas jaunās fāzes vērtības. Laukiem, kuru vērtības jaunajā fāzē nav norādītas, lietotne izmanto pārējos uzstādījumus. Fāzes vērtības netika iekopētas izaicinājuma saglabātajos uzstādījumos.
 
 Foto tagiem ir papildu darbība: atbilstošo noteikumu tagi tiek pievienoti faktiskajiem obligāto un vēlamo tagu sarakstiem. Viens atbilstošs tagu noteikums ne vienmēr aptur vēlāku tagu pievienošanu.
 
@@ -105,7 +105,7 @@ Pēc kārtošanas vēlreiz izvēlies rediģējamo noteikumu. Redaktors atlasi no
 
 ## Pievienošanās laiki veido vienu grupu
 
-Trīs pievienošanās laiki netiek neatkarīgi savākti no dažādiem noteikumiem. Pirmais avots, kurā norādīts kāds no šiem laukiem, piegādā visu grupu. Skaidri norādīta nulle arī skaitās vērtība.
+Trīs pievienošanās laikus lietotne nepārņem katru no cita noteikuma. Tā izmanto pirmo uzstādījumu avotu prioritāšu secībā, kurā norādīts kaut viens no šiem laukiem, un no tā paņem visu grupu. Arī skaidri norādīta nulle ir vērtība.
 
 Grupā darbojas pirmā pozitīvā vērtība: laiks pēc sākuma, tad pagājušie procenti, tad laiks pirms beigām.
 
@@ -130,9 +130,9 @@ Saglabājot ar citu jaunu nosaukumu, izvēlētais sākotnējais profils nemainā
 
 Esošam profilam saglabāšanas poga saglabā izmaiņas, bet **Atmest izmaiņas** atjauno saglabāto formu. Tās ir pieejamas, kad ir nesaglabātas izmaiņas. Pārejot prom no rediģēšanas, vari atmest izmaiņas vai turpināt rediģēt.
 
-Mantots tikai izaicinājumam paredzēts lauks rāda lietotnes iebūvēto izvēli. Profils var ieslēgt Tikai manuāli. Šīs profila izvēles noņemšana atjauno mantošanu, nevis piespiež izslēgt Tikai manuāli pret cita atbilstoša noteikuma izvēli.
+Daži profila lauki attiecas tikai uz atsevišķiem izaicinājumiem, tāpēc kopējos uzstādījumos to nav. Ja profilā šādam laukam nav norādīta vērtība, tas rāda lietotnes iebūvēto noklusējumu. Profils var ieslēgt **Tikai manuāli**. Noņemot šo izvēli no profila, lietotne vērtību atkal nosaka pēc pārējiem uzstādījumiem. Izvēles noņemšana nenozīmē, ka režīms ir izslēgts: to joprojām var ieslēgt cits atbilstošs noteikums.
 
-Nosaukumiem apgriež ārējās atstarpes un neņem vērā burtu reģistru. Tukši un rezervēti nosaukumi, kā arī nederīgas vērtības tiek atteiktas. Tukšs profils ir atļauts. Saglabāšanu var atteikt arī konflikts ar zināmiem manuālajiem izaicinājumu uzstādījumiem.
+Nosaukumiem noņem atstarpes sākumā un beigās un neņem vērā lielo un mazo burtu atšķirību. Lietotne nepieņem tukšus un rezervētus nosaukumus vai nederīgas vērtības. Tukšs profils ir atļauts. Saglabāšanu var liegt arī konflikts ar zināmajiem manuāli norādītajiem izaicinājumu uzstādījumiem.
 
 ## Piemēro, manto vai noņem profilu
 
@@ -149,7 +149,7 @@ Atver izaicinājuma kartītes zobratu un atrodi **Profili**.
 
 Lai paturētu izaicinājuma pašreizējās izvēles atkārtotai lietošanai, ievadi profila nosaukumu un nospied **Saglabāt pašreizējos kā profilu**. Esoša profila aizstāšanai pārbaudi apstiprinājumu.
 
-Kopējā cilnē Profili nav dzēšanas pogas. Izaicinājuma uzstādījumu profilu vadīklās tā ir: izvēlies profilu, nospied **Dzēst** un apstiprini ar **Apstiprināt dzēšanu?**. Dzēšana noņem profila piešķīrumus noteikumos, bet saglabā šo noteikumu tagus un tiešās vērtības.
+Kopējā cilnē **Profili** nav dzēšanas pogas. Tā ir pieejama izaicinājuma uzstādījumu sadaļā **Profili**: izvēlies profilu, nospied **Dzēst** un apstiprini ar **Apstiprināt dzēšanu?**. Dzēšot profilu, lietotne noņem tā piešķīrumus noteikumos, bet saglabā šo noteikumu tagus un pašos noteikumos norādītās vērtības.
 
 Piemēram, piemēro vienam izaicinājumam profilu “Nosaukuma redzamība”, pārbaudi Redzamību un saglabā. Ja izvēlei jādarbojas katrā nākamajā atkārtojumā, piešķir profilu atbilstošā noteikumā. Pirms saglabāšanas pārskati plašus noteikumus: tie var ieslēgt automātisku iesniegšanu vai tēriņus.
 

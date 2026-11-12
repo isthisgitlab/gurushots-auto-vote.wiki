@@ -2,19 +2,19 @@
 
 [Home](Home) · [English](EN-Scenarios)
 
-Scenārijs ir tavs plāns jau pievienotam izaicinājumam. Tajā apvienotas nosauktas fāzes, pagaidu uzstādījumi un sakārtoti noteikumi. Veido to sadaļā **Uzstādījumi → Scenāriji → Jauns scenārijs → Veidotājs**, izmantojot tālāk izskaidrotās izvēles.
+Scenārijs ir tavs darbību plāns jau pievienotam izaicinājumam. To sadala posmos jeb fāzēs. Katrai fāzei ir nosaukums, pagaidu uzstādījumi un noteikumi noteiktā secībā. Veido plānu sadaļā **Uzstādījumi → Scenāriji → Jauns scenārijs → Veidotājs**, izmantojot tālāk izskaidrotās izvēles.
 
-Lapa attiecas uz **1.15.8-beta.0**. Stabilajā **1.15.7** versijā darbība var atšķirties. Projekts ir neatkarīgs. Tas nav saistīts ar GuruShots, un GuruShots to neatbalsta un nesponsorē. Automatizācija var izraisīt konta ierobežošanu vai darbības apturēšanu. Izmanto vienu balsošanas instanci.
+Lapa attiecas uz **1.15.8-beta.0**. Stabilajā **1.15.7** versijā darbība var atšķirties. Projekts ir neatkarīgs. Tas nav saistīts ar GuruShots, un GuruShots to neatbalsta un nesponsorē. Automatizācija var izraisīt konta ierobežošanu vai darbības apturēšanu. Vienam kontam vienlaikus ļauj balsot tikai vienai lietotnei.
 
 ## Kā darbojas fāzes un noteikumi
 
-Scenārijs sākas izvēlētajā fāzē. Katrai fāzei ir uzstādījumi un noteikumi. Fāzes uzstādījumi pārspēj visus citus slāņus, arī šim izaicinājumam manuāli norādītu vērtību. Aizejot no fāzes, tās vērtības vairs nav spēkā.
+Scenārijs sākas izvēlētajā fāzē. Katrai fāzei ir uzstādījumi un noteikumi. Fāzes uzstādījumiem ir priekšroka pār visiem pārējiem uzstādījumiem, arī šim izaicinājumam manuāli norādītu vērtību. Kad scenārijs pāriet uz citu fāzi, iepriekšējās fāzes vērtības vairs nav spēkā.
 
 Fāze nedrīkst mainīt **Scenāriju** vai **Tikai manuāli**. Kopējus uzstādījumus, piemēram, valūtu rezerves vai paziņojumu slēdžus, fāzē norādīt nevar.
 
-Izpildītājs izvēlas pirmo gatavo noteikumu saglabātajā secībā un izpilda darbības to secībā. Pēc noteikuma pabeigšanas tas pārbauda vēlreiz. Tādēļ vienā ciklā var izpildīties vairāki atšķirīgi noteikumi. Vienu noteikumu tajā pašā ciklā neizvēlas otrreiz. Atgriešanās jau apmeklētā fāzē atliek turpinājumu uz nākamo ciklu.
+Lietotne izvēlas pirmo noteikumu saglabātajā secībā, kura nosacījumi un atkārtošanās ierobežojumi ļauj tam darboties. Tā izpilda darbības norādītajā secībā un pēc noteikuma pabeigšanas pārbauda noteikumus vēlreiz. Tādēļ vienā ciklā var izpildīties vairāki atšķirīgi noteikumi. Vienu noteikumu tajā pašā ciklā neizvēlas otrreiz. Ja scenārijs atgriežas fāzē, kurā šajā ciklā jau bijis, lietotne gaida nākamo ciklu.
 
-Scenārija soļi darbojas pirms parastās Turbo iegūšanas, automātiskās atslēgu un apmaiņu izmantošanas, termiņu darbībām un balsošanas. Parastā automatizācija turpinās pēc tam, izmantojot iegūtās fāzes uzstādījumus. Scenārija piešķiršana pati par sevi pārējās darbības neizslēdz.
+Scenārija soļus lietotne izpilda pirms parastās Turbo iegūšanas, automātiskās atslēgu un apmaiņu izmantošanas, darbībām ar termiņu un balsošanas. Pēc tam turpinās parastā automatizācija ar tās fāzes uzstādījumiem, kurā scenārijs ir nonācis. Scenārija piešķiršana pati par sevi pārējās darbības neizslēdz.
 
 Novērs nevēlamu pārklāšanos ar fāzes uzstādījumiem. Ja iesniegšanu un Boost jāvada scenārijam, izslēdz to parasto automatizāciju. Ja ārkārtas darbības traucētu plānam, uzstādi Ārkārtas iesniegšanu uz 0. Misiju iespējas paliek kopējas, tādēļ pārbaudi arī tās.
 
@@ -50,7 +50,7 @@ Plānu veido ar **Pievienot fāzi**, **Pievienot uzstādījumu**, **Pievienot no
 
 **Fāzes nosaukumam** un **Atmiņas vietai** izmanto īsu nosaukumu līdz 32 rakstzīmēm. Sāc ar angļu alfabēta burtu un turpini ar tā paša alfabēta burtiem, cipariem, pasvītrojumiem vai defisēm. Piemēram, fāzi vari nosaukt “Sakums”, bet atmiņas vietu “Paturets”. **Sākas fāzē** un darbības **Fāze** ļauj izvēlēties kādu no izveidotajām fāzēm.
 
-**Noteikuma nosaukums** ir attēlojams apzīmējums līdz 60 rakstzīmēm. Izvēlies tādu, kas paskaidro mērķi, piemēram, “Rīta foto”. Ja izaicinājumam jau ir scenārija progress, nenoņem nepabeigto noteikumu bez vajadzības: plāns var apstāties, ja noteikuma vairs nav.
+**Noteikuma nosaukums** ir līdz 60 rakstzīmēm garš apzīmējums, ko redzi veidotājā. Izvēlies tādu, kas paskaidro mērķi, piemēram, “Rīta foto”. Ja lietotne jau ir saglabājusi šī izaicinājuma scenārija progresu, nenoņem nepabeigto noteikumu bez vajadzības: plāns var apstāties, ja noteikuma vairs nav.
 
 Sadaļā **Uzstādījumi šajā fāzē** pievieno **Redzamību** kopā ar **Redzamības mērķi**, ja maini šo pāri. Mainot beigu loga pāri, pievieno **Beigu loga redzamību** kopā ar **Beigu loga redzamības mērķi**. Mērķim jābūt vismaz sliekšņa lielumā vai 0, lai izmantotu slieksni. Daļēju pāri saglabāšana noraida.
 
@@ -60,7 +60,7 @@ Atļauti 50 saglabāti scenāriji, 20 fāzes scenārijā, 30 noteikumi fāzē, 2
 
 Ilgumus vari norādīt sekundēs vai, piemēram, kā `90m`, `6h`, `5d` un `1d 6h`, līdz 60 dienām. Pulksteņa laiki ir 24 stundu formātā `HH:MM`.
 
-Diapazonam jānorāda **Vismaz**, **Ne vairāk kā** vai abi. Minimums nedrīkst pārsniegt maksimumu. Robežas ir iekļautas. Laikam līdz beigām vismaz viena un ne vairāk kā divas dienas nozīmē posmu no divām līdz vienai dienai pirms beigām.
+Lai norādītu diapazonu, aizpildi **Vismaz**, **Ne vairāk kā** vai abus laukus. Minimums nedrīkst pārsniegt maksimumu. Robežas ir iekļautas. Piemēram, ja līdz beigām jābūt vismaz vienai un ne vairāk kā divām dienām, nosacījums darbojas no divām līdz vienai dienai pirms beigām.
 
 ## Nosaki atkārtošanos
 
@@ -111,7 +111,7 @@ Iesnieguma mērījumi:
 - **balsis**: foto saņemtās balsis;
 - **vieta**: foto vieta;
 - **balsis stundā**: izmērītais balsu pieaugums stundā;
-- **ātrums salīdzinājumā ar citiem maniem iesniegumiem (×)**: ātrums dalīts ar pārējo izmērāmo iesniegumu vidējo vērtību sakārtotā ātrumu saraksta vidū; ja salīdzināmo skaits ir pāra skaitlis, izmanto abu vidējo ātrumu aritmētisko vidējo;
+- **ātrums salīdzinājumā ar citiem maniem iesniegumiem (×)**: izvēlētā foto balsu pieauguma ātrums dalīts ar salīdzinājuma ātrumu, ko nosaka no pārējiem izmērāmajiem iesniegumiem. Lietotne sakārto šo iesniegumu ātrumus un izvēlas vidējo sarakstā. Ja pārējo iesniegumu skaits ir pāra skaitlis, tā aprēķina abu vidū esošo ātrumu aritmētisko vidējo;
 - **ir Boost**: vai foto ir Boost;
 - **ir Turbo**: vai foto ir Turbo;
 - **Boost darbojas tagad**: vai Boost pašlaik ir aktīvs.
@@ -122,9 +122,9 @@ Laukiem ir Boost, ir Turbo un Boost darbojas tagad izvēlies **jā** vai **nē**
 
 Piemēram, ātruma attiecība `>= 2` nozīmē vismaz divreiz lielāku ātrumu par salīdzinājuma ātrumu. Tā nav beigu vietas prognoze.
 
-## Visi iesniegumu atlasītāji
+## Kā izvēlēties iesniegto foto
 
-Iesnieguma nosacījumā vai darbībā atver **Kurš iesniegums** un izvēlies, kā atrast iesniegto foto. Tas izvēlas mērķi izaicinājumā, nevis foto no bibliotēkas.
+Iesnieguma nosacījumā vai darbībā atver **Kurš iesniegums** un izvēlies, kā atrast iesniegto foto. Šādi izvēlies foto no izaicinājuma iesniegumiem, nevis no bibliotēkas.
 
 | Atlasītājs | Lauki |
 |---|---|
@@ -138,11 +138,11 @@ Iesnieguma nosacījumā vai darbībā atver **Kurš iesniegums** un izvēlies, k
 | Atcerētais foto | **Atmiņas vieta**, kuras foto pašlaik jābūt iesniegtam. |
 | Ātrākais (balsis stundā) | Neobligāts mērīšanas periods, pēc noklusējuma viena stunda. |
 
-Salīdzinošās izvēles un Ātrākais piedāvā **Izlaist iesniegumus ar Boost vai Turbo; Guru izvēlēto foto nekad neapmaina**. Pēc noklusējuma tas ir izslēgts. Ieslēgts tas izlaiž foto ar Boost vai Turbo. Apmaiņā tas atsakās no atlasīta Guru izvēlēta foto, nevis izvēlas citu. Izvēlēm Iesniegums vietā un Atcerētais foto šī slēdža nav, tādēļ nepaļaujies uz Guru izvēlētu mērķu aizsardzību tajās.
+Izvēloties foto pēc balsīm, vietas vai ar **Ātrākais**, vari ieslēgt **Izlaist iesniegumus ar Boost vai Turbo; Guru izvēlēto foto nekad neapmaina**. Pēc noklusējuma tas ir izslēgts. Ja slēdzi ieslēdz, lietotne izlaiž foto ar Boost vai Turbo. Ja apmaiņai tomēr atlasīts Guru izvēlēts foto, lietotne atsakās to apmainīt, nevis izvēlas citu. Izvēlēm **Iesniegums vietā** un **Atcerētais foto** šī slēdža nav, tādēļ tajās nepaļaujies uz Guru izvēlētu foto aizsardzību.
 
 Ja vairākiem iesniegumiem atlases rezultāts ir vienāds, atlasītājs izvēlas pirmo sarakstā. Labākās un sliktākās vietas atlase izlaiž iesniegumus bez pozitīvas vietas. Ja pārējie izmērāmie iesniegumi negūst balsis, bet izvēlētais foto tās gūst, tā ātruma attiecība pārsniedz jebkuru galīgu robežu. Ja negūst balsis arī izvēlētais foto, attiecība ir 0.
 
-Atlasītājs var neko neatrast. Trūkstoša atcerētā foto vietā netiek patvaļīgi izvēlēts cits iesniegums.
+Lietotne var neatrast atbilstošu iesniegumu. Ja atcerētā foto trūkst, tā patvaļīgi neizvēlas citu iesniegumu.
 
 ## Visas darbības un to lauki
 
@@ -166,19 +166,19 @@ Darbību pāriet uz fāzi novieto pēdējo. Fāze mainās tikai pēc visa noteik
 
 Scenārija darbības, kas norāda atcerētu foto, izmanto šo foto tieši. Uzstādījums **Iesniegt tikai izvēlētos foto** šo izvēli neierobežo.
 
-Atmiņa glabā identitāti, nevis foto kopiju vai rezervāciju. Foto vēlāk var kļūt nederīgs. Plānā izmantotai atmiņas vietai kaut kur tajā pašā plānā jābūt darbībai, kas tajā ieraksta.
+Atmiņas vietā lietotne saglabā, kurš foto ir izvēlēts. Tā nesaglabā foto kopiju un nerezervē šo foto; vēlāk tas var kļūt nederīgs. Ja plānā izmanto atmiņas vietu, tajā pašā plānā jābūt arī darbībai, kas tajā saglabā foto.
 
-Apmaiņa nepārnes balsis, Boost, Turbo vai Guru izvēli uz ienākošo foto. Tie paliek pie sākotnējā foto.
+Apmaiņa nepārnes balsis, Boost, Turbo vai Guru izvēli uz jauno foto. Tie paliek pie sākotnējā foto.
 
 Darbību secību maini ar **Uz augšu** un **Uz leju**. Piemēram, vispirms atceries vai apmaini foto un tikai pēc tam mēģini darboties ar iegūto mērķi.
 
 ## Tēriņu limiti un parastā automatizācija
 
-**Tēriņu limiti** ļauj atsevišķi norādīt apmaiņas, atslēgas un uzpildes. Tukšs lauks nozīmē, ka scenārijam sava limita nav. Katrs pieņem veselu skaitli 0–100 000. Nulle neatļauj nevienu attiecīgās valūtas tēriņu.
+**Tēriņu limiti** ļauj atsevišķi norādīt, cik apmaiņu, atslēgu un uzpilžu scenārijs drīkst iztērēt. Tukšs lauks nozīmē, ka scenārijam sava limita nav. Katrā laukā var ievadīt veselu skaitli 0–100 000. Nulle neļauj tērēt attiecīgo resursu.
 
 Limiti attiecas uz šī izaicinājuma scenārija progresu. Tie nav visa konta budžeti. Atiestatīšana sāk skaitīšanu no jauna. Darbojas arī kopējās valūtu rezerves.
 
-Boost un Turbo izmanto izaicinājuma iespējas, bet tiem nav atsevišķu šo valūtu limitu lauku. Importa priekšskatījumā apskati katru Boost, Turbo, apmaiņas, atslēgas un uzpildes darbību.
+Boost un Turbo ir atsevišķas izaicinājuma iespējas. **Tēriņu limitos** tiem nav savu lauku. Importa priekšskatījumā apskati katru Boost, Turbo, apmaiņas, atslēgas un uzpildes darbību.
 
 Automātiskā Boost izslēgšana aptur parasto automātisko Boost. Tā neatceļ skaidri norādītu scenārija Boost darbību. Arī parastā automatizācijas slēdža ieslēgšana pati neizveido scenārija darbību: vajag gatavu noteikumu.
 
@@ -199,7 +199,7 @@ Piemērs paredzēts jau pievienotam vairāku dienu izaicinājumam ar līdz četr
 11. Pievieno **Izmantot Boost iesniegumam**, atlasot **Labākā vieta**, un pēc tā **Pāriet uz fāzi → Gatavs**.
 12. Simulē izaicinājumam, nospied **Saglabāt scenāriju**, tad piešķir to izaicinājuma zobrata uzstādījumos un nospied **Saglabāt**.
 
-Pēdējās dienas pāreja ir virs rīta noteikuma, tādēļ tā saņem priekšroku, ja gatavi abi. Izpildītājs tajā pašā ciklā var pārbaudīt arī jaunās fāzes noteikumu.
+Pāreja uz pēdējās dienas fāzi ir sarakstā pirms rīta noteikuma, tādēļ tai ir priekšroka, ja abiem izpildās nosacījumi. Lietotne tajā pašā ciklā var pārbaudīt arī jaunās fāzes noteikumu.
 
 Atslēga netiek tērēta, lai radītu pieejamu Boost. Ja tas nekļūst pieejams, noteikums gaida. Parastā balsošana seko mantotajiem balsošanas uzstādījumiem. Kopējās misiju iespējas joprojām var mainīt parasto darbību.
 
@@ -224,7 +224,7 @@ Piemērs rāda atmiņu un divas apmaiņas, kas tērē resursus. Tas nav solījum
 
 Sākuma atlikums trīs ļauj veikt divas apmaiņas un paturēt vienu. Citi tēriņi līdz otrajai darbībai var mainīt atlikumu. Arī atcerētais sākotnējais foto var kļūt nepieejams. Tādēļ atgriešana nav garantēta.
 
-Pirmās apmaiņas atmiņas atšķir izņemto foto no pagaidu aizvietotāja. Vien ar atmiņas esamības pārbaudi nepietiek, lai pierādītu to pašreizējo izmantojamību.
+Pirmajā apmaiņā ar atšķirīgiem nosaukumiem saglabā izņemto foto un pagaidu aizvietotāju. Tas vien, ka foto ir atcerēti, nepierāda, ka tos pašlaik var izmantot.
 
 ## Veidnes, imports un eksports
 
@@ -241,7 +241,7 @@ Lai izmantotu kopīgotu plānu, atver **Uzstādījumi → Scenāriji → Import�
 
 ![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/scenario-import.png)
 
-Saglabāta plāna kopīgošanai nospied tā pogu **Eksportēt**. Nokopē parādīto tekstu un beigās izmanto **Paslēpt**. Šis skats rāda tekstu, nevis automātiski saglabā failu. Kontam piederīgie izvēlētie foto netiek iekļauti. Izlasi šo paziņojumu un pēc importa sagatavo savus foto. Nekad nekopīgo akreditācijas datus, savienošanas saites vai privātus konta datus kopā ar plānu.
+Lai kopīgotu saglabātu plānu, nospied tā pogu **Eksportēt**. Nokopē parādīto tekstu un beigās izmanto **Paslēpt**. Šis skats rāda tekstu, nevis automātiski saglabā failu. Lietotne eksportā neiekļauj šī konta sarakstu **Izvēlētie foto**. Izlasi šo paziņojumu un pēc importa sagatavo savus foto. Nekad nekopīgo pieteikšanās datus, savienošanas saites vai privātus konta datus kopā ar plānu.
 
 ![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/scenario-library.png)
 
@@ -251,13 +251,13 @@ Pārdēvēšana maina saglabāto nosaukumu. Dzēšana noņem scenāriju. Ja izai
 
 ![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/scenario-simulation.png)
 
-Simulācija pieņem nesaglabātus veidotāja labojumus un veido laika gaitu līdz beigām. Tā pieņem, ka darbības izdodas un balsis un vietas paliek pašlaik nolasītās. Tā netērē resursus un neprognozē nākotnes balsis, atbilstību, tīkla atbildes vai reālu izdošanos.
+Simulācijā vari izmantot veidotāja labojumus, kas vēl nav saglabāti. Tā rāda paredzēto darbību secību līdz izaicinājuma beigām, pieņemot, ka darbības izdodas un balsis un vietas paliek tādas, kādas nolasītas pašlaik. Simulācija netērē resursus. Plāna laika nosacījumus tā ņem vērā, taču neparedz, vai darbības brīdī būs izpildītas visas pārējās prasības. Tā arī neprognozē nākotnes balsis, tīkla atbildes vai darbību izdošanos īstenībā.
 
 Lietotne pārbauda pašreizējos izaicinājuma datus foto iesniegšanai, apmaiņai, Boost un Turbo izmantošanai un valūtas tēriņiem. Tā nepārbauda noteikuma sākotnējos nosacījumus pirms katras darbības. Pēc pārtraukuma noteikums turpinās no nepabeigtās darbības. Tas var turpināties arī pēc sākotnējā laika loga beigām.
 
 Ja pirmā darbība nav iespējama, noteikums apstājas. Vēlākā ciklā lietotne var pārbaudīt tā nosacījumus vēlreiz. Ja agrāka darbība jau ir pabeigta, lietotne var izlaist neiespējamo darbību un turpināt noteikumu. Piemēram, pēc foto atcerēšanās neizdevusies Boost mērķa atlase var netraucēt pārejai uz citu fāzi. Pieprasījuma kļūme vai nenolasāmi dati aptur noteikumu, lai to turpinātu vēlāk.
 
-Pirms apmaiņas, atslēgas vai uzpildes tēriņa lietotne saglabā gaidāmās darbības ierakstu. Ja tā nevar saglabāt ierakstu, tā netērē. Nezināmu tēriņu tā ieskaita scenārija limitā un vēlāk pārbauda izaicinājumu, nevis atkārto tēriņu. Ja dati joprojām nav nolasāmi, pārbaude gaida. Ja nolasāmi dati neapstiprina tēriņu, noteikums beidzas bez atlikušajām darbībām. Ar izvēli **Katrā palaišanā, kamēr nosacījumi izpildās** noteikums tad gaida atkārtotu ieiešanu fāzē vai progresa atiestatīšanu. Citi atkārtošanās režīmi saglabā savus ierobežojumus.
+Pirms apmaiņas, atslēgas vai uzpildes tēriņa lietotne saglabā gaidāmās darbības ierakstu. Ja tā nevar saglabāt ierakstu, tā netērē. Tēriņa mēģinājumu ar nezināmu iznākumu tā ieskaita scenārija limitā un vēlāk pārbauda izaicinājumu, nevis atkārto tēriņu. Ja datus joprojām nevar nolasīt, lietotne gaida, līdz tos varēs pārbaudīt. Ja nolasītie dati neapstiprina tēriņu, noteikums beidzas bez atlikušajām darbībām. Ar izvēli **Katrā palaišanā, kamēr nosacījumi izpildās** noteikums tad gaida, līdz scenārijs atkārtoti ieiet fāzē vai tiek atiestatīts progress. Citi atkārtošanās režīmi saglabā savus ierobežojumus.
 
 Ja progress ir bojāts vai noņemta aktīvā fāze vai nepabeigtais noteikums, scenārijs apstājas, nevis sākas no jauna. Izlabo plānu vai apskati atiestatīšanas brīdinājumu. Ja atiestatīšanas stāvokli nevar saglabāt, atiestatīšana nav notikusi.
 
@@ -267,7 +267,7 @@ Parastā Android būvē scenārijus izpilda fona pakalpojums. Neizdevusies progr
 
 ## Pārbaudi vai atiestati kartītē
 
-Atver izaicinājuma kartīti un apskati scenārija rindu. Atver kartītes detaļas, lai izlasītu fāzi, pēdējo problēmu un pieejamās atkopšanas darbības.
+Atver izaicinājuma kartīti un apskati scenārija rindu. Atver kartītes detaļas, lai izlasītu fāzi, pēdējo problēmu un pieejamās darbības, kas var palīdzēt scenārijam turpināt darbu.
 
 1. Pirms plāna maiņas izlasi problēmas aprakstu.
 2. Saglabātā plāna labošanai atver **Uzstādījumi → Scenāriji**, atrodi to un nospied **Rediģēt**. Labojumu saglabā ar **Saglabāt scenāriju**.
@@ -277,7 +277,7 @@ Atver izaicinājuma kartīti un apskati scenārija rindu. Atver kartītes detaļ
 
 Parastam vai pabeigtam plānam nav vispārīgas progresa atiestatīšanas pogas. Ja trūkst scenārija, fāzes vai nepabeigtā noteikuma, tas pats par sevi nedod piekļuvi atiestatīšanas pogai. Īslaicīga Android progresa ielādes kļūme nepiedāvā atiestatīšanu.
 
-Atiestatīšana nav atmaksa vai darbības atsaukšana. Tā var atkal atļaut pabeigtus noteikumus un neskaidrus tēriņus. Ja lietotne ziņo, ka atiestatīšanu nevarēja saglabāt, nekas nav atiestatīts. Īslaicīgas Android progresa nolasīšanas kļūmes gadījumā ļauj nolasīt vēlreiz vai atver lietotni no jauna, pirms lem par atiestatīšanu.
+Atiestatīšana neatgriež kontā iztērētos resursus un neatsauc darbības. Tā var ļaut vēlreiz izpildīt pabeigtus noteikumus un atkārtot tēriņus ar nezināmu iznākumu. Ja lietotne ziņo, ka atiestatīšanu nevarēja saglabāt, nekas nav atiestatīts. Ja Android īslaicīgi nevar nolasīt progresu, ļauj lietotnei mēģināt vēlreiz vai atver to no jauna, pirms lem par atiestatīšanu.
 
 ## Saistītās lapas
 

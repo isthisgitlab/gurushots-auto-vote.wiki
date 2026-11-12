@@ -2,7 +2,7 @@
 
 [Home](Home) · [Latviski](LV-Joining-Challenges)
 
-Joining submits the first photo to a challenge. Automatic joining therefore needs a usable photo as well as permission to join and, for paid challenges, permission to spend coins.
+Joining submits the first photo to a challenge. Automatic joining therefore needs a usable photo and permission to join. If the challenge requires coins, automatic joining also needs permission to spend them.
 
 This page covers **1.15.8-beta.0**. Stable **1.15.7** can differ. This independent project is not affiliated with, endorsed or sponsored by GuruShots. Automation can cause account restrictions or suspension. Keep one voting instance running.
 
@@ -11,14 +11,14 @@ This page covers **1.15.8-beta.0**. Stable **1.15.7** can differ. This independe
 ![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/discover.png)
 
 1. Open **Discover Challenges** below the challenge list.
-2. Inspect the challenge’s type, tags, closing time and price.
+2. Inspect the challenge’s type, tags, closing time and coin cost.
 3. Use **Choose photos** if you want to prepare the first photo.
 4. Press **Join**.
-5. For a paid challenge, review and confirm the coin cost.
+5. If the challenge requires coins, review and confirm the coin cost.
 
-Choosing photos does not join the challenge. Free joins proceed without a coin confirmation. A paid confirmation shows the cost and expected remaining balance.
+Choosing photos does not join the challenge. Free joins proceed without a coin confirmation. Confirmation for a join with coins shows the coin cost and expected remaining balance.
 
-A **Full** challenge has no player place available. **Price unknown** means the app cannot establish a usable price. Fresh joins are refused in both cases. Refresh the list, or inspect the challenge on GuruShots.
+A **Full** challenge has no player place available. **Price unknown** means the app cannot establish a usable coin cost. Fresh joins are refused in both cases. Refresh the list, or inspect the challenge on GuruShots.
 
 A **Recommended by GuruShots** mark indicates that GuruShots supplied suggested photos. Those photos can also be marked in the chooser.
 
@@ -65,7 +65,7 @@ These are challenge tags, not tags on photos. Lists are comma-separated and comp
 
 A deliberate rule opt-in can bypass both include and exclude type/tag lists. This happens when resolved rule values enable auto-join, or when the selected profile comes from a rule with a title or challenge-tag condition. A profile assigned only by type, photo count or duration does not, by that association alone, provide this bypass.
 
-This bypass does not remove timing, price, capacity, photo eligibility or Manual Only restrictions. Review broad rules carefully.
+This bypass does not remove timing, coin cost, capacity, photo eligibility or Manual Only restrictions. Review broad rules carefully.
 
 ## Choose when joining happens
 
@@ -89,7 +89,7 @@ Use percent elapsed for different challenge lengths. At 75%, a 24-hour challenge
 
 ## Control coin spending
 
-Paid automatic joining needs both limits above zero:
+Automatic joining that spends coins needs both limits above zero:
 
 - **Max Coins Per Challenge** caps one join.
 - **Coin Budget Per Cycle** caps the total for that join pass.
@@ -98,34 +98,34 @@ Both default to 0. A per-challenge cap of 20 and cycle budget of 40 permit at mo
 
 The cycle budget is global. A matching rule can change a challenge’s individual cap.
 
-The app selects a usable photo before a fresh charge. It rechecks the live challenge and price before unlocking. A price above the confirmed limit or an unreadable price refuses the spend.
+The app selects a usable photo before attempting to spend coins. It rechecks the live challenge and coin cost before unlocking. If the coin cost exceeds the confirmed limit or cannot be read, the app refuses the spend.
 
-A confirmed unlock can still be followed by a failed submission. The app saves that payment state so a later retry can submit without paying again. Do not interpret photo-selection-before-payment as a guarantee that every charged join finishes successfully.
+A confirmed unlock can still be followed by a failed submission. The app saves the spending record so a later retry can submit without spending coins again. Selecting a photo before spending coins does not guarantee that the join finishes successfully.
 
-## Handle uncertain payments
+## Handle an uncertain coin-spending outcome
 
-A missing usable response does not prove that coins stayed in your account. The app keeps an uncertain payment claim rather than automatically charging again.
+A missing usable response does not prove that coins stayed in your account. The app saves a record of the attempted coin spend rather than automatically spending coins again.
 
-Check GuruShots and your balance before using **I wasn’t charged**. That action forgets the local claim. It does not refund coins. Removing a claim after an actual charge can allow another charge.
+Check GuruShots and your balance before using **I wasn't charged**. That action forgets the saved spending record. It does not return spent coins. Removing the record after coins were spent can allow the app to spend coins again.
 
-While the payment claim remains saved, retrying the join only attempts photo submission and does not pay again. A new uncertain payment reduces the remaining cycle coin budget like a confirmed payment.
+While the spending record remains saved, retrying the join only attempts photo submission and does not spend coins again. A new attempt to spend coins with an unknown outcome reduces the remaining cycle coin budget like a confirmed spend.
 
-If payment state cannot be read, fresh spending is refused. Restore readable state rather than deleting records to make the join proceed.
+If the app cannot read the spending records, it refuses new coin spending. Restore readable records rather than deleting them to make the join proceed.
 
-Manual Only prevents automatic submission even for a paid join awaiting its photo. You can choose a photo and use the manual Join or retry control yourself.
+Manual Only prevents automatic submission even when a join with coins is waiting for its photo. You can choose a photo and use the manual Join or retry control yourself.
 
-## Retry a paid join from Discover
+## Retry a join with coins from Discover
 
 Open **Discover Challenges** and find the affected challenge.
 
-1. Check GuruShots and your balance before changing payment memory.
+1. Check GuruShots and your coin balance before changing the saved spending record.
 2. Use **Choose photos** to review the photo, then save with **Use these photos**.
-3. Use **Retry submit** when it is offered. With the payment record retained, this retries photo submission without paying again.
-4. Use **I wasn't charged** only when you established that no coins were taken. Read its warning before confirming that the payment should be forgotten.
+3. Use **Retry submit** when it is offered. With the spending record retained, this retries photo submission without spending coins again.
+4. Use **I wasn't charged** only when you established that no coins were taken. Read its warning before confirming that the app should forget the spending record.
 
-For example, if the unlock succeeded but the photo did not enter, keep the payment record and retry submission. Do not forget the payment merely to clear an error: that can allow another charge.
+For example, if the unlock succeeded but the photo did not enter, keep the spending record and retry submission. Do not forget the record merely to clear an error. That can allow the app to spend coins again.
 
-For a fresh paid join, the Join confirmation shows the price you are authorizing. If the live price rises beyond that confirmed price, the app refuses the spend. Review the new situation rather than repeatedly confirming.
+For a fresh join with coins, the Join confirmation shows the coin cost you authorize. If the live coin cost rises beyond that confirmed cost, the app refuses the spend. Review the new situation rather than repeatedly confirming.
 
 ## Related pages
 

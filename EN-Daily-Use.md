@@ -50,7 +50,7 @@ Before using a currency action, read its cost:
 - Unlock Boost spends a key and makes Boost available; it does not apply it.
 - Swap replaces an entered photo and spends a swap.
 - Fill exposure spends a fill to raise exposure toward 100%.
-- A paid Join spends coins.
+- Join spends coins when the challenge requires them.
 - Apply Boost and Apply Turbo use those available challenge resources.
 
 Manual spending can bypass automatic reserves. A fill is exposure currency; submitting a photo is a separate action.

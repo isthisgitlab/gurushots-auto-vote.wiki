@@ -53,7 +53,7 @@ If the connection ends after an action was sent, the outcome may be unknown. Unk
 2. Refresh the challenge and balance.
 3. Check whether the action landed before trying again.
 
-Do not reset payment claims or scenario progress merely to clear an unknown-result message. Those resets can permit another charge or repeated action.
+Do not clear saved records of coin spending or reset scenario progress merely to clear an unknown-result message. These changes can permit repeated spending or actions.
 
 ## Reset or remove pairing
 
