@@ -4,7 +4,7 @@
 
 Automātiskā balsošana palielina redzamību tad, kad to atļauj izaicinājuma aktīvais balsošanas noteikums. Noteikums nosaka gan balsošanas sākumu, gan mērķi. Boost, Turbo, foto iesniegšanai un valūtas izmantošanai ir atsevišķi nosacījumi.
 
-Šī pamācība apraksta pašreizējo izstrādes versiju. Pirms salīdzini to ar savu lietotni, izlasi [par pamācībā aprakstītajām versijām](Home#versiju-tvērums).
+Šī lapa attiecas uz [pamācībā norādīto versiju](Home#versiju-tvērums).
 
 GuruShots Auto Voter ir neatkarīgs, neoficiāls projekts. Tas nav saistīts ar GuruShots, un GuruShots to neatbalsta un nesponsorē. Automatizācija var izraisīt konta ierobežošanu vai apturēšanu. Vienam kontam vienlaikus ļauj balsot tikai vienai lietotnei. Pārī savienotā tālvadības lapa vada to pašu lietotni.
 

@@ -4,7 +4,7 @@
 
 Turbo has two stages: play its game to earn it, then apply the won Turbo to a photo. The two automatic switches control these stages separately.
 
-This guide follows the current development version. See [version coverage](Home#version-coverage) before comparing it with your installed release.
+This page follows the [version coverage](Home#version-coverage) listed on Home.
 
 ## Earn now, apply later
 

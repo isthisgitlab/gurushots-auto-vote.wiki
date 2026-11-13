@@ -4,7 +4,7 @@
 
 Pievienojoties izaicinājumam, tajā iesniedz pirmo foto. Tādēļ automātiskai pievienošanai vajag gan izmantojamu foto, gan atļauju pievienoties. Ja izaicinājumam vajadzīgas monētas, jāatļauj arī to tērēšana.
 
-Lapa attiecas uz **1.15.8-beta.0**. Stabilajā **1.15.7** versijā darbība var atšķirties. Projekts ir neatkarīgs. Tas nav saistīts ar GuruShots, un GuruShots to neatbalsta un nesponsorē. Automatizācija var izraisīt konta ierobežošanu vai darbības apturēšanu. Vienam kontam vienlaikus ļauj balsot tikai vienai lietotnei.
+Šī lapa attiecas uz [pamācībā norādīto versiju](Home#versiju-tvērums). Projekts ir neatkarīgs. Tas nav saistīts ar GuruShots, un GuruShots to neatbalsta un nesponsorē. Automatizācija var izraisīt konta ierobežošanu vai darbības apturēšanu. Vienam kontam vienlaikus ļauj balsot tikai vienai lietotnei.
 
 ## Pievienojies no atklāto izaicinājumu saraksta
 

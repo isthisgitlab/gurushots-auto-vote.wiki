@@ -4,7 +4,7 @@
 
 Automatic voting raises exposure when a challenge's active voting rule allows it. The rule that wins determines both when voting starts and how far it continues. Boost, Turbo, photo submission and currency actions have their own decisions.
 
-This guide follows the current development version. See [version coverage](Home#version-coverage) before comparing it with your installed release.
+This page follows the [version coverage](Home#version-coverage) listed on Home.
 
 GuruShots Auto Voter is an independent, unofficial project. It is not affiliated with, endorsed by or sponsored by GuruShots. Automation can lead to account restrictions or suspension. Run only one voting instance for your account. A paired remote controls that instance.
 

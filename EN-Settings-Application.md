@@ -4,7 +4,7 @@
 
 Application preferences control the interface, clock interpretation, session retention and request behavior. They are separate from challenge voting settings and from values that the app manages automatically.
 
-This guide follows the current development version. See [version coverage](Home#version-coverage) before comparing it with your installed release.
+This page follows the [version coverage](Home#version-coverage) listed on Home.
 
 Open the cog button **Settings → Application Settings** for appearance, language, timezone and connection preferences. For startup and discovery controls, open **Core → General**.
 

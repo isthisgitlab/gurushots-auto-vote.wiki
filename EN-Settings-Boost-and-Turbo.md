@@ -4,7 +4,7 @@
 
 These settings control when Boost and Turbo are applied, which photos receive them and whether a fresh photo is attempted. Turbo earning is separate from application, and key spending is separate from Boost application.
 
-This guide follows the current development version. See [version coverage](Home#version-coverage) before comparing it with your installed release.
+This page follows the [version coverage](Home#version-coverage) listed on Home.
 
 ## Scope and value conventions
 
@@ -47,7 +47,7 @@ Once the Boost is available, voting can prepare exposure from 19:30 until just b
 | **Boost Entry** | 1; integer 0–4. | Preferred entry slot. `0` means the last entry. Example: 2 starts selection at the second photo; a Turbo conflict can make the picker choose another usable entry. A usable Boost pin wins. |
 | **Boost a Freshly Submitted Photo** | Off; switch. | Attempts a fresh photo when Boost is due, even with ordinary Auto-Submit off. Requires a free slot and eligible photo. Example: reserve an empty slot for a late Boost photo. |
 | **Boost a Freshly Submitted Photo Only on Conflict** | Off; switch. | Attempts a fresh photo only when existing entries conflict with Turbo or its reservation. Example: use it when your only entered photo is already reserved for Turbo. The always-fresh option takes precedence. |
-| **Submit the Photo Pinned for Boost When Boost Is Due** | On; switch. | Can submit a missing Boost-pinned photo if it is in Chosen Photos and a slot is free. Example: keep the pinned photo in Chosen Photos while reserving a free slot. It does not swap another photo out. |
+| **Submit the Photo Pinned for Boost Automatically** | On; switch. | Submits an eligible missing Boost-pinned chosen photo at the next due Auto-Submit, or when Boost is due if that comes first. It needs a free slot and does not swap another photo out. Boost timing and the fresh-photo wait still apply. While the photo can still be submitted, Auto-Submit keeps the last free slot for it. Example: keep the pinned photo in Chosen Photos while reserving a free slot. |
 | **Wait Before Boosting a New Photo** | 0 hours and 3 minutes; whole hours and minutes starting at zero. | Holds a newly observed target. Both fields at zero remove the wait. For example, a photo observed at 15:00 can wait until 15:03, unless that would leave less than one minute before the Boost deadline. |
 
 A valid own pin takes priority over fresh-photo modes. A missing Boost-pinned photo waits unless the pinned-submission path can submit it. A Boost-pinned photo carrying Turbo does not redirect the Boost to another photo.

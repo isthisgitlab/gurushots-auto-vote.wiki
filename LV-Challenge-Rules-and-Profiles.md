@@ -4,7 +4,7 @@
 
 Profilā vari saglabāt uzstādījumus, ko izmantot atkārtoti. Izaicinājuma noteikums nosaka, kuriem izaicinājumiem izmantot šos uzstādījumus vai izvēlēto profilu. Nosaukuma un grupas nosacījumi var atpazīt arī nākamo tāda paša izaicinājuma atkārtojumu ar citu identifikatoru.
 
-Lapa attiecas uz **1.15.8-beta.0**. Stabilajā **1.15.7** versijā darbība var atšķirties. Projekts ir neatkarīgs. Tas nav saistīts ar GuruShots, un GuruShots to neatbalsta un nesponsorē. Automatizācija var izraisīt konta ierobežošanu vai darbības apturēšanu. Vienam kontam vienlaikus ļauj balsot tikai vienai lietotnei.
+Šī lapa attiecas uz [pamācībā norādīto versiju](Home#versiju-tvērums). Projekts ir neatkarīgs. Tas nav saistīts ar GuruShots, un GuruShots to neatbalsta un nesponsorē. Automatizācija var izraisīt konta ierobežošanu vai darbības apturēšanu. Vienam kontam vienlaikus ļauj balsot tikai vienai lietotnei.
 
 ## Kuriem uzstādījumiem ir priekšroka
 

@@ -10,9 +10,7 @@ Redzamība ir GuruShots procentu rādītājs. Šajā pamācībā to sauc arī pa
 
 ## Izvēlies lejupielādi
 
-Stabilās versijas failus meklē [stabilā laidiena lapā](https://github.com/isthisgitlab/gurushots-auto-vote/releases/latest). Pamācības pārbaudes laikā stabilā versija bija `1.15.7`. Konkrētās beta versijas faili ir [v1.15.8-beta.0 laidiena lapā](https://github.com/isthisgitlab/gurushots-auto-vote/releases/tag/v1.15.8-beta.0).
-
-Pamācība apraksta vietējo izstrādes versiju. Tajā var būt izmaiņas, kuru nav nevienā no šīm lejupielādēm. Izlasi, [kuras versijas apraksta pamācība](Home#versiju-tvērums), īpaši pirms attālās piekļuves izmantošanas.
+Lejupielādē stabilo versiju **1.16.0** no [v1.16.0 laidiena lapas](https://github.com/isthisgitlab/gurushots-auto-vote/releases/tag/v1.16.0). Pirms salīdzini to ar uzstādīto lietotni, izlasi, [kuru versiju apraksta pamācība](Home#versiju-tvērums).
 
 Izvēlies operētājsistēmai un procesoram atbilstošu failu:
 

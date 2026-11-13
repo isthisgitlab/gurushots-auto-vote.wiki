@@ -4,7 +4,7 @@
 
 Mission options adjust existing automation to help with an active mission. They do not complete every mission type, guarantee progress or make spending free.
 
-This page covers **1.15.8-beta.0**. Stable **1.15.7** can differ. The project is independent and is not affiliated with, endorsed or sponsored by GuruShots. Automation can cause account restrictions or suspension. Run one voting instance.
+This page follows the [version coverage](Home#version-coverage) listed on Home. The project is independent and is not affiliated with, endorsed or sponsored by GuruShots. Automation can cause account restrictions or suspension. Run one voting instance.
 
 ## Choose mission assistance
 

@@ -4,7 +4,7 @@
 
 A scenario is your plan for a joined challenge. It combines named phases, temporary settings and ordered rules. Build it in **Settings → Scenarios → New scenario → Builder** using the choices explained below.
 
-This page covers **1.15.8-beta.0**. Stable **1.15.7** can differ. This independent project is not affiliated with, endorsed or sponsored by GuruShots. Automation can cause account restrictions or suspension. Use one voting instance.
+This page follows the [version coverage](Home#version-coverage) listed on Home. This independent project is not affiliated with, endorsed or sponsored by GuruShots. Automation can cause account restrictions or suspension. Use one voting instance.
 
 ## How phases and rules run
 

@@ -4,7 +4,7 @@
 
 A profile stores reusable settings. A challenge rule decides which recurring challenges inherit settings or a profile. Unlike a one-off challenge ID, title and class conditions can match a later rotation.
 
-This page covers **1.15.8-beta.0**. Stable **1.15.7** can differ. The independent project is not affiliated with, endorsed or sponsored by GuruShots. Automation can cause account restrictions or suspension. Run one voting instance.
+This page follows the [version coverage](Home#version-coverage) listed on Home. The independent project is not affiliated with, endorsed or sponsored by GuruShots. Automation can cause account restrictions or suspension. Run one voting instance.
 
 ## Understand the setting layers
 

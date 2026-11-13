@@ -2,7 +2,7 @@
 
 [Home](Home) · [Latviski](LV-Settings-Photos-and-Joining)
 
-Use these settings to control photo choice, submission and entry into new challenges. Defaults describe **1.15.8-beta.0**, not a promise about stable **1.15.7**.
+Use these settings to control photo choice, submission and entry into new challenges. Defaults follow the [version covered by this guide](Home#version-coverage).
 
 The project is independent and is not affiliated with, endorsed or sponsored by GuruShots. Automation can cause account restrictions or suspension. Run one voting instance.
 

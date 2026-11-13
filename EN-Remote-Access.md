@@ -4,7 +4,7 @@
 
 Remote access lets a phone control the app running on your computer. The computer remains the voter. Keep it awake, connected and open.
 
-This page follows the [development version coverage](Home#version-coverage). Do not assume that stable `1.15.7` or the published beta has identical remote behavior.
+This page follows the [version coverage](Home#version-coverage) listed on Home.
 
 ## Understand the pairing link first
 

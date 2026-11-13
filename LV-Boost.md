@@ -4,7 +4,7 @@
 
 Boost var izmantot vienam izaicinājumā iesniegtam foto. Boost atbloķēšana, foto izvēle un Boost izmantošana ir atsevišķas darbības. Pirms izvēlies laiku, pārbaudi, vai laika atskaite attiecas uz Boost derīguma beigām vai izaicinājuma beigām.
 
-Šī pamācība apraksta pašreizējo izstrādes versiju. Pirms salīdzini to ar savu lietotni, izlasi [par pamācībā aprakstītajām versijām](Home#versiju-tvērums).
+Šī lapa attiecas uz [pamācībā norādīto versiju](Home#versiju-tvērums).
 
 ## Divi dažādi Boost termiņi
 
@@ -53,7 +53,7 @@ Lai noņemtu piespraudi, nospied **Piesprausts Boost** vēlreiz. Foto vari piesp
 
 Derīgai Boost piespraudei ir priekšroka pār vietas izvēli un jauna foto iespējām. Ja piespraustā foto nav izaicinājumā, Boost gaida. Ja šim foto jau ir Turbo, Boost nepāriet uz citu foto arī ārkārtas iesniegšanas laikā.
 
-**Iesniegt Boost piesprausto foto, kad pienāk Boost laiks** pēc noklusējuma ir ieslēgts. Tas var iesniegt trūkstošo piesprausto foto, ja tas ir arī izvēlēto foto sarakstā, ir brīva vieta un iesniegšana ir atļauta. Saglabāta nepārprotama iesniegšanas kļūme neļauj atkārtot mēģinājumus šajā Boost logā. Šī iespēja neatļauj apmainīt citu foto, lai atbrīvotu vietu.
+**Automātiski iesniegt Boost piesprausto foto** ir ieslēgts pēc noklusējuma. Ja piespraustā foto izaicinājumā nav, tam jābūt sarakstā **Izvēlētie foto**, un iesniegšanai jābūt atļautai. Nākamajā automātiskajā iesniegšanā to iesniedz cita foto vietā. Ja Boost laiks pienāk agrāk, foto var iesniegt tad. Vajadzīga brīva vieta. Kamēr šo foto vēl var iesniegt, automātiskā iesniegšana pēdējo brīvo vietu patur tam. Boost izmanto parastajā laikā, ievērojot uzstādījumu **Gaidīt pirms Boost jaunam foto**. Saglabāta nepārprotama iesniegšanas kļūme neļauj atkārtot mēģinājumus šajā Boost logā. Šī iespēja neatļauj apmainīt citu foto, lai atbrīvotu vietu.
 
 Trūkstošai Turbo piespraudei nav līdzvērtīgas automātiskas iesniegšanas iespējas.
 

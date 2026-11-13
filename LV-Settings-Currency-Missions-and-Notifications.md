@@ -2,7 +2,7 @@
 
 [Home](Home) · [English](EN-Settings-Currency-Missions-and-Notifications)
 
-Šie uzstādījumi nosaka automātiskos spēles resursu tēriņus, palīdzību misiju izpildē, balvu saņemšanu un atgādinājumus. Noklusējuma vērtības attiecas uz **1.15.8-beta.0**. Stabilajā **1.15.7** versijā darbība var atšķirties.
+Šie uzstādījumi nosaka automātiskos spēles resursu tēriņus, palīdzību misiju izpildē, balvu saņemšanu un atgādinājumus. Noklusējuma vērtības attiecas uz [pamācībā norādīto versiju](Home#versiju-tvērums).
 
 Projekts ir neatkarīgs. Tas nav saistīts ar GuruShots, un GuruShots to neatbalsta un nesponsorē. Automatizācija var izraisīt konta ierobežošanu vai darbības apturēšanu. Vienam kontam vienlaikus ļauj balsot tikai vienai lietotnei.
 

@@ -4,7 +4,7 @@
 
 Use these settings to choose exposure thresholds, final voting periods, daily voting windows and pauses. A timing setting matters only when its feature is enabled and no earlier rule takes priority.
 
-This guide follows the current development version. See [version coverage](Home#version-coverage) before comparing it with your installed release.
+This page follows the [version coverage](Home#version-coverage) listed on Home.
 
 ## Open the right settings
 

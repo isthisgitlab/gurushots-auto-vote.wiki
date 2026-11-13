@@ -52,7 +52,7 @@ The model can be unable to judge a photo. Even without a visual result, the app 
 
 ## Updates
 
-Use [stable releases](https://github.com/isthisgitlab/gurushots-auto-vote/releases/latest) or the [specified beta release](https://github.com/isthisgitlab/gurushots-auto-vote/releases/tag/v1.15.8-beta.0). Read the [coverage note](Home#version-coverage) before expecting development features in a download.
+Download stable **1.16.0** from the [v1.16.0 release page](https://github.com/isthisgitlab/gurushots-auto-vote/releases/tag/v1.16.0). See [version coverage](Home#version-coverage) before comparing it with your installed version.
 
 Desktop update dialogs can offer Skip, Remind later, Download and Restart. A beta channel can change which releases are considered. Lite desktop builds skip prereleases.
 

@@ -4,7 +4,7 @@
 
 Scenārijs ir tavs darbību plāns jau pievienotam izaicinājumam. To sadala posmos jeb fāzēs. Katrai fāzei ir nosaukums, pagaidu uzstādījumi un noteikumi noteiktā secībā. Veido plānu sadaļā **Uzstādījumi → Scenāriji → Jauns scenārijs → Veidotājs**, izmantojot tālāk izskaidrotās izvēles.
 
-Lapa attiecas uz **1.15.8-beta.0**. Stabilajā **1.15.7** versijā darbība var atšķirties. Projekts ir neatkarīgs. Tas nav saistīts ar GuruShots, un GuruShots to neatbalsta un nesponsorē. Automatizācija var izraisīt konta ierobežošanu vai darbības apturēšanu. Vienam kontam vienlaikus ļauj balsot tikai vienai lietotnei.
+Šī lapa attiecas uz [pamācībā norādīto versiju](Home#versiju-tvērums). Projekts ir neatkarīgs. Tas nav saistīts ar GuruShots, un GuruShots to neatbalsta un nesponsorē. Automatizācija var izraisīt konta ierobežošanu vai darbības apturēšanu. Vienam kontam vienlaikus ļauj balsot tikai vienai lietotnei.
 
 ## Kā darbojas fāzes un noteikumi
 

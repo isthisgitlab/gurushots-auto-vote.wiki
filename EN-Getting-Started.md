@@ -8,9 +8,7 @@ This is an independent, unofficial project, with no GuruShots affiliation, endor
 
 ## Choose a download
 
-Use the [stable release page](https://github.com/isthisgitlab/gurushots-auto-vote/releases/latest) for stable downloads. The stable version identified for this guide is `1.15.7`. The [v1.15.8-beta.0 release page](https://github.com/isthisgitlab/gurushots-auto-vote/releases/tag/v1.15.8-beta.0) contains that beta's downloads.
-
-This guide covers a development snapshot, which may contain changes absent from either download. Read [version coverage](Home#version-coverage), especially before using remote access.
+Download stable **1.16.0** from the [v1.16.0 release page](https://github.com/isthisgitlab/gurushots-auto-vote/releases/tag/v1.16.0). See [version coverage](Home#version-coverage) before comparing it with your installed version.
 
 Choose your operating system and processor architecture:
 

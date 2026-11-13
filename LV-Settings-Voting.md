@@ -4,7 +4,7 @@
 
 Šie uzstādījumi nosaka redzamības sliekšņus, balsošanu pirms izaicinājuma beigām, ikdienas balsošanas periodus un pauzes. Norādītais laiks darbojas tikai tad, ja attiecīgā iespēja ir ieslēgta un nav cita noteikuma ar augstāku prioritāti.
 
-Šī pamācība apraksta pašreizējo izstrādes versiju. Pirms salīdzini to ar savu lietotni, izlasi, [uz kurām versijām pamācība attiecas](Home#versiju-tvērums).
+Šī lapa attiecas uz [pamācībā norādīto versiju](Home#versiju-tvērums).
 
 ## Atver vajadzīgos uzstādījumus
 

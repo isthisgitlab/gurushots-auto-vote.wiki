@@ -52,7 +52,7 @@ Modelis var nespēt novērtēt foto. Arī tad, ja attēla pārbaude nedod rezult
 
 ## Atjauninājumi
 
-Izmanto [stabilos laidienus](https://github.com/isthisgitlab/gurushots-auto-vote/releases/latest) vai [norādīto beta laidienu](https://github.com/isthisgitlab/gurushots-auto-vote/releases/tag/v1.15.8-beta.0). Pirms paļaujies uz izstrādes iespējām lejupielādētajā lietotnē, izlasi, [kuras versijas apraksta pamācība](Home#versiju-tvērums).
+Lejupielādē stabilo versiju **1.16.0** no [v1.16.0 laidiena lapas](https://github.com/isthisgitlab/gurushots-auto-vote/releases/tag/v1.16.0). Pirms salīdzini to ar uzstādīto lietotni, izlasi, [kuru versiju apraksta pamācība](Home#versiju-tvērums).
 
 Datora atjauninājuma logs var piedāvāt izlaist versiju, atgādināt vēlāk, lejupielādēt atjauninājumu un pārstartēt lietotni. Izvēloties beta kanālu, var mainīties laidieni, kuros lietotne meklē atjauninājumus. Lite datora versijas izlaiž pirmslaidienus.
 

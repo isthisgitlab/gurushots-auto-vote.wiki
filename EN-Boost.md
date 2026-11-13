@@ -4,7 +4,7 @@
 
 Boost applies an available challenge Boost to one photo. Unlocking a Boost, selecting its photo and applying it are separate actions. Check which clock is shown before choosing a time.
 
-This guide follows the current development version. See [version coverage](Home#version-coverage) before comparing it with your installed release.
+This page follows the [version coverage](Home#version-coverage) listed on Home.
 
 ## Two different Boost clocks
 
@@ -53,7 +53,7 @@ Click **Pinned for Boost** again to clear that pin. You can also pin a chosen ph
 
 A usable Boost pin takes priority over the slot and fresh-photo options. If its photo is missing, Boost waits. If that photo already carries Turbo, Boost does not switch to another photo, including during Emergency Submit.
 
-**Submit the Photo Pinned for Boost When Boost Is Due** is on by default. It can submit the missing Boost-pinned photo when that photo is also among Chosen Photos, a slot is free and submission is eligible. A recorded definitive submission failure prevents repeated attempts in that Boost window. This option does not authorize a swap to make space.
+**Submit the Photo Pinned for Boost Automatically** is on by default. If the Boost-pinned photo is missing, it must be among Chosen Photos and eligible for submission. The next due Auto-Submit submits it instead of another photo. If Boost is due first, the photo can be submitted then. It needs a free slot. While the photo can still be submitted, Auto-Submit keeps the last free slot for it. Boost is applied at its usual time and respects **Wait Before Boosting a New Photo**. A recorded definitive submission failure prevents repeated attempts in that Boost window. This option does not authorize a swap to make space.
 
 There is no equivalent automatic submission option for a missing Turbo pin.
 

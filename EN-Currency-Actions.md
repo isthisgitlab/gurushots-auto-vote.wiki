@@ -4,7 +4,7 @@
 
 Keys unlock Boost, swaps replace entered photos, fills restore exposure and coins can unlock challenges that require them for joining. Each uses a different balance. Applying an available Boost and applying a won Turbo use those challenge powers, rather than a fill.
 
-This page covers **1.15.8-beta.0**. Stable **1.15.7** can differ. The independent project is not affiliated with, endorsed or sponsored by GuruShots. Automation can cause account restrictions or suspension. Run one voting instance.
+This page follows the [version coverage](Home#version-coverage) listed on Home. The independent project is not affiliated with, endorsed or sponsored by GuruShots. Automation can cause account restrictions or suspension. Run one voting instance.
 
 ## Inspect balances before spending
 

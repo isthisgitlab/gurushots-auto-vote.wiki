@@ -4,7 +4,7 @@
 
 Šie uzstādījumi nosaka Boost un Turbo izmantošanas laiku, mērķa foto un jauna foto iesniegšanas mēģinājumus. Turbo iegūšana ir atsevišķa no izmantošanas, un atslēgas tērēšana ir atsevišķa no Boost izmantošanas.
 
-Šī pamācība apraksta pašreizējo izstrādes versiju. Pirms salīdzini to ar savu lietotni, izlasi, [uz kurām versijām pamācība attiecas](Home#versiju-tvērums).
+Šī lapa attiecas uz [pamācībā norādīto versiju](Home#versiju-tvērums).
 
 ## Uz ko attiecas uzstādījumi un ko nozīmē vērtības
 
@@ -47,7 +47,7 @@ Ja Boost ir pieejams, balsošana var palielināt redzamību no 19:30 līdz brīd
 | **Boost foto** | 1; vesels skaitlis 0–4. | Norāda, kuru iesniegto foto izvēlēties pēc kārtas. `0` nozīmē pēdējo foto. Piemēram, 2 sāk izvēli ar otro foto. Ja tam traucē Turbo, lietotne var izvēlēties citu derīgu foto. Ja Boost piespraustais foto ir derīgs, tam ir priekšroka. |
 | **Boost jaunam iesniegtam foto** | Izslēgts; slēdzis. | Mēģina iesniegt jaunu foto, kad pienāk Boost laiks, arī ar izslēgtu parasto automātisko iesniegšanu. Vajadzīga brīva vieta un derīgs foto. Piemēram, atstāj tukšu vietu vēlākam Boost foto. |
 | **Boost jaunam iesniegtam foto tikai konflikta gadījumā** | Izslēgts; slēdzis. | Mēģina iesniegt jaunu foto tikai tad, ja esošajiem foto traucē Turbo vai tā rezervācija. Piemēram, izmanto, ja vienīgais foto jau rezervēts Turbo. Ja ieslēgts arī **Boost jaunam iesniegtam foto**, tam ir priekšroka. |
-| **Iesniegt Boost piesprausto foto, kad pienāk Boost laiks** | Ieslēgts; slēdzis. | Var iesniegt trūkstošo Boost piesprausto foto, ja tas ir izvēlēto foto sarakstā un ir brīva vieta. Piemēram, paturi šo foto izvēlēto sarakstā un atstāj tam vietu. Šī iespēja neapmaina citu foto. |
+| **Automātiski iesniegt Boost piesprausto foto** | Ieslēgts; slēdzis. | Ja Boost piespraustais foto vēl nav izaicinājumā, tas ir izvēlēto foto sarakstā un iesniegšana ir atļauta, to iesniedz nākamajā automātiskajā iesniegšanā. Ja Boost laiks pienāk agrāk, foto var iesniegt tad. Vajadzīga brīva vieta. Šī iespēja neapmaina citu foto. Boost izmantošanas laiks un gaidīšana jaunam foto nemainās. Kamēr šo foto vēl var iesniegt, automātiskā iesniegšana pēdējo brīvo vietu patur tam. Piemēram, paturi šo foto izvēlēto sarakstā un atstāj tam vietu. |
 | **Gaidīt pirms Boost jaunam foto** | 0 stundas un 3 minūtes; stundas un minūtes veselos skaitļos no nulles. | Atliek Boost izmantošanu tikko pamanītam foto. Ja abos laukos ir nulle, gaidīšanas nav. Piemēram, 15:00 pamanītam foto Boost var gaidīt līdz 15:03, ja vien līdz Boost termiņam tad nepaliktu mazāk nekā minūte. |
 
 Ja Boost piespraustais foto ir derīgs, tam ir priekšroka pār jauna foto iesniegšanas iespējām. Ja piespraustā foto izaicinājumā nav, Boost gaida. Izņēmums ir iespēja šo foto iesniegt, ja ieslēgts attiecīgais slēdzis. Ja Boost piespraustajam foto ir Turbo, lietotne tā vietā neizvēlas citu foto.

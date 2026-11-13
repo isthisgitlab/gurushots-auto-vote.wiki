@@ -4,7 +4,7 @@
 
 Atslēgas atbloķē Boost, apmaiņas aizstāj iesniegtus foto, bet uzpildes atjauno redzamību. Lai pievienotos dažiem izaicinājumiem, jāiztērē monētas. Katram resursam ir savs atlikums. Pieejama Boost un iegūta Turbo izmantošana netērē uzpildi.
 
-Lapa attiecas uz **1.15.8-beta.0**. Stabilajā **1.15.7** versijā darbība var atšķirties. Projekts ir neatkarīgs. Tas nav saistīts ar GuruShots, un GuruShots to neatbalsta un nesponsorē. Automatizācija var izraisīt konta ierobežošanu vai darbības apturēšanu. Vienam kontam vienlaikus ļauj balsot tikai vienai lietotnei.
+Šī lapa attiecas uz [pamācībā norādīto versiju](Home#versiju-tvērums). Projekts ir neatkarīgs. Tas nav saistīts ar GuruShots, un GuruShots to neatbalsta un nesponsorē. Automatizācija var izraisīt konta ierobežošanu vai darbības apturēšanu. Vienam kontam vienlaikus ļauj balsot tikai vienai lietotnei.
 
 ## Pārbaudi atlikumus pirms tēriņiem
 

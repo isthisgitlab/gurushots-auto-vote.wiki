@@ -4,7 +4,7 @@
 
 Iesniedzot foto, tu pievieno to izaicinājumam. Izmantojot uzpildi, tu palielini redzamību un iztērē vienu uzpildi. Tās ir divas atšķirīgas darbības: foto iesniegšana neizmanto uzpildi.
 
-Ceļvedis attiecas uz **1.15.8-beta.0**. Stabilajā **1.15.7** versijā darbība var atšķirties. Projekts ir neatkarīgs. Tas nav saistīts ar GuruShots, un GuruShots to neatbalsta un nesponsorē. Automatizācija var izraisīt konta ierobežošanu vai darbības apturēšanu. Vienam kontam vienlaikus ļauj balsot tikai vienai lietotnei.
+Šī lapa attiecas uz [pamācībā norādīto versiju](Home#versiju-tvērums). Projekts ir neatkarīgs. Tas nav saistīts ar GuruShots, un GuruShots to neatbalsta un nesponsorē. Automatizācija var izraisīt konta ierobežošanu vai darbības apturēšanu. Vienam kontam vienlaikus ļauj balsot tikai vienai lietotnei.
 
 ## Iesniedz foto pats
 
@@ -123,6 +123,8 @@ Ja attēla pārbaude nesniedz atbildi, tas neapstiprina foto atbilstību tēmai.
 Atver **Uzstādījumi → Foto → Automātiskā iesniegšana**. Ieslēdz **Automātiski iesniegt trūkstošos foto**, pielāgo **Automātiskās iesniegšanas grafiku** vai **Automātiskās iesniegšanas pulksteņa laikus** un nospied **Saglabāt**. Vienam izaicinājumam izmanto tā kartītes zobratu. Atsevišķi pārbaudi **Ārkārtas iesniegšanu**, jo tā var darboties arī ar izslēgtu parasto iesniegšanu.
 
 Parastā automātiskā iesniegšana pievieno ne vairāk kā vienu foto ciklā. Četru foto izaicinājumam noklusējuma grafiks paredz divus foto 30 minūtes pirms beigām, trīs foto 20 minūtes pirms beigām un četrus foto 10 minūtes pirms beigām.
+
+Ja ir ieslēgta iespēja **Automātiski iesniegt Boost piesprausto foto**, nākamajā automātiskajā iesniegšanā priekšroku dod trūkstošajam Boost piespraustajam foto, kuru drīkst iesniegt. Foto jābūt sarakstā **Izvēlētie foto**. Ja Boost laiks pienāk agrāk, foto var iesniegt tad. Tas nepārceļ Boost izmantošanu uz agrāku laiku. Par brīvo vietu, gaidīšanu un neveiksmēm lasi sadaļā [Boost](LV-Boost).
 
 Ja atļauts mazāk iesniegumu, grafiks nobīdās uz beigām. Divu foto izaicinājumā otrais foto izmanto pēdējo laiku: 10 minūtes pirms beigām. Ja lietotne sāk darbu novēloti, tā panāk grafiku pa vienam foto ciklā.
 

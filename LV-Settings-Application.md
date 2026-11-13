@@ -4,7 +4,7 @@
 
 Lietotnes uzstādījumi nosaka izskatu, valodu, laika joslu, pieteikšanās saglabāšanu un to, kā lietotne nosūta un atkārto pieprasījumus. Tie ir atsevišķi no izaicinājumu balsošanas uzstādījumiem un vērtībām, ko lietotne pārvalda pati.
 
-Šī pamācība apraksta pašreizējo izstrādes versiju. Pirms salīdzini to ar savu lietotni, izlasi, [uz kurām versijām pamācība attiecas](Home#versiju-tvērums).
+Šī lapa attiecas uz [pamācībā norādīto versiju](Home#versiju-tvērums).
 
 Nospied zobrata pogu un atver **Uzstādījumi → Lietotnes uzstādījumi**, lai mainītu izskatu, valodu, laika joslu un savienojuma uzstādījumus. Palaišanas un izaicinājumu meklēšanas uzstādījumus meklē **Pamata → Vispārīgi**.
 

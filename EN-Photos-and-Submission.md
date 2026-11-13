@@ -4,7 +4,7 @@
 
 Submitting a photo adds it to a challenge. Spending a fill raises exposure. These are separate actions: submitting photos does not spend your fill balance.
 
-This guide covers **1.15.8-beta.0**. Stable **1.15.7** can behave differently. The project is independent and is not affiliated with, endorsed or sponsored by GuruShots. Automation can cause account restrictions or suspension. Run only one voting instance.
+This page follows the [version coverage](Home#version-coverage) listed on Home. The project is independent and is not affiliated with, endorsed or sponsored by GuruShots. Automation can cause account restrictions or suspension. Run only one voting instance.
 
 ## Submit photos yourself
 
@@ -123,6 +123,8 @@ This setting concerns whether the photo appears to show the subject. It does not
 Open **Settings → Entries → Auto-Submit**. Enable **Auto-Submit Missing Entries**, adjust **Auto-Submit Schedule** or **Auto-Submit Clock Times**, and click **Save**. To keep the change within one challenge, use its card’s cog. Review **Emergency Submit** separately because it can act even when ordinary auto-submit is off.
 
 Ordinary auto-submit adds at most one photo per cycle. The default four-photo schedule aims for two entries with 30 minutes left, three with 20 minutes left and four with 10 minutes left.
+
+With **Submit the Photo Pinned for Boost Automatically** enabled, the next due Auto-Submit gives an eligible missing Boost-pinned photo priority over other choices. The photo must be among Chosen Photos. If Boost is due first, the photo can be submitted then. This does not advance Boost application. See [Boost](EN-Boost) for free-slot, wait and failure conditions.
 
 For fewer allowed entries, the schedule shifts toward the end. In a two-photo challenge, the second entry uses the final schedule time: 10 minutes before close. Starting late causes catch-up one photo per cycle.
 

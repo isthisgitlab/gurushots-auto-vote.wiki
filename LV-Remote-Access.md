@@ -4,7 +4,7 @@
 
 Attālā piekļuve ļauj tālrunī vadīt datorā atvērto lietotni. Balsošanu turpina dators. Tam jābūt nomodā, ar tīkla savienojumu un atvērtu lietotni.
 
-Šī lapa apraksta [vietējo izstrādes versiju](Home#versiju-tvērums). Negaidi, ka stabilajā `1.15.7` vai publicētajā beta versijā attālā piekļuve darbosies tieši tāpat.
+Šī lapa attiecas uz [pamācībā norādīto versiju](Home#versiju-tvērums).
 
 ## Vispirms par savienošanas saiti
 

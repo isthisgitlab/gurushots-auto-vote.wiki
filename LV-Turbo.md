@@ -4,7 +4,7 @@
 
 Turbo izmantošanai ir divi posmi: vispirms spēlē jāiegūst Turbo, pēc tam tas jāizmanto foto. Abi automātiskie slēdži vada šos posmus atsevišķi.
 
-Šī pamācība apraksta pašreizējo izstrādes versiju. Pirms salīdzini to ar savu lietotni, izlasi [par pamācībā aprakstītajām versijām](Home#versiju-tvērums).
+Šī lapa attiecas uz [pamācībā norādīto versiju](Home#versiju-tvērums).
 
 ## Iegūt tagad, izmantot vēlāk
 

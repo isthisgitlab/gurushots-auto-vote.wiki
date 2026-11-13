@@ -2,7 +2,7 @@
 
 [Home](Home) · [English](EN-Settings-Photos-and-Joining)
 
-Šie uzstādījumi nosaka, kā lietotne izvēlas un iesniedz foto un pievienojas jauniem izaicinājumiem. Noklusējuma vērtības attiecas uz **1.15.8-beta.0**. Tās negarantē tādu pašu darbību stabilajā **1.15.7** versijā.
+Šie uzstādījumi nosaka, kā lietotne izvēlas un iesniedz foto un pievienojas jauniem izaicinājumiem. Noklusējuma vērtības attiecas uz [pamācībā norādīto versiju](Home#versiju-tvērums).
 
 Projekts ir neatkarīgs. Tas nav saistīts ar GuruShots, un GuruShots to neatbalsta un nesponsorē. Automatizācija var izraisīt konta ierobežošanu vai darbības apturēšanu. Vienam kontam vienlaikus ļauj balsot tikai vienai lietotnei.
 

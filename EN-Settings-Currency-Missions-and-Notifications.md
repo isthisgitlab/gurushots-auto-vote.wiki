@@ -2,7 +2,7 @@
 
 [Home](Home) · [Latviski](LV-Settings-Currency-Missions-and-Notifications)
 
-These settings control automatic currency use, mission assistance, prize claims and reminders. Defaults describe **1.15.8-beta.0**. Stable **1.15.7** can differ.
+These settings control automatic currency use, mission assistance, prize claims and reminders. Defaults follow the [version covered by this guide](Home#version-coverage).
 
 The project is independent and is not affiliated with, endorsed or sponsored by GuruShots. Automation can cause account restrictions or suspension. Run one voting instance.
 
