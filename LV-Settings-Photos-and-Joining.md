@@ -95,6 +95,7 @@ Boost gadījumā šo aizsardzību nepiemēro, ja foto ir piesprausts Boost, foto
 | Uzstādījums | Noklusējums un vērtības | Nozīme un piemērs |
 |---|---|---|
 | Automātiski pievienoties izaicinājumiem | Izslēgts; slēdzis | Automātiskajos ciklos atrod piemērotus atvērtus izaicinājumus un pievienojas tiem. Sāc ar šauru noteikumu. |
+| Uzreiz pievienoties īsiem izaicinājumiem | Izslēgts (`false`); kopējs slēdzis; no versijas 1.16.2 | `autoJoinShortChallengesImmediately`: izaicinājumiem, kas ilgst mazāk nekā 24 stundas, pievienojas pirmajā piemērotajā ciklā, negaidot pievienošanās laiku un neprasot misiju. Izmanto kopējo ilgumu, nevis atlikušo laiku. Ja ilgums ir tieši 24 stundas vai ilgāks vai nav nolasāms, darbojas parastie laika nosacījumi. Pievienošanās slēdzis, atlase, **Tikai manuāli**, vietu un foto atbilstības pārbaudes un monētu limiti paliek spēkā. |
 | Tikai šiem tipiem | Tukšs teksts; tipi ar komatiem | Tukšs nozīmē visus. `flash,exhibition` parasto atlasi ierobežo ar šiem tipiem. |
 | Nekad nepievienoties šiem tipiem | Tukšs teksts; tipi ar komatiem | Izslēdz tipus. `flash` izslēdz Flash arī bez iekļaujoša saraksta. |
 | Tikai izaicinājumi ar tagiem | Tukšs teksts; izaicinājumu tagi ar komatiem | Iekļauj izaicinājumus ar atbilstošu tagu. Izmanto vēlamajai izstādei redzamo tagu. Tukšs neprasa tagu. |
@@ -115,6 +116,8 @@ Atver **Uzstādījumi → Foto → Automātiskā pievienošanās**. Abām ilguma
 | Pievienoties pēc stundām no sākuma | 0 stundas un 0 minūtes; līdz 720 stundām, minūtes 0–59, kopā ne vairāk par 720 stundām. | Ievadi gaidīšanu pēc sākuma, piemēram, 6 stundas un 0 minūtes. Abi lauki uz nulles noņem šo nosacījumu. |
 | Pievienoties pēc % no izaicinājuma | 0; 0–99 % | Gaida attiecīgo ilguma daļu. `75` nozīmē pēdējo ceturtdaļu. `0` izslēdz šo nosacījumu. |
 | Pievienoties tikai tuvu beigām | 0 stundas un 0 minūtes; līdz 720 stundām, minūtes 0–59, kopā ne vairāk par 720 stundām. | Ievadi intervālu pirms beigām, piemēram, 2 stundas un 30 minūtes. Abi lauki uz nulles noņem šo nosacījumu. |
+
+Kopējais slēdzis **Uzreiz pievienoties īsiem izaicinājumiem** atceļ šo trīs laika lauku gaidīšanu izaicinājumiem, kas ilgst mazāk nekā 24 stundas. Tas nemaina atļauto izaicinājumu atlasi vai monētu tēriņus. Skati [Pievienošanos izaicinājumiem](LV-Joining-Challenges#īsiem-izaicinājumiem-pievienojies-uzreiz).
 
 Ja vairākos laika nosacījumos ir vērtība virs nulles, darbojas tikai pirmais šādā secībā: laiks pēc sākuma, pagājušie procenti, laiks pirms beigām. Ja visur ir nulle, lietotne var pievienoties, tiklīdz izpildās pārējie nosacījumi.
 

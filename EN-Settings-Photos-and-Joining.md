@@ -95,6 +95,7 @@ For Boost, this protection does not block a photo pinned for Boost, a photo sele
 | Setting | Default and allowed values | Purpose and example |
 |---|---|---|
 | Auto-Join Challenges | Off; switch | Discovers and joins qualifying open challenges during automatic cycles. Enable for a narrow rule before using a broad global default. |
+| Join Short Challenges Immediately | Off (`false`); global switch; version 1.16.2 and later | `autoJoinShortChallengesImmediately`: joins challenges lasting less than 24 hours on the first eligible cycle, ignoring join timing without needing a mission. Uses total runtime, not time remaining. Exactly 24 hours, longer or unreadable runtime keeps normal timing. Auto-join enablement, scope, Manual Only, capacity, photo eligibility and coin limits still apply. |
 | Only These Types | Blank; comma-separated type names | Empty means all types. `flash,exhibition` limits the ordinary include set to those types. |
 | Never Join These Types | Blank; comma-separated type names | Removes types from ordinary scope. `flash` excludes Flash without requiring an include list. |
 | Only Challenges Tagged | Blank; comma-separated challenge tags | Includes challenges with a matching challenge tag. For example, use the tag shown on a desired exhibition. Empty imposes no tag requirement. |
@@ -115,6 +116,8 @@ Open **Settings → Entries → Auto Join**. Use whole hours and minutes for the
 | Join After Hours From Start | 0 hours and 0 minutes; up to 720 hours, minutes 0–59, total no more than 720 hours. | Enter the wait after opening, for example 6 hours and 0 minutes. Both fields at zero remove this condition. |
 | Join After % Of Challenge Has Run | 0; 0–99% | Waits for that share of the challenge. `75` means the last quarter. `0` disables this condition. |
 | Join Only Near The End | 0 hours and 0 minutes; up to 720 hours, minutes 0–59, total no more than 720 hours. | Enter the interval before close, for example 2 hours and 30 minutes. Both fields at zero remove this condition. |
+
+The global **Join Short Challenges Immediately** switch overrides these three timing fields for challenges lasting less than 24 hours. Other join conditions and spending limits still apply. See [Joining challenges](EN-Joining-Challenges#join-short-challenges-immediately).
 
 Only the first positive condition applies: after-start, then percent elapsed, then before-end. All-zero timing means join as soon as otherwise eligible.
 

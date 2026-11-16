@@ -87,6 +87,16 @@ Dažāda ilguma izaicinājumiem izmanto procentus. Pie 75 % vienas diennakts iza
 
 **Pievienoties nekavējoties misiju laikā** atbalstītai aktīvai misijai var atcelt laika gaidīšanu. Pārējie ierobežojumi paliek spēkā.
 
+## Īsiem izaicinājumiem pievienojies uzreiz
+
+**Uzreiz pievienoties īsiem izaicinājumiem** ir pieejams no versijas 1.16.2. Tas ir kopējs slēdzis, pēc noklusējuma izslēgts (`false`).
+
+Atver **Uzstādījumi → Foto → Automātiskā pievienošanās**, ieslēdz **Uzreiz pievienoties īsiem izaicinājumiem** un nospied **Saglabāt**. Automātiskajai pievienošanās funkcijai jābūt ieslēgtai vajadzīgajam izaicinājumam, un jādarbojas automātiskajai balsošanai.
+
+Ja kopējais ilgums no sākuma līdz beigām ir mazāks par 24 stundām, lietotne pievienojas pirmajā piemērotajā ciklā. Tā negaida laiku pēc sākuma, pagājušā laika procentus vai laiku pirms beigām, arī tad, ja tos nosaka noteikums vai profils. Misija nav vajadzīga. Piemēram, trīs stundu izaicinājumam var pievienoties, tiklīdz tas parādās atvērto izaicinājumu sarakstā un izpildās pārējie nosacījumi.
+
+Tiek izmantots kopējais ilgums, nevis atlikušais laiks. Ja izaicinājums ilgst tieši 24 stundas vai ilgāk vai tā ilgums nav nolasāms, paliek spēkā parastie laika nosacījumi. Atlases filtri, **Tikai manuāli**, pieejamo vietu pārbaudes, foto atbilstība un monētu limiti joprojām darbojas.
+
 ## Ierobežo monētu tēriņus
 
 Lai automātiskā pievienošanās drīkstētu tērēt monētas, abiem limitiem jābūt lielākiem par 0:

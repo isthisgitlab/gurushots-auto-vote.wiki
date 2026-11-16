@@ -87,6 +87,16 @@ Use percent elapsed for different challenge lengths. At 75%, a 24-hour challenge
 
 **Join Early for Missions** can lift timing for supported active missions. Other join restrictions remain.
 
+## Join short challenges immediately
+
+**Join Short Challenges Immediately** is available in version 1.16.2 and later. It is a global switch and is off by default (`false`).
+
+Open **Settings → Entries → Auto Join**, enable **Join Short Challenges Immediately**, and click **Save**. Auto-join must be enabled for the challenge, and automatic voting must be running.
+
+For a challenge lasting less than 24 hours from start to close, the app joins on the first eligible cycle. It ignores the after-start, percentage and before-end timing fields, including values from rules or profiles. No mission is required. For example, a three-hour challenge can join as soon as it appears in the open list and the other conditions pass.
+
+This uses total runtime, not time remaining. Challenges lasting exactly 24 hours or longer, or with unreadable runtime, keep their normal timing. Scope filters, Manual Only, capacity, photo eligibility and coin limits still apply.
+
 ## Control coin spending
 
 Automatic joining that spends coins needs both limits above zero:

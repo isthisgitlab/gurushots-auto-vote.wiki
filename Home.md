@@ -90,8 +90,12 @@ Ja vispirms vēlies atrast konkrētu vērtību, atver atbilstošo uzstādījumu 
 
 This guide covers stable **1.16.0**, released on 13 November 2026. Download it from the [v1.16.0 release page](https://github.com/isthisgitlab/gurushots-auto-vote/releases/tag/v1.16.0). The [published source](https://github.com/isthisgitlab/gurushots-auto-vote/tree/v1.16.0) matches that release. The [latest stable release page](https://github.com/isthisgitlab/gurushots-auto-vote/releases/latest) lists current downloads. Check your installed version before comparing its behavior with this guide.
 
+The joining guides and photo/joining settings reference also cover **Join Short Challenges Immediately**, available in version 1.16.2 and later.
+
 ## Versiju tvērums
 
 Pamācība apraksta stabilo versiju **1.16.0**, kas izlaista 2026. gada 13. novembrī. Lejupielādei izmanto [v1.16.0 laidiena lapu](https://github.com/isthisgitlab/gurushots-auto-vote/releases/tag/v1.16.0). Šim laidienam atbilst [publicētais pirmkods](https://github.com/isthisgitlab/gurushots-auto-vote/tree/v1.16.0). Jaunāko stabilo versiju meklē [stabilā laidiena lapā](https://github.com/isthisgitlab/gurushots-auto-vote/releases/latest). Pirms salīdzini darbību ar šo pamācību, pārbaudi uzstādīto lietotnes versiju.
+
+Pievienošanās pamācības un foto un pievienošanās uzstādījumu uzziņas apraksta arī slēdzi **Uzreiz pievienoties īsiem izaicinājumiem**, kas pieejams no versijas 1.16.2.
 
 Related / Saistītās lapas: [English getting started](EN-Getting-Started) · [Darba sākšana latviski](LV-Getting-Started) · [English reference](EN-Settings-Application) · [Uzziņas latviski](LV-Settings-Application)
