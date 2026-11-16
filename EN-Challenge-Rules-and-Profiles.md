@@ -2,7 +2,7 @@
 
 [Home](Home) · [Latviski](LV-Challenge-Rules-and-Profiles)
 
-A profile stores reusable settings. A challenge rule decides which recurring challenges inherit settings or a profile. Unlike a one-off challenge ID, title and class conditions can match a later rotation.
+A profile stores reusable settings. A challenge rule decides which recurring challenges inherit settings or a profile. A later recurrence has a different challenge ID, but its title or other challenge details can still match the rule.
 
 This page follows the [version coverage](Home#version-coverage) listed on Home. The independent project is not affiliated with, endorsed or sponsored by GuruShots. Automation can cause account restrictions or suspension. Run one voting instance.
 
@@ -16,7 +16,7 @@ For a joined challenge, the first layer supplying a value wins:
 4. The global default.
 5. The app’s built-in default.
 
-The scenario assignment itself is not overlaid by a phase. A phase cannot set Scenario or Manual Only.
+A phase cannot change which scenario the challenge uses. A phase cannot set Scenario or Manual Only.
 
 Rules resolve settings individually. One rule can supply exposure while another supplies auto-submit. A rule’s direct value is considered before its selected profile’s value.
 
@@ -78,7 +78,7 @@ If the exact-title rule does not match, the exhibition rule can supply its profi
 
 Setting exposure to 90% directly on this challenge beats those rules. An active scenario phase setting exposure to 40% then beats the 90% override while that phase lasts.
 
-When leaving a scenario phase, ordinary inheritance returns. The phase did not copy its values into saved challenge overrides.
+When the scenario leaves a phase, that phase’s values stop applying. If the next phase supplies a value, that value applies. Other fields use the remaining setting layers. The phase did not copy its values into saved challenge overrides.
 
 Photo tags have an additional behavior: matching rule tags are merged into the effective must/should tag lists. Do not assume that one matching tag rule prevents later tag additions.
 
@@ -130,7 +130,7 @@ The selected original remains unchanged when you save under a different new name
 
 For an existing profile, **Save profile** saves changes and **Discard changes** restores its saved form. Both are available when the form has unsaved changes. Switching away from edits offers Discard changes or Keep editing.
 
-An inherited challenge-only field shows the app’s built-in choice. Manual Only can be enabled by a profile; removing that profile choice restores inheritance rather than forcing Manual Only off against another matching rule.
+Some profile fields apply only to individual challenges and have no global default. If the profile leaves such a field inherited, the form shows the app’s built-in choice. Manual Only can be enabled by a profile; removing that profile choice restores inheritance rather than forcing Manual Only off against another matching rule.
 
 Profile names are trimmed and compared without case differences. Empty names, reserved names and invalid values are rejected. An empty profile is allowed. A save can also be refused when its assigned rules conflict with known manual challenge settings.
 

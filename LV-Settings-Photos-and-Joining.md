@@ -94,7 +94,7 @@ Boost gadījumā šo aizsardzību nepiemēro, ja foto ir piesprausts Boost, foto
 
 | Uzstādījums | Noklusējums un vērtības | Nozīme un piemērs |
 |---|---|---|
-| Automātiski pievienoties izaicinājumiem | Izslēgts; slēdzis | Automātiskajos ciklos atrod un pievieno atbilstošus atvērtus izaicinājumus. Sāc ar šauru noteikumu. |
+| Automātiski pievienoties izaicinājumiem | Izslēgts; slēdzis | Automātiskajos ciklos atrod piemērotus atvērtus izaicinājumus un pievienojas tiem. Sāc ar šauru noteikumu. |
 | Tikai šiem tipiem | Tukšs teksts; tipi ar komatiem | Tukšs nozīmē visus. `flash,exhibition` parasto atlasi ierobežo ar šiem tipiem. |
 | Nekad nepievienoties šiem tipiem | Tukšs teksts; tipi ar komatiem | Izslēdz tipus. `flash` izslēdz Flash arī bez iekļaujoša saraksta. |
 | Tikai izaicinājumi ar tagiem | Tukšs teksts; izaicinājumu tagi ar komatiem | Iekļauj izaicinājumus ar atbilstošu tagu. Izmanto vēlamajai izstādei redzamo tagu. Tukšs neprasa tagu. |
@@ -118,7 +118,7 @@ Atver **Uzstādījumi → Foto → Automātiskā pievienošanās**. Abām ilguma
 
 Ja vairākos laika nosacījumos ir vērtība virs nulles, darbojas tikai pirmais šādā secībā: laiks pēc sākuma, pagājušie procenti, laiks pirms beigām. Ja visur ir nulle, lietotne var pievienoties, tiklīdz izpildās pārējie nosacījumi.
 
-Trīs vērtības manto kā vienu grupu. Skaidra nulle augstākā noteikumā var atcelt mantoto gaidīšanu. Gaidīšanu pēc sākuma ierobežo līdz 99 % no zināmā izaicinājuma ilguma. Logs pirms beigām šo ierobežojumu neizmanto. Piemēram, divu stundu izaicinājumā sešu stundu gaidīšana ļauj pievienoties pēc aptuveni 118,8 minūtēm. Sešu stundu logs pirms beigām ļauj pievienoties jau pēc atvēršanas, ja pārējie nosacījumi izpildās. Trūkstoši vajadzīgie laika dati atliek pievienošanos.
+Visas trīs laika vērtības lietotne pārņem no viena uzstādījumu avota. Noteikumā ar augstāku prioritāti norādīta nulle var atcelt zemākas prioritātes uzstādījumos noteikto gaidīšanas laiku. Gaidīšanu pēc sākuma ierobežo līdz 99 % no zināmā izaicinājuma ilguma. Logs pirms beigām šo ierobežojumu neizmanto. Piemēram, divu stundu izaicinājumā sešu stundu gaidīšana ļauj pievienoties pēc aptuveni 118,8 minūtēm. Sešu stundu logs pirms beigām ļauj pievienoties jau pēc atvēršanas, ja pārējie nosacījumi izpildās. Trūkstoši vajadzīgie laika dati atliek pievienošanos.
 
 Dažāda ilguma izaicinājumiem 75 % bieži ir vieglāk saprast nekā vienu fiksētu nobīdi pēc sākuma. Tas ir laika piemērs, nevis garantija, ka vēl būs vieta un derīgi foto.
 

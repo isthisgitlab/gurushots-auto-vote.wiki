@@ -48,7 +48,7 @@ Start narrowly:
 
 For one recurring title, use **Settings → Challenge Rules** to assign its joining choices instead of enabling every challenge. Before joining, the app uses matching rules and profiles, then global defaults, for these controls. Separately saved settings for that challenge do not replace those joining controls. Its Discover photo choices and Manual Only choice still apply.
 
-An **auto-join on** badge indicates that joining is armed while auto-vote runs. A rule can arm it even when the global switch is off.
+An **auto-join on** badge means the app can join challenges automatically while auto-vote runs and the joining conditions are met. A rule can enable this even when the global switch is off.
 
 On Android, automatic joining runs in the background service while auto-vote is on. **Vote All** in the app is not a substitute for that service’s automatic join pass.
 
@@ -63,7 +63,7 @@ The type and challenge-tag lists normally limit which challenges the app conside
 
 These are challenge tags, not tags on photos. Lists are comma-separated and compared without case differences.
 
-A deliberate rule opt-in can bypass both include and exclude type/tag lists. This happens when resolved rule values enable auto-join, or when the selected profile comes from a rule with a title or challenge-tag condition. A profile assigned only by type, photo count or duration does not, by that association alone, provide this bypass.
+A rule can allow automatic joining even when the type or challenge-tag lists would exclude the challenge. This happens when the matching rules set auto-join to on, or when the selected profile comes from a rule with a title or challenge-tag condition. A profile assigned only by type, photo count or duration does not by itself allow this exception.
 
 This bypass does not remove timing, coin cost, capacity, photo eligibility or Manual Only restrictions. Review broad rules carefully.
 

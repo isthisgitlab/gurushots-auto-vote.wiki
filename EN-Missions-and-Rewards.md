@@ -56,7 +56,7 @@ Open **Settings → Application Settings → Missions**, enable **Use Boosts for
 
 It uses a free or already key-unlocked Boost. It does not spend a key to unlock one. Automatic key spending is a separate setting.
 
-Under **Settings → Core → Boost**, enable **Auto-Apply Boost**. The relevant **Boost Time** or **Key-Unlocked Boost Time** must be greater than 0 hours and 0 minutes. Setting both fields to zero disables that mission route. Fresh-photo selection and waiting still apply.
+Under **Settings → Core → Boost**, enable **Auto-Apply Boost**. For the Boost type you want to use, set **Boost Time** or **Key-Unlocked Boost Time** to more than zero in total. If its hours and minutes are both zero, the app will not use that type of Boost for the mission. Fresh-photo selection and waiting still apply.
 
 This option changes timing. It does not remove target conflicts or guarantee that the desired photo is available.
 

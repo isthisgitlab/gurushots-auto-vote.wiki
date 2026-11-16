@@ -26,7 +26,7 @@ Emergency Submit is an important exception described below.
 
 The app supports recognized Classic and Snap game modes. An unknown mode is not guessed.
 
-Snap uses judgments about photos or scored videos. Full builds include the local vision model used for these judgments. The model can be unavailable, fail or be unable to interpret a question; its presence is not a guarantee of a win.
+Snap uses judgments about photos or scored videos. The full version of the app includes a vision model, a tool that checks images on your device, for these judgments. The model can be unavailable, fail or be unable to interpret a question; its presence is not a guarantee of a win.
 
 Without a usable model, automatic Snap waits by default. **Play Snap without the vision model**, default off, permits model-free answers: photo questions receive "Yes", and scored videos receive the highest rating. These answers do not establish that the content matches the question.
 

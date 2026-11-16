@@ -2,7 +2,7 @@
 
 [Home](Home) · [Latviski](LV-Settings-Application)
 
-Application preferences control the interface, clock interpretation, session retention and request behavior. They are separate from challenge voting settings and from values that the app manages automatically.
+Application preferences control the interface, how times are interpreted, whether you stay signed in and how the app sends and retries requests. They are separate from challenge voting settings and from values that the app manages automatically.
 
 This page follows the [version coverage](Home#version-coverage) listed on Home.
 
@@ -84,7 +84,7 @@ These controls do not make every action retry. Currency spending is handled sepa
 
 On the login screen, turn **Stay logged in** on or off before signing in. It is off by default.
 
-Enable it when you want the app to retain sign-in state for later launches. Leave it off when you want to sign in again. For example, a shared computer may call for retention off, while an unattended personal instance may need retention on to resume after relaunch.
+Enable it when you want the app to retain sign-in state for later launches. Leave it off when you want to sign in again. For example, you may want to leave it off on a shared computer. On a personal device left running unattended, you may need it on so the app can resume after it restarts.
 
 This preference does not itself start voting. Session restoration and automatic-voting restoration are separate.
 

@@ -2,7 +2,7 @@
 
 [Home](Home) · [Latviski](LV-Remote-Access)
 
-Remote access lets a phone control the app running on your computer. The computer remains the voter. Keep it awake, connected and open.
+Remote access lets a phone control the app running on your computer. The computer remains the voter. Keep the computer awake and connected to the network, and keep the app open.
 
 This page follows the [version coverage](Home#version-coverage) listed on Home.
 
@@ -41,7 +41,7 @@ Some operations remain on the computer, including:
 - Reading local log files.
 - Importing scenarios and resetting all scenario progress.
 
-The remote page can show the live log backlog and request some narrower changes, such as resetting one challenge's scenario progress. Treat those as real changes with the same consequences as local actions.
+The remote page can show earlier messages from the live log and request some narrower changes, such as resetting one challenge's scenario progress. Treat those as real changes with the same consequences as local actions.
 
 ## Handle a disconnected spend
 
@@ -51,7 +51,7 @@ If the connection ends after an action was sent, the outcome may be unknown. Unk
 
 1. Reconnect or inspect the desktop.
 2. Refresh the challenge and balance.
-3. Check whether the action landed before trying again.
+3. Check whether the action took effect before trying again.
 
 Do not clear saved records of coin spending or reset scenario progress merely to clear an unknown-result message. These changes can permit repeated spending or actions.
 
@@ -61,7 +61,7 @@ If the link may have leaked, press Reset pairing on the computer. This creates a
 
 The computer keeps its pairing key with the app's local data. Delete all local data removes that key as well as your other app data. Use Reset pairing when you only need to revoke the old link; it does not require deleting your settings.
 
-Copies can remain on the phone in bookmarks, Home Screen icons, browser history, synced history, the clipboard and QR-scanner history. The active tab also uses session storage. Closing the tab removes that session copy, but not the other copies. Remove saved links and clear the relevant history separately.
+Copies can remain on the phone in bookmarks, Home Screen icons, browser history, synced history, the clipboard and QR-scanner history. The active tab also uses session storage, temporary browser storage for that tab. Closing the tab removes that session copy, but not the other copies. Remove saved links and clear the relevant history separately.
 
 ## Android remote mode
 

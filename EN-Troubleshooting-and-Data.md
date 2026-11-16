@@ -40,7 +40,7 @@ Without a visual result, the app can still use text matching and subject tags to
 With protection enabled:
 
 - Ordinary key-unlocked Boost can skip an uncertain target.
-- Pinned targets, targets selected when a Turbo reservation gives way, Boosts available on their own countdown and emergency cases bypass that Boost guard.
+- Photos pinned for Boost, photos selected after a Turbo reservation stops blocking Boost, Boosts available on their own countdown and emergency cases bypass this Boost protection.
 - Turbo skips an uncertain target unless pinned or in the emergency window.
 
 An unknown network outcome means the app did not obtain confirmation. Check the actual challenge before repeating a submission, spend or remote action.
@@ -49,7 +49,7 @@ An unknown network outcome means the app did not obtain confirmation. Check the 
 
 On desktop, choose Help → Logs from the application menu. On Android or a paired phone, use the document-shaped Logs button in the top bar. The viewer shows live messages in the interface language. Find the time of the action and read its level, category and challenge context. For example, a skipped challenge can explain which voting rule prevented a vote. Stored log files use English.
 
-Logs can contain account-related values. Redaction is limited to known fields. Review excerpts before sharing them.
+Logs can contain account-related values. The app hides private values only in fields it recognizes. Review excerpts before sharing them.
 
 Copies built locally can also create detailed debug logs without hiding private values. These can contain passwords, login tokens, pairing keys and account replies. Never upload those debug logs. Release downloads and Android do not write that additional debug log.
 
@@ -65,7 +65,7 @@ The app keeps your settings, saved login token, profiles, scenarios, progress, l
 
 The app manages session and update state itself. Do not try to repair a session by changing its stored values. Use the recovery notice and supported controls instead.
 
-The app attempts account-only file permissions. A filesystem without suitable permissions can leave data readable by other local users. Treat that location as private even when the app saves successfully.
+The app tries to limit file access to your user account on the device. A filesystem without suitable permissions can leave data readable by other local users. Treat that location as private even when the app saves successfully.
 
 ## Recover settings
 
@@ -77,7 +77,7 @@ If stored settings cannot be read or preserved, saving is blocked to avoid overw
 
 For a pending import, use Retry in the recovery notice. If the notice offers Start fresh, it chooses defaults and leaves the saved import source in place. Read and confirm that choice only if you accept starting without those imported settings.
 
-Open Settings → Application Settings → About and data → Settings import to read unresolved profile or scenario references. Marking the report as seen does not repair them. Correct the named profile or scenario through its editor.
+Open Settings → Application Settings → About and data → Settings import to see references to profiles or scenarios that still need correction. Marking the report as seen does not repair them. Correct the named profile or scenario through its editor.
 
 Saved import sources and preserved settings copies may retain login data. Logout does not remove those copies, and they are not the settings currently in use.
 

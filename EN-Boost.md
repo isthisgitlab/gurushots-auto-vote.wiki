@@ -109,7 +109,7 @@ The app can treat an automatically submitted photo as possibly off-topic when th
 
 Manually submitted photos and user-chosen photos are exempt.
 
-For Boost, the guard can skip an unpinned key-unlocked target outside the emergency window. It does not skip the target through this guard when it is pinned, taken at a reservation's release, timer-available or inside the challenge's emergency window.
+Outside the emergency window, this protection can stop a key-unlocked Boost from being applied to an unpinned photo. This protection does not stop Boost if the photo is pinned, if the photo is selected after a Turbo reservation stops blocking Boost, if Boost has its own expiry timer or if the challenge is inside its emergency window.
 
 The protection does not prevent every Boost on a possibly off-topic photo. A pin is an explicit target choice, and deadline exceptions can still use Boost. Both full and lite builds can treat a photo as possibly off-topic based on the checks available.
 

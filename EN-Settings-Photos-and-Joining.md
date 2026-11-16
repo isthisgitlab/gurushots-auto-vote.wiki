@@ -73,7 +73,7 @@ Rule-provided must/should tags can be merged into the effective lists. These set
 |---|---|---|
 | Chosen Photos | No photos selected; up to 20 different photos. | Click **Choose photos**, select the intended library photos and confirm the selection, then save the settings. For example, prepare landscape photos for a landscape challenge. Availability still matters. |
 | Submit Only Chosen Photos | Off; switch | With a chosen list in effect, ordinary automatic joins/submissions use only usable chosen photos. Enable it to prevent normal automatic replacement by an unrelated library pick. |
-| Use Chosen Photos in the order I picked them | Off; switch | Uses the first usable chosen photo in saved order instead of ranking the chosen block. Useful when entry order is part of your plan. Does nothing without a list. |
+| Use Chosen Photos in the order I picked them | Off; switch | Uses the first usable chosen photo in saved order instead of ranking the chosen photos against each other. Useful when entry order is part of your plan. Does nothing without a list. |
 | Protect uncertain auto-submitted photos | On; switch | Can skip some automatic Boost or Turbo uses on automatically submitted photos that may not fit the challenge theme. Leave on if you want this protection. The exceptions below still apply. |
 
 Chosen photos must still meet the challenge's entry requirements. **Submit Even Without a Tag Match** must be on before the app can use a photo without all required tags. With **Submit Only Chosen Photos** on, it checks only your chosen list for photos matching every required tag. Otherwise, it also checks the other photos being considered for submission. If a photo outside your chosen list matches every required tag, the app will not relax those requirements for a chosen photo that does not match.
@@ -118,7 +118,7 @@ Open **Settings → Entries → Auto Join**. Use whole hours and minutes for the
 
 Only the first positive condition applies: after-start, then percent elapsed, then before-end. All-zero timing means join as soon as otherwise eligible.
 
-The three inherit as one group. An explicit zero in a higher rule can remove inherited waiting. After-start waiting cannot exceed 99% of the known challenge duration. Before-end windows do not use this clamp. For a two-hour challenge, an after-start wait of six hours becomes 118.8 minutes. A six-hour before-end window permits joining after opening if the other conditions pass. Missing required timing data defers joining.
+The app takes all three timing values from the same settings source. An explicit zero in a higher-priority rule can remove a waiting period from lower-priority settings. After-start waiting cannot exceed 99% of the known challenge duration. Before-end windows do not use this clamp. For a two-hour challenge, an after-start wait of six hours becomes 118.8 minutes. A six-hour before-end window permits joining after opening if the other conditions pass. Missing required timing data defers joining.
 
 For mixed challenge lengths, 75% is often easier to reason about than a fixed after-start delay. This is a timing example, not a guarantee that capacity or eligible photos remain.
 

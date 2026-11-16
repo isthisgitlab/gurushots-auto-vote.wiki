@@ -9,7 +9,7 @@ Choose the platform that can remain available when your actions are due. Shared 
 | Platform | What must remain running | Important limits |
 | --- | --- | --- |
 | Desktop | App window, awake computer and network | Sleep or closing the window interrupts voting; desktop hosts remote access |
-| Android | Started foreground voting service and network | Battery policies, exact-alarm access and vendor restrictions affect background work |
+| Android | Background voting started, with a persistent notification, and network access | Battery policies, exact-alarm access and vendor restrictions affect background work |
 | Browser voting interface | Browser tab and the service providing the page | Closing the voting tab stops its voting; it does not host desktop pairing or install updates |
 | Paired phone | Desktop host | Controls the host; does not independently run its voting loop |
 
@@ -46,7 +46,7 @@ Control my computer switches Android to remote control and stops its own voter. 
 
 Full downloads include the on-device image checker. Lite downloads leave it out. The app can still select photos using tags and other ranking information, but it cannot visually check them.
 
-Open Settings → Core → Turbo to find Play Snap without the vision model. It is off by default. If you enable it and click Save, supported Snap games without the model answer Yes to photo questions and give scored videos the highest rating. This does not add image understanding or guarantee a win.
+Open Settings → Core → Turbo to find Play Snap without the vision model. It is off by default. If you enable it and click Save, the app answers Yes to photo questions and gives scored videos the highest rating in supported Snap games without the model. This does not add image understanding or guarantee a win.
 
 The model can be unable to judge a photo. Even without a visual result, the app can still flag weak subject evidence from the photo's tags and text matching. Lite does not mean that every automatically selected photo will be treated as a confirmed subject match.
 
@@ -56,7 +56,7 @@ Download stable **1.16.0** from the [v1.16.0 release page](https://github.com/is
 
 Desktop update dialogs can offer Skip, Remind later, Download and Restart. A beta channel can change which releases are considered. Lite desktop builds skip prereleases.
 
-Android offers APK updates and checks the downloaded file against the published digest. If verification or installation cannot complete, use the release page offered by the app. The Android installation step still requires system approval. Lite installations use lite update assets.
+Android offers APK updates and checks the downloaded file against the published checksum, a value used to check whether the downloaded file matches the published file. If verification or installation cannot complete, use the release page offered by the app. The Android installation step still requires system approval. Lite installations use lite update assets.
 
 The browser interface opens release information rather than installing an update. On the computer, use the update dialog's Download Update and Restart Now controls when offered. Save your work and review the restart before proceeding.
 

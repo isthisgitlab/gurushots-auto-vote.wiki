@@ -162,7 +162,7 @@ Automātiski iesniegtu foto var pamanīt tajā pašā ciklā. Tas vēl negarant�
 
 ## Misijas un scenāriji
 
-**Balsot misijām** var pievienot ierobežotu misijas balsošanu tad, kad parastā balsošana gaida pie sava sliekšņa. Tā apstājas pie 100 %, izlaiž Flash un ievēro balsošanas aizliegumus. Vienam izaicinājumam paredzēta palaišana neveic misijas balsošanu.
+**Balsot misijām** var pievienot ierobežotu misijas balsošanu tad, kad parastā balsošana gaida, jo redzamība ir sasniegusi vai pārsniegusi tās slieksni. Tā apstājas pie 100 %, izlaiž Flash un ievēro balsošanas aizliegumus. Vienam izaicinājumam paredzēta palaišana neveic misijas balsošanu.
 
 Scenāriji ir atsevišķi darbību plāni. Tie darbojas pirms iebūvētajām izaicinājuma darbībām un var tieši pieprasīt balsošanu vai mainīt aktīvos uzstādījumus. Fāzes uzstādījumiem ir augstākā prioritāte, arī pār izaicinājuma manuālo vērtību. Tikai manuāli tomēr neļauj scenārijam darboties.
 

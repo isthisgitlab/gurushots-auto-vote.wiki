@@ -115,7 +115,7 @@ Piemēram, lai aizstātu trešo iesniegumu, pie trešā foto nospied **Apmainīt
 
 Ja pie pašreizējā aizvietotāja piedāvāta **Apmainīt atpakaļ**, nospied to un pārskati sākotnējo foto un izmaksas. Apstiprini tikai pēc abu foto pārbaudes. Tas izmanto vēl vienu apmaiņu. Piedāvājums negarantē, ka sākotnējais foto joprojām drīkst piedalīties.
 
-Lai izmantotu pieejamu Boost vai iegūtu Turbo, pie vajadzīgā foto nospied **🚀 Boost** vai **⚡ Turbo**. Šīs darbības neizmanto atslēgu vai monētas. Par pievienošanos ar monētām un rīcību nezināma rezultāta gadījumā lasi lapā [Pievienošanās izaicinājumiem](LV-Joining-Challenges).
+Lai pieejamu Boost vai jau iegūtu Turbo izmantotu vajadzīgajam foto, nospied **🚀 Boost** vai **⚡ Turbo**. Šīs darbības neizmanto atslēgu vai monētas. Par pievienošanos ar monētām un rīcību nezināma rezultāta gadījumā lasi lapā [Pievienošanās izaicinājumiem](LV-Joining-Challenges).
 
 ## Saistītās lapas
 

@@ -21,7 +21,7 @@ Normal checks use the configured frequency range. Checks become more frequent ar
 
 ![App screen in test mode](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/en/overview.png)
 
-The status header shows active challenges, ready Boosts and Turbos, missed Boost windows, low exposure and the next armed action. Bankroll shows keys, swaps, fills and coins.
+The status header shows active challenges, ready Boosts and Turbos, missed Boost windows, low exposure and the next planned automatic action. Bankroll shows keys, swaps, fills and coins.
 
 Use the challenge navigation bar to jump to a card. Its markers distinguish personal overrides, values supplied by a profile or rule, team matches, Boost windows and low exposure. The challenge list follows its current order; it has no general challenge sort or filter control.
 
@@ -41,7 +41,7 @@ Above the challenge list, click Compact or Details to change the view. An indivi
 
 Vote is an explicit manual top-up toward 100% exposure. Vote All does this for eligible active challenges and skips Manual Only challenges. An individual manual Vote remains available on a Manual Only challenge.
 
-Run uses the automatic strategy: configured submissions, Boost, Turbo, other enabled automation and threshold-aware voting. It is not a promise that a vote will occur. Manual Only prevents automatic work, including a scoped Run.
+Run follows the automatic rules: configured submissions, Boost, Turbo, other enabled automation and voting based on exposure thresholds. It does not guarantee that a vote will occur. Manual Only prevents automatic work, including Run for one challenge.
 
 Refresh reads current data. It does not submit a photo or spend a fill.
 
@@ -74,9 +74,9 @@ Swap with replaces a photo you name. Recorded swap-back offers can restore a pre
 3. Review the value's source before changing it. Core contains General, Boost, Turbo and currency actions; Entries contains submission and joining; Timing Overrides contains final-window, last-minute, scheduled-voting and pause controls.
 4. Click Save. For example, a challenge-specific Exposure change affects that challenge rather than every card.
 
-Closing a form with unsaved edits offers Discard changes or Keep editing. Clearing a challenge override restores inheritance; it does not necessarily restore the shipped default.
+Closing a form with unsaved edits offers Discard changes or Keep editing. Clearing a challenge override lets the other settings determine its value; it does not necessarily restore the app's original default.
 
-The active scenario phase has highest priority. Below it, the challenge's own values, matching rules and profiles, your global defaults and the app's original defaults determine the value. Different settings can come from different rules.
+A scenario phase is one stage of a scenario. Its settings have highest priority while that phase is active. Below it, the challenge's own values, matching rules and profiles, your global defaults and the app's original defaults determine the value. Different settings can come from different rules.
 
 Settings can be changed while auto-vote runs. Saving them does not stop the loop.
 

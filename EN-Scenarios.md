@@ -166,7 +166,7 @@ Place Go to phase last. The phase changes only after the whole rule finishes. If
 
 Scenario actions that name a remembered photo use that photo directly. Submit Only Chosen Photos does not restrict this explicit choice.
 
-Memory holds photo identities, not copies or reservations. The photo can later become ineligible. A memory slot used by the plan must have a writing action somewhere in that plan.
+Memory holds photo identities, not copies or reservations. The photo can later become ineligible. If the plan uses a memory slot, it must also include an action that saves a photo in that slot.
 
 Swapping does not transfer votes, Boost, Turbo or Guru’s Pick to the incoming photo. They stay with the original photo.
 
@@ -255,7 +255,7 @@ Simulation accepts unsaved Builder edits and projects a timeline until close. It
 
 The app checks current challenge data for submissions, swaps, power application and currency spending. It does not check the rule’s original conditions before every action. After interruption, the rule resumes from its unfinished action. It can continue after the original time window ends.
 
-If an action is unavailable before any action completes, the rule stops. A later cycle can check its conditions again. After an earlier action completes, the runner can skip an unavailable action and continue. For example, remembering a photo can precede an unavailable Boost target and a completed phase transition. A request failure or unreadable data stops the rule for later continuation.
+If an action is unavailable before any action completes, the rule stops. A later cycle can check its conditions again. After an earlier action completes, the runner can skip an unavailable action and continue. For example, after remembering a photo, the app can skip Boost if no target is available and still change phase. A request failure or unreadable data stops the rule for later continuation.
 
 Before a swap, key or fill spend, the app records the pending action. If recording fails, it spends nothing. It counts an unknown spend against the scenario limit and checks the challenge later instead of repeating the spend. Unreadable data delays that check. If readable data cannot confirm the spend, the rule ends without its remaining actions. A rule set to **Every run while it holds** then waits for phase re-entry or progress reset. Other repeat modes retain their own restrictions.
 

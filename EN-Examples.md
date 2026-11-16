@@ -214,7 +214,7 @@ Goal: inspect and control the desktop without creating a second voter.
 
 Expected: the phone controls that desktop instance. Phone-local theme and compact-view choices do not change the computer.
 
-Trade-off: the link grants spending access. A disconnected spend may have an unknown result. Reset pairing if the link leaks; verify an unknown action before repeating it.
+Trade-off: the link grants spending access. If the connection drops during a spending action, its result may be unknown. Reset pairing if the link leaks; verify an unknown action before repeating it.
 
 ## Let Android be the voter
 

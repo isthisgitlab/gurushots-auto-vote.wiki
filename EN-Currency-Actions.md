@@ -59,7 +59,7 @@ Manual fill use can spend whenever the challenge permits it. The automatic expos
 
 For example, with a threshold of 50%, exposure at 40% does not justify a fill if voting can reach 65%. It can justify one if readable voting data shows that voting cannot reach 50%.
 
-A failed or unreadable vote-pool request is not evidence that voting cannot help. Automatic filling does not spend on that assumption.
+If the app cannot retrieve or read the photos available for voting, that does not mean voting cannot help. Automatic filling does not spend on that assumption.
 
 Mission fills intentionally follow a different rule. They can spend below 100% to advance a mission even when voting would help. Scenario fills follow the plan’s conditions and spending limits.
 
@@ -85,7 +85,7 @@ With server swap history available, **Max Swaps In This Challenge** counts that 
 
 **Max Auto Fills In This Challenge** counts ordinary automatic exposure fills. It does not cap mission fills or scenario fills.
 
-An automatic spend with no usable answer can still have happened. Such a spend remains counted where the automatic ledger tracks it. Unreadable local counts prevent spending that depends on them. Deleting those records starts counts over and can permit additional spending.
+An automatic spend with no usable answer can still have happened. If the app records that automatic spend, it keeps the spend in the count even without a usable answer. Unreadable local counts prevent spending that depends on them. Deleting those records starts counts over and can permit additional spending.
 
 Check GuruShots before repeating an unclear manual action. An error message is not proof that the server did nothing.
 

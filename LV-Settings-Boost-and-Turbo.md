@@ -52,7 +52,7 @@ Ja Boost ir pieejams, balsošana var palielināt redzamību no 19:30 līdz brīd
 
 Ja Boost piespraustais foto ir derīgs, tam ir priekšroka pār jauna foto iesniegšanas iespējām. Ja piespraustā foto izaicinājumā nav, Boost gaida. Izņēmums ir iespēja šo foto iesniegt, ja ieslēgts attiecīgais slēdzis. Ja Boost piespraustajam foto ir Turbo, lietotne tā vietā neizvēlas citu foto.
 
-Ja jaunu foto nevar iesniegt, lietotne var izmantot Boost derīgam foto, kas jau ir izaicinājumā. Tā nevar izveidot papildu vietu vai izmantot Boost foto ar Turbo. Kamēr darbojas gaidīšana, lietotne atceras tai veiksmīgi iesniegto Boost foto.
+Ja jaunu foto nevar iesniegt, lietotne var izmantot Boost derīgam foto, kas jau ir izaicinājumā. Tā nevar izveidot papildu vietu vai izmantot Boost foto ar Turbo. Gaidīšanas laikā lietotne atceras Boost izmantošanai veiksmīgi iesniegto foto.
 
 ### Piemērs: atsevišķi Boost un Turbo mērķi
 

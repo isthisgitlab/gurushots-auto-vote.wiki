@@ -25,7 +25,7 @@ Lai izvēlētos foto:
 3. Atzīmē vajadzīgos foto.
 4. Pārbaudi brīvo vietu skaitu un nospied **Iesniegt**.
 
-**Automātiski** parāda līdz pieciem ieteikumiem. Foto vēl netiek iesniegti. Vari atlasīt atsevišķus ieteikumus vai pievienot ieteiktos foto brīvajām vietām. Ja palikusi viena vieta, ieteikumu pievienošana aizstāj atlasi ar pirmo ieteikumu. Ieteikumi izmanto foto vērtēšanas noteikumus, taču neatkārto precīzu nākamo plānoto iesniegšanu.
+**Automātiski** parāda līdz pieciem ieteikumiem. Foto vēl netiek iesniegti. Vari atlasīt atsevišķus ieteikumus vai pievienot ieteiktos foto brīvajām vietām. Ja palikusi viena vieta, ieteikumu pievienošana aizstāj atlasi ar pirmo ieteikumu. Ieteikumus atlasa pēc foto vērtēšanas noteikumiem, taču nākamajā plānotajā iesniegšanā lietotne var izvēlēties citu foto.
 
 ## Meklēšana, kārtošana un atsvaidzināšana
 
@@ -42,7 +42,7 @@ Pēdējām trim iespējām jāieslēdz statistikas rādīšana. Statistikas nola
 
 Ielādē vēl foto, ja vajadzīgo nav pirmajā kopā. Izaicinājumam nederīgie foto tiek paslēpti, un logs parāda to skaitu. Foto, kas uzvarējuši izaicinājumā, netiek piedāvāti atkārtotai iesniegšanai.
 
-Nesen nolasītu sarakstu lietotne var izmantot piecas minūtes. Tādēļ atbilstības atzīmes var atpalikt no citur veiktas iesniegšanas vai apmaiņas. Atsvaidzini sarakstu pēc augšupielādes, iesniegšanas citā izaicinājumā vai uzvaras. Uzvarējis foto, kas jau ir saglabātajā izvēlē, paliek tajā, līdz tu to noņem.
+Nesen nolasītu sarakstu lietotne var izmantot piecas minūtes. Pēc citur veiktas iesniegšanas vai apmaiņas saraksts tādēļ var rādīt novecojušas ziņas par to, kurus foto drīkst iesniegt. Atsvaidzini sarakstu pēc augšupielādes, iesniegšanas citā izaicinājumā vai uzvaras. Uzvarējis foto, kas jau ir saglabātajā izvēlē, paliek tajā, līdz tu to noņem.
 
 ## Izvēlētie foto
 
@@ -111,8 +111,8 @@ Ja attēla pārbaude nesniedz atbildi, tas neapstiprina foto atbilstību tēmai.
 
 **Saudzēt automātiski iesniegtos foto bez skaidras atbilstības** pēc noklusējuma ir ieslēgts. Tas ierobežo daļu automātisko Boost un Turbo darbību:
 
-- Boost aizsardzība pieļauj piespraustu mērķi, mērķi Turbo rezervācijas atbrīvošanas brīdī, Boost ar savu aktīvu termiņu un izaicinājuma ārkārtas logu.
-- Turbo izlaiž neskaidri atbilstošu foto, ja vien tas nav piesprausts vai izaicinājums nav ārkārtas logā.
+- Boost aizsardzība nebloķē foto, kas piesprausts Boost izmantošanai, foto, kuru izvēlas pēc tam, kad Turbo piesaiste vairs nebloķē Boost, Boost, kura izmantošanai ir savs laika limits, vai darbību izaicinājuma ārkārtas logā.
+- Turbo aizsardzība izlaiž foto, par kura atbilstību tēmai nav pārliecības, ja vien tas nav piesprausts vai izaicinājums nav ārkārtas logā.
 
 Šis uzstādījums attiecas uz foto saturu. Tas neatrisina neskaidru tīkla pieprasījuma iznākumu un neaizliedz visas darbības ar šādu foto.
 

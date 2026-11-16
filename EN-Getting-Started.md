@@ -48,7 +48,7 @@ Android and device-vendor controls can still stop background work. See [platform
 2. Enter your GuruShots email in Username and your password in Password.
 3. Select Stay logged in if you want to retain the session, then click Login.
 
-Session retention is off by default. With it off and automatic voting stopped, a later launch may ask you to sign in again. An armed Android voting session retains the session needed for background work.
+Session retention is off by default. With it off and automatic voting stopped, a later launch may ask you to sign in again. An Android session with automatic voting enabled retains the session needed for background work.
 
 The app stores an authentication token locally. Treat the app-data folder as private. Logout removes the current saved token, but does not erase all settings, logs or preserved files. See [data and privacy](EN-Troubleshooting-and-Data).
 

@@ -16,7 +16,7 @@ Jau pievienotam izaicinājumam katru vērtību nosaka pirmais avots šajā secī
 4. Kopējais noklusējums.
 5. Lietotnes iebūvētais noklusējums.
 
-Fāze nepārraksta paša scenārija piešķiršanu. Fāzē nedrīkst norādīt Scenāriju vai Tikai manuāli.
+Fāze nevar mainīt, kuru scenāriju izaicinājums izmanto. Fāzē nedrīkst norādīt Scenāriju vai Tikai manuāli.
 
 Noteikumi nosaka katru vērtību atsevišķi. Viens var noteikt redzamību, bet cits automātisko iesniegšanu. Ja vērtība norādīta pašā noteikumā, tai ir priekšroka pār tā izvēlētā profila vērtību.
 

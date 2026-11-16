@@ -25,7 +25,7 @@ To choose a photo:
 3. Select the photos you want.
 4. Check the number of available slots and confirm the submission.
 
-**Auto** displays up to five suggestions. It does not submit them. Select suggestions individually or use **Add suggestions**. With one free slot, Add suggestions replaces the selection with the top suggestion. Suggestions use the photo-ranking rules, but do not reproduce the exact next scheduled submission.
+**Auto** displays up to five suggestions. It does not submit them. Select suggestions individually or use **Add suggestions**. With one free slot, Add suggestions replaces the selection with the top suggestion. Suggestions follow the photo-ranking rules, but the next scheduled submission may choose a different photo.
 
 ## Search, sort and refresh the library
 
@@ -42,7 +42,7 @@ The last three need **Show stats**. Reading statistics makes additional GuruShot
 
 Use **Load more photos** to read another batch. The chooser hides photos refused by the challenge and reports the hidden count. Photos that won a challenge are excluded because they cannot be entered again.
 
-A recent challenge listing can be reused for five minutes. Eligibility can therefore lag behind a submission or swap elsewhere. Press **Refresh** after uploading a photo, entering it in another challenge, or receiving a win. A won photo already saved in Chosen Photos remains there until you remove it.
+The app can reuse a recent challenge list for five minutes. After a submission or swap elsewhere, the list may therefore show outdated information about which photos are allowed. Press **Refresh** after uploading a photo, entering it in another challenge, or receiving a win. A won photo already saved in Chosen Photos remains there until you remove it.
 
 ## Chosen Photos
 
@@ -65,7 +65,7 @@ Deselecting and selecting a photo again puts it last. The chooser numbers the sa
 
 With chosen-only mode off, the app removes submitted photos only from the challenge’s own Chosen Photos list. When that list becomes empty, the app removes it and inheritance can resume. Inherited lists remain unchanged. With chosen-only mode on, the list stays and entered photos are skipped. A list does not reserve one photo for several challenges.
 
-With Submit Only on and a chosen list in effect, entered photos remain listed but are skipped for further submissions. When none is usable, ordinary automatic joining or submission waits. The switch alone supplies no photos and has no limiting effect when no chosen list reaches the challenge.
+With Submit Only on and a chosen list in effect, entered photos remain listed but are skipped for further submissions. When none is usable, ordinary automatic joining or submission waits. Turning on the switch does not select photos. It limits selection only when a Chosen Photos list applies to the challenge.
 
 ### Exceptions to chosen-only submission
 
@@ -111,7 +111,7 @@ The app does not treat user-chosen or manually submitted photos as possibly off-
 
 **Protect uncertain auto-submitted photos**, on by default, protects against some automatic Boost and Turbo uses:
 
-- Boost protection does not block a pinned target, a release-time target, a timer-available Boost or an action in the emergency window.
+- Boost protection does not block a photo pinned for Boost, a photo selected after a Turbo reservation stops blocking Boost, a Boost with its own time limit for use or an action in the emergency window.
 - Turbo protection skips an uncertain target unless it is pinned or the challenge is in the emergency window.
 
 This setting concerns whether the photo appears to show the subject. It does not resolve an uncertain network submission or guarantee protection from every action.

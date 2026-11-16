@@ -52,7 +52,7 @@ Plānu veido ar **Pievienot fāzi**, **Pievienot uzstādījumu**, **Pievienot no
 
 **Noteikuma nosaukums** ir līdz 60 rakstzīmēm garš apzīmējums, ko redzi veidotājā. Izvēlies tādu, kas paskaidro mērķi, piemēram, “Rīta foto”. Ja lietotne jau ir saglabājusi šī izaicinājuma scenārija progresu, nenoņem nepabeigto noteikumu bez vajadzības: plāns var apstāties, ja noteikuma vairs nav.
 
-Sadaļā **Uzstādījumi šajā fāzē** pievieno **Redzamību** kopā ar **Redzamības mērķi**, ja maini šo pāri. Mainot beigu loga pāri, pievieno **Beigu loga redzamību** kopā ar **Beigu loga redzamības mērķi**. Mērķim jābūt vismaz sliekšņa lielumā vai 0, lai izmantotu slieksni. Daļēju pāri saglabāšana noraida.
+Sadaļā **Uzstādījumi šajā fāzē** pievieno **Redzamību** kopā ar **Redzamības mērķi**, ja maini šo pāri. Mainot beigu loga pāri, pievieno **Beigu loga redzamību** kopā ar **Beigu loga redzamības mērķi**. Mērķim jābūt vismaz sliekšņa lielumā vai 0, lai izmantotu slieksni. Ja norādīts tikai viens no pāra laukiem, lietotne neļauj saglabāt scenāriju.
 
 Aprakstu, noteikumu nosaukumus un paziņojumu ziņas raksti vienā rindā. Ilguma lauki pieņem veselas sekundes vai veselas laika daļas: d apzīmē dienas, h stundas, m minūtes un s sekundes. Piemēros izmantots šis pieraksts, jo to ievada redzamajos veidotāja ilguma laukos.
 
@@ -96,7 +96,7 @@ Veidotājā atver noteikumu un sadaļā **Kad izpildās visi šie nosacījumi** 
 | Boost stāvoklis | Laukā **Jebkurš no** izvēlies vienu vai vairākus stāvokļus. |
 | Turbo stāvoklis | Laukā **Jebkurš no** izvēlies vienu vai vairākus stāvokļus. |
 | Mans atlikums | Izvēlies atslēgas, apmaiņas, uzpildes vai monētas un salīdzini atlikumu. Tas neaizstāj tēriņu pārbaudes. |
-| Ir atcerēts foto | Norādi atmiņas vietu. Nosacījums ir patiess, ja tajā glabājas foto. Tas nepierāda dalību izaicinājumā. |
+| Ir atcerēts foto | Norādi atmiņas vietu. Nosacījums ir patiess, ja tajā glabājas foto. Tas nepierāda, ka šis foto pašlaik ir iesniegts izaicinājumā. |
 | Viens no maniem iesniegumiem | Izvēlies iesniegumu, mērījumu, salīdzinājumu un vērtību. Ātruma laukiem vari norādīt mērīšanas periodu. |
 | Visi šie | Jāizpildās visiem iekšējiem nosacījumiem. |
 | Jebkurš no šiem | Jāizpildās vismaz vienam iekšējam nosacījumam. |

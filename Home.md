@@ -4,7 +4,7 @@
 
 ## English
 
-This guide explains the screens, buttons and settings in GuruShots Auto Voter. Use it to manage voting, photo submissions and challenge actions. Keep one active voter for your account. A paired phone controls that voter; it does not vote separately.
+This guide explains the screens, buttons and settings in GuruShots Auto Voter. Use it to manage voting, photo submissions and challenge actions. Keep only one copy of the app voting for your account at a time. A paired phone controls that voter; it does not vote separately.
 
 Each topic has a language link beside Home. Click Latviski to read the same topic in Latvian, or English to return to English.
 
@@ -42,7 +42,7 @@ This is an independent, unofficial project. It is not affiliated with, endorsed 
 | [Photo and joining settings](EN-Settings-Photos-and-Joining) | Submission schedules, selection and joining limits |
 | [Currency, mission and notification settings](EN-Settings-Currency-Missions-and-Notifications) | Spending policies, mission choices and notices |
 
-For a reference-first path, open the relevant settings page, then read the linked behavior guide and an example. A setting can inherit its value from several places. Active scenario phase settings have highest priority.
+To look up a setting, open its settings page, then read the linked guide and an example. A setting can get its value from more than one place. Active scenario phase settings have highest priority.
 
 ## Latviski
 

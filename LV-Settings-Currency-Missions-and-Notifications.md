@@ -128,7 +128,7 @@ Atver **Uzstādījumi → Lietotnes uzstādījumi → Paziņojumi**. Izvēlies v
 |---|---|---|
 | Paziņojumi no scenārijiem | Ieslēgts | Atļauj scenārija ziņas vidēs, kas tās atbalsta. Atstāj ieslēgtu, ja scenārijā paredzēts atgādināt pārskatīt izaicinājumu. |
 | Paziņot pirms Boost | Izslēgts | Brīdina par gaidāmu Boost izmantošanu. Var atgādināt atstāt lietotni darboties. |
-| Paziņot pirms Turbo | Izslēgts | Brīdina, pirms lietotne automātiski izmanto iegūtu Turbo foto. Ja brīdinājumam izvēlētas 10 minūtes, tas var pienākt pirms plānotās izmantošanas. Tas nav brīdinājums par spēles sākšanu. |
+| Paziņot pirms Turbo | Izslēgts | Brīdina, pirms lietotne automātiski izmanto iegūto Turbo kādam foto. Ja brīdinājumam izvēlētas 10 minūtes, tas var pienākt pirms plānotās izmantošanas. Tas nav brīdinājums par spēles sākšanu. |
 | Paziņot pirms automātiskās iesniegšanas | Izslēgts | Brīdina pirms plānotas foto iesniegšanas, kuras laiks noteikts attiecībā pret izaicinājuma beigām. |
 | Paziņot pirms ārkārtas iesniegšanas | Izslēgts | Brīdina pirms ārkārtas perioda. Tas neizslēdz šajā periodā atļautos izņēmumus. |
 | Cik laicīgi brīdināt | 5; vesels skaitlis 1–60 minūtes | Norāda, cik agri pirms darbības brīdināt. Izvēlies 10, lai brīdinājums pienāktu aptuveni desmit minūtes iepriekš, ja lietotne to pamana notiekošā ciklā. |

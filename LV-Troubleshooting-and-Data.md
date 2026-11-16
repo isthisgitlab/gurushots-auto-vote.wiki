@@ -40,7 +40,7 @@ Ja attēla pārbaude nedod rezultātu, lietotne joprojām var izmantot teksta sa
 Ja aizsardzība ieslēgta:
 
 - Parastā ar atslēgu atbloķēta Boost izmantošana var izlaist foto, kura atbilstība tēmai nav skaidra.
-- Šo Boost pārbaudi izlaiž, ja foto ir piesaistīts, ja to izvēlas brīdī, kad beidzas Turbo rezervācija, ja Boost jau ir aktīvs izmantošanas termiņš vai ja notiek ārkārtas darbība.
+- Šo Boost pārbaudi izlaiž, ja foto ir piesaistīts Boost, ja to izvēlas pēc tam, kad Turbo piesaiste vairs nebloķē Boost, ja Boost ir pieejams ar savu laika atskaiti vai ja notiek ārkārtas darbība.
 - Turbo neizmanto foto, kura atbilstība tēmai nav skaidra, ja vien foto nav piesaistīts vai nav sācies ārkārtas darbību laiks.
 
 Nezināms tīkla pieprasījuma rezultāts nozīmē, ka lietotne nav saņēmusi apstiprinājumu. Pirms atkārtotas iesniegšanas, tēriņa vai attālas darbības pārbaudi pašu izaicinājumu GuruShots.

@@ -96,6 +96,8 @@ Ja laukā Redzamības mērķis ir 0, lietotne izmanto lauka Redzamība slieksni.
 
 ## Zemāka ekspozīcija pirms pēdējā kāpinājuma
 
+Šeit runa ir par lietotnē rādīto redzamību.
+
 ![Lietotnes ekrāns testa režīmā](https://raw.githubusercontent.com/wiki/isthisgitlab/gurushots-auto-vote/images/lv/final-window.png)
 
 Mērķis: parasti uzturēt 95 %, pēdējā stundā atļaut zemāku līmeni un beigās sasniegt 100 %.

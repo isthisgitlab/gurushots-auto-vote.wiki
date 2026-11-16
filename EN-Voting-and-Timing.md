@@ -162,7 +162,7 @@ New entries submitted by automatic actions can be detected in the same cycle. Th
 
 ## Missions and scenarios
 
-**Vote for Missions** can add a limited mission vote when ordinary voting is waiting at its trigger. It stops at 100%, skips Flash and respects voting blocks. A run scoped to one challenge does not perform mission voting.
+**Vote for Missions** can add a limited mission vote when ordinary voting waits because exposure is at or above its trigger. It stops at 100%, skips Flash and respects voting blocks. A run scoped to one challenge does not perform mission voting.
 
 Scenarios are separate action plans. They run before the built-in challenge actions and can explicitly request votes or change the active settings. A phase's settings have the highest priority, above a challenge's manual setting. Manual Only still prevents the scenario from running.
 

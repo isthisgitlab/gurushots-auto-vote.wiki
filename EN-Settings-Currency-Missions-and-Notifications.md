@@ -49,11 +49,11 @@ After unlocking, ordinary Boost application uses Auto-Apply Boost and Key-Unlock
 | Swap: After % Of Challenge | 0; 0–99% | `80` waits until 80% elapsed. `0` removes this restriction. |
 | Swap Entry | 0; whole-number 0–4 | 1–4 select a slot. `0` means the last entry. With protection on, the search can move backward to another eligible entry. |
 | Swap The Entry With Fewest Votes | Off; switch | Overrides Swap Entry with the eligible entry having fewest votes. Useful when the weakest photo is not always last. |
-| Allow Swapping Boosted, Turbo or Guru-Picked Entries | Off; switch | Allows replacing protected entries, including relevant pinned targets. Leave off to avoid removing a power-bearing photo. Known Guru’s Pick protection depends on readable server information. |
+| Allow Swapping Boosted, Turbo or Guru-Picked Entries | Off; switch | Allows replacing protected entries, including relevant pinned targets. Leave off to avoid removing a photo with Boost, Turbo or Guru’s Pick. Known Guru’s Pick protection depends on readable server information. |
 | Swap Only Below Votes | 0; whole-number 0–1,000,000 votes | Strict ceiling. `100` allows fewer than 100 votes. `0` removes the vote condition. |
 | Max Swaps In This Challenge | 1; whole-number 1–10 swaps | Stops ordinary automatic swapping at this count. `2` permits up to two counted swaps. There is no zero/off value here: use Auto-Swap off. |
 
-When server swap history is available, the maximum uses that history, including manual swaps. When history is absent, local counting covers only ordinary automatic swaps. Manual and scenario swaps do not count in that fallback. An unclear counted automatic swap remains counted.
+When server swap history is available, the maximum uses that history, including manual swaps. When history is absent, local counting covers only ordinary automatic swaps. Manual and scenario swaps do not count in that fallback. If an automatic swap is counted but its outcome is unknown, it remains counted.
 
 The incoming photo is selected before spending. Chosen-photo preferences apply. With chosen-only active and no usable chosen replacement, the swap is skipped. Ordinary automatic swapping does not bring a previously removed photo back.
 
@@ -74,9 +74,9 @@ In **Fill When Exposure Below**, enter a whole percentage. Click **Save** after 
 
 A fill raises exposure to 100%, rather than merely to the threshold. The threshold decides when spending is justified.
 
-If exposure is 40% and voting can reach 60%, a threshold of 50% does not spend a fill. If readable voting information shows only 45% reachable, it can qualify. Unreadable voting information refuses this inference.
+If exposure is 40% and voting can reach 60%, a threshold of 50% does not spend a fill. If readable voting information shows only 45% reachable, it can qualify. If the app cannot read the voting information, it does not assume that a fill is needed.
 
-The cap does not include manual fills, mission fills or scenario fills. An ordinary automatic fill without a usable response remains counted. Unreadable required counts prevent further automatic filling.
+The cap does not include manual fills, mission fills or scenario fills. An ordinary automatic fill without a usable response remains counted. If the app cannot read the required fill counts, it stops further automatic fills.
 
 On Android, automatic exposure fills run in the background service while auto-vote is on.
 
@@ -102,7 +102,7 @@ Open **Settings → Application Settings → Missions**. All five switches are a
 |---|---|
 | Save Turbos for Missions | Holds earnable Turbo for a Win Turbo mission, releasing it when that mission is active or one hour before its configured application time. Needs Auto-Earn Turbo. Use when early earning leaves no Turbo for missions. In-progress games finish immediately. |
 | Join Early for Missions | Lets a joining or Turbo-winning mission bring joining forward for suitable open challenges that automatic joining is allowed to enter. Challenge filters and coin limits still apply. For a joining mission, enough suitable challenges must remain to finish it. For a Turbo mission, the app joins only the extra challenges needed and starts with those closing soonest. |
-| Use Fills for Missions | Spends below 100% exposure before voting, at most one fill per challenge per cycle, while a supported mission needs progress. Keeps the fill reserve. Use only if the reward is worth the fills. |
+| Use Fills for Missions | While a supported mission needs progress, the app spends a fill before voting if exposure is below 100%. It uses at most one fill per challenge per cycle. Keeps the fill reserve. Use only if the reward is worth the fills. |
 | Use Boosts for Missions | Applies a free or already unlocked Boost earlier. Needs Auto-Apply Boost and a nonzero applicable time setting. Does not spend a key. Use to advance a Boost mission without enabling key spending. |
 | Vote for Missions | Shares needed votes across challenges without waiting for normal exposure triggers, stopping at 100%. Can exceed a lower final-window target. Only Boost, last-minute-only, pauses and scheduled-only restrictions remain. Single-challenge Run does not do this assistance. |
 
@@ -126,7 +126,7 @@ Open **Settings → Application Settings → Notifications**. Choose the notices
 
 | Setting | Default | Purpose and example |
 |---|---|---|
-| Notify from scenarios | On | Allows scenario messages on supported notification hosts. Leave on for a plan’s “review this challenge” notice. |
+| Notify from scenarios | On | Allows scenario messages where the app supports these notifications. Leave on for a plan’s “review this challenge” notice. |
 | Notify before boost | Off | Warns about an upcoming Boost action. Enable when you need a reminder to leave the app running. |
 | Notify before turbo | Off | Warns before applying a won Turbo to a photo. A 10-minute lead can warn before its planned application. It does not warn before starting the game. |
 | Notify before auto-submit | Off | Warns before a planned deadline-related automatic photo submission. |

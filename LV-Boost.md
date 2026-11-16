@@ -109,7 +109,7 @@ Lietotne var uzskatīt automātiski iesniegtu foto par iespējami neatbilstošu 
 
 Manuāli iesniegtie un lietotāja izvēlētie foto ir izņēmumi.
 
-Boost gadījumā šī aizsardzība var izlaist nepiespraustu ar atslēgu atbloķētā Boost mērķi ārpus ārkārtas loga. Šī pārbaude mērķi neizlaiž, ja tas ir piesprausts, izvēlēts rezervācijas atbrīvošanas brīdī, saņem Boost ar savu aktīvu termiņu vai atrodas izaicinājuma ārkārtas logā.
+Ārpus ārkārtas loga šī aizsardzība var neļaut izmantot ar atslēgu atbloķētu Boost nepiespraustam foto. Šī aizsardzība Boost izmantošanu neaptur, ja foto ir piesprausts, ja foto izvēlas pēc tam, kad Turbo piesaiste vairs nebloķē Boost, ja Boost ir savs derīguma termiņš vai ja izaicinājumā sācies ārkārtas logs.
 
 Šī aizsardzība neaptur katru Boost izmantošanu foto, kura atbilstība tēmai ir apšaubāma. Piespraude ir tieša foto izvēle, un termiņu izņēmumi joprojām var izmantot Boost. Gan pilnajā, gan lite būvē lietotne var uzskatīt foto par iespējami neatbilstošu tēmai, izmantojot pieejamās pārbaudes.
 

@@ -48,9 +48,9 @@ Once the Boost is available, voting can prepare exposure from 19:30 until just b
 | **Boost a Freshly Submitted Photo** | Off; switch. | Attempts a fresh photo when Boost is due, even with ordinary Auto-Submit off. Requires a free slot and eligible photo. Example: reserve an empty slot for a late Boost photo. |
 | **Boost a Freshly Submitted Photo Only on Conflict** | Off; switch. | Attempts a fresh photo only when existing entries conflict with Turbo or its reservation. Example: use it when your only entered photo is already reserved for Turbo. The always-fresh option takes precedence. |
 | **Submit the Photo Pinned for Boost Automatically** | On; switch. | Submits an eligible missing Boost-pinned chosen photo at the next due Auto-Submit, or when Boost is due if that comes first. It needs a free slot and does not swap another photo out. Boost timing and the fresh-photo wait still apply. While the photo can still be submitted, Auto-Submit keeps the last free slot for it. Example: keep the pinned photo in Chosen Photos while reserving a free slot. |
-| **Wait Before Boosting a New Photo** | 0 hours and 3 minutes; whole hours and minutes starting at zero. | Holds a newly observed target. Both fields at zero remove the wait. For example, a photo observed at 15:00 can wait until 15:03, unless that would leave less than one minute before the Boost deadline. |
+| **Wait Before Boosting a New Photo** | 0 hours and 3 minutes; whole hours and minutes starting at zero. | Delays Boost for a newly observed photo. Both fields at zero remove the wait. For example, a photo observed at 15:00 can wait until 15:03, unless that would leave less than one minute before the Boost deadline. |
 
-A valid own pin takes priority over fresh-photo modes. A missing Boost-pinned photo waits unless the pinned-submission path can submit it. A Boost-pinned photo carrying Turbo does not redirect the Boost to another photo.
+A valid photo you pinned for Boost takes priority over fresh-photo modes. A missing Boost-pinned photo waits unless the pinned-submission path can submit it. A Boost-pinned photo carrying Turbo does not redirect the Boost to another photo.
 
 When a fresh-photo attempt is unavailable, the app can fall back to a valid existing target. It cannot manufacture an empty slot or put Boost on a Turbo photo. A successfully submitted pending Boost photo is remembered while its wait runs.
 
@@ -66,7 +66,7 @@ This plan depends on a free slot and a photo that meets the challenge's entry re
 |---|---|---|
 | **Boost Before Sleep** | On; switch; per challenge, effective on desktop. | While automatic voting runs, attempts an available Boost early if it would become due within 30 minutes. Example: a due time 20 minutes away can be brought forward when you put the computer to sleep. |
 
-The sleep attempt does not submit a fresh photo and skips the ordinary fresh-entry wait. Pins, conflicts and applicable uncertainty protection still matter. It is best effort because the machine can lose network access before a reply arrives.
+The sleep attempt does not submit a fresh photo and skips the ordinary fresh-entry wait. The app still respects pins, Boost and Turbo conflicts, and the applicable protection for photos whose match to the challenge subject is uncertain. It is best effort because the machine can lose network access before a reply arrives.
 
 Turning this off does not remove the quit warning for a Boost due within 60 minutes. Neither feature makes the sleeping computer run future cycles.
 
@@ -79,7 +79,7 @@ Turning this off does not remove the quit warning for a Boost due within 60 minu
 | **Auto-Earn Turbo** | On; switch. | Plays a recognized available game or resumes one. It is not gated by Turbo Apply Time. Example: earn at noon and retain the win for later application. |
 | **Auto-Apply Turbo** | Off; switch. | Enables ordinary application of a won Turbo. Example: turn it on to use a won Turbo in the final 2 hours. Earning alone does not enable this. |
 | **Turbo Apply Time** | 2 hours and 0 minutes; whole hours and minutes starting at zero. | Uses the time before challenge close. For close at 20:00, choose 1 hour and 0 minutes to allow ordinary application from 19:00. Both fields at zero disable this ordinary route. |
-| **Turbo Entry** | 1; integer 0–4. | Preferred entry slot; `0` means last. Example: 2 starts at the second entry. Boost and live Boost reservations can redirect selection. A usable own Turbo pin wins. |
+| **Turbo Entry** | 1; integer 0–4. | Preferred entry slot; `0` means last. Example: 2 starts at the second entry. Boost and live Boost reservations can redirect selection. A usable photo you pinned for Turbo takes priority. |
 | **Turbo a Freshly Submitted Photo** | Off; switch. | Attempts a new eligible photo when Turbo is due. Requires a free slot. Example: hold an empty slot for a late Turbo photo without enabling ordinary Auto-Submit. |
 | **Turbo a Freshly Submitted Photo Only on Conflict** | Off; switch. | Attempts a new photo only when existing targets conflict with Boost or its reservation. Example: create a second target when the only existing photo has Boost. The always-fresh option takes precedence. |
 | **Play Snap without the vision model** | Off; switch; global. | Allows model-free Snap answers when no usable vision model is available: Yes for photo questions and the highest rating for scored videos. Example: a lite-build user can deliberately enable this fallback instead of leaving Snap unplayed. It does not verify subject accuracy. |
@@ -121,7 +121,7 @@ Open **Settings → Entries → Auto-Submit → Emergency Submit**, or the chall
 
 It can submit missing photos and apply an available Boost or won Turbo even when the ordinary application switch is off or its time is zero. Example: Auto-Apply Turbo off does not preserve a won Turbo through an enabled final 5-minute emergency window.
 
-An emergency still cannot put Boost and Turbo on the same photo or redirect an absolute own pin. Manual Only blocks automatic emergency work too.
+An emergency still cannot put Boost and Turbo on the same photo or choose a different photo instead of the one you pinned for that action. Manual Only blocks automatic emergency work too.
 
 For a plan with no automatic application, review all of these together:
 

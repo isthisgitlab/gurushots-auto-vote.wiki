@@ -2,7 +2,7 @@
 
 [Home](Home) · [English](EN-Daily-Use)
 
-Izaicinājumu kartītēs pārskati pašreizējo stāvokli. Gaidāmo darbību saraksts un žurnāls palīdz saprast, ko lietotne darīs tālāk. Priekšskatījums rāda darbības pēc pašreizējiem datiem un var mainīties pēc foto iesniegšanas vai datu atjaunošanas.
+Izaicinājumu kartītēs pārskati pašreizējo stāvokli. Gaidāmo darbību saraksts un žurnāls palīdz saprast, ko lietotne plāno darīt tālāk. Priekšskatījums rāda darbības pēc pašreizējiem datiem un var mainīties pēc foto iesniegšanas vai datu atjaunošanas.
 
 ## Sākšana, apturēšana un atsākšana
 

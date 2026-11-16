@@ -46,7 +46,7 @@ Datora vadības režīms aptur Android lietotnes patstāvīgo balsošanu. Atvien
 
 Pilnajā versijā lietotne pārbauda foto attēlus pašā ierīcē. Lite versijā šīs pārbaudes nav. Lietotne joprojām var izvēlēties foto pēc birkām un citiem vērtēšanas datiem, bet nevar tos pārbaudīt vizuāli.
 
-Atver Uzstādījumi → Pamata → Turbo un atrodi Spēlēt Snap bez vizuālā modeļa. Pēc noklusējuma šī iespēja ir izslēgta. Ja to ieslēdz un nospied Saglabāt, atbalstītās Snap spēles bez modeļa uz foto jautājumiem atbild Jā un vērtējamiem video piešķir augstāko vērtējumu. Tas nenozīmē, ka lietotne saprot attēlu saturu, un negarantē uzvaru.
+Atver Uzstādījumi → Pamata → Turbo un atrodi Spēlēt Snap bez vizuālā modeļa. Pēc noklusējuma šī iespēja ir izslēgta. Ja to ieslēdz un nospied Saglabāt, lietotne atbalstītās Snap spēlēs bez modeļa uz foto jautājumiem atbild Jā un vērtējamiem video piešķir augstāko vērtējumu. Tas nenozīmē, ka lietotne saprot attēlu saturu, un negarantē uzvaru.
 
 Modelis var nespēt novērtēt foto. Arī tad, ja attēla pārbaude nedod rezultātu, lietotne var norādīt uz vāju atbilstību tēmai pēc foto birkām un teksta sakritības. Lite versijā lietotne neuzskata katru automātiski izvēlēto foto par skaidri atbilstošu tēmai.
 
